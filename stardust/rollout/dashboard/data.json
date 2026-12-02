@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-11-17T04:33:20.286Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.amd.com/",
+    "liveHost": "main--55a26b6d--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 2,
+    "prototyped": 2,
+    "deployed": 2,
+    "optimised": 1
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 1,
+    "optimised": 1
+  },
+  "pages": [
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "stage": "deployed",
+      "templateId": "en-html",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "en-solutions-ai-html",
+      "path": "/en/solutions/ai",
+      "stage": "optimised",
+      "templateId": "en-solutions-ai-html",
+      "isTemplate": true,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "en-html",
+      "archetype": "en-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "en-solutions-ai-html",
+      "archetype": "en-solutions-ai-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    }
+  ],
+  "blocks": {
+    "total": 13,
+    "converted": 11
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": null,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": null
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      90,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 1
+    },
+    "byAutofix": {}
+  }
+}

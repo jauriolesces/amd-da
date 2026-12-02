@@ -1,0 +1,2265 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-16T22:12:57.456Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "en-solutions-ai-html",
+  "url": "https://www.amd.com/en/solutions/ai.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-16T22:12:57.456Z",
+  "finalUrl": "https://www.amd.com/en/solutions/ai.html",
+  "title": "AMD AI Solutions | AI Infrastructure",
+  "description": "Explore AMD AI solutions. Build, deploy, and scale AI with open, flexible, and efficient compute for cloud, data center, edge, and AI PCs.",
+  "og": {
+    "title": "AMD AI Solutions | AI Infrastructure",
+    "description": "Explore AMD AI solutions. Build, deploy, and scale AI with open, flexible, and efficient compute for cloud, data center, edge, and AI PCs.",
+    "image": "https://www.amd.com/content/dam/amd/en/images/abstract/4796850-aai-2026-abstract-tile.jpg",
+    "type": "website"
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "AI Solutions Start with AMD"
+    },
+    {
+      "tag": "h2",
+      "text": "AI Is Essential."
+    },
+    {
+      "tag": "h2",
+      "text": "The Path Is Complex."
+    },
+    {
+      "tag": "h2",
+      "text": "Build AI That Performs at Scale – Without the Trade-Offs"
+    },
+    {
+      "tag": "h4",
+      "text": "Run Every AI Workload on the Right Engine"
+    },
+    {
+      "tag": "h4",
+      "text": "Open by Design"
+    },
+    {
+      "tag": "h4",
+      "text": "More AI for Every Watt – and Every Dollar"
+    },
+    {
+      "tag": "h2",
+      "text": "Powering AI Everywhere"
+    },
+    {
+      "tag": "h4",
+      "text": "Meet Demand, Maximize Resources"
+    },
+    {
+      "tag": "h4",
+      "text": "Solve the Biggest Challenges"
+    },
+    {
+      "tag": "h4",
+      "text": "Build for Resilience"
+    },
+    {
+      "tag": "h4",
+      "text": "On-Prem+Cloud"
+    },
+    {
+      "tag": "h4",
+      "text": "Deliver Performance at the Edge"
+    },
+    {
+      "tag": "h4",
+      "text": "Agent Computers: Delegate, Don’t Just Operate"
+    },
+    {
+      "tag": "h2",
+      "text": "Stay Ready as AI Evolves"
+    },
+    {
+      "tag": "h4",
+      "text": "A Practical Guide for IT Leaders: Modern Infrastructure for the AI Era"
+    },
+    {
+      "tag": "h4",
+      "text": "The AI Ready Enterprise"
+    },
+    {
+      "tag": "h2",
+      "text": "You’re Not Advancing AI Alone"
+    },
+    {
+      "tag": "h3",
+      "text": "Meta and AMD Advancing AI Infrastructure Through Deep Engineering Collaboration"
+    },
+    {
+      "tag": "h3",
+      "text": "AMD and OpenAl: Collaborating Across Every Layer of the Stack"
+    },
+    {
+      "tag": "h3",
+      "text": "AT&T Achieves Outstanding Efficiency for AI Training with AMD"
+    },
+    {
+      "tag": "h3",
+      "text": "Cisco and AMD Advance AI-Driven Healthcare"
+    },
+    {
+      "tag": "h3",
+      "text": "Hitachi Modernizes Global Employee Computing with AMD PRO"
+    },
+    {
+      "tag": "h3",
+      "text": "TensorWave: Reliable, Resilient, Cost-Optimized AI Cloud"
+    },
+    {
+      "tag": "h3",
+      "text": "Meta and AMD Advancing AI Infrastructure Through Deep Engineering Collaboration"
+    },
+    {
+      "tag": "h3",
+      "text": "AMD and OpenAl: Collaborating Across Every Layer of the Stack"
+    },
+    {
+      "tag": "h3",
+      "text": "AT&T Achieves Outstanding Efficiency for AI Training with AMD"
+    },
+    {
+      "tag": "h3",
+      "text": "Cisco and AMD Advance AI-Driven Healthcare"
+    },
+    {
+      "tag": "h3",
+      "text": "Hitachi Modernizes Global Employee Computing with AMD PRO"
+    },
+    {
+      "tag": "h3",
+      "text": "TensorWave: Reliable, Resilient, Cost-Optimized AI Cloud"
+    },
+    {
+      "tag": "h3",
+      "text": "Meta and AMD Advancing AI Infrastructure Through Deep Engineering Collaboration"
+    },
+    {
+      "tag": "h3",
+      "text": "AMD and OpenAl: Collaborating Across Every Layer of the Stack"
+    },
+    {
+      "tag": "h3",
+      "text": "AT&T Achieves Outstanding Efficiency for AI Training with AMD"
+    },
+    {
+      "tag": "h3",
+      "text": "Cisco and AMD Advance AI-Driven Healthcare"
+    },
+    {
+      "tag": "h3",
+      "text": "Hitachi Modernizes Global Employee Computing with AMD PRO"
+    },
+    {
+      "tag": "h3",
+      "text": "TensorWave: Reliable, Resilient, Cost-Optimized AI Cloud"
+    },
+    {
+      "tag": "h2",
+      "text": "Resources"
+    },
+    {
+      "tag": "h3",
+      "text": "Explore AMD Tools and Expertise for Your AI Journey"
+    },
+    {
+      "tag": "h3",
+      "text": "Developer Central"
+    },
+    {
+      "tag": "h3",
+      "text": "AI Developer Program"
+    },
+    {
+      "tag": "h3",
+      "text": "AMD Silo AI"
+    },
+    {
+      "tag": "h3",
+      "text": "Latest Blogs"
+    },
+    {
+      "tag": "h6",
+      "text": "Company"
+    },
+    {
+      "tag": "h6",
+      "text": "News & Events"
+    },
+    {
+      "tag": "h6",
+      "text": "Resources"
+    },
+    {
+      "tag": "h6",
+      "text": "Partners"
+    },
+    {
+      "tag": "h6",
+      "text": "Investors"
+    }
+  ],
+  "body": [
+    "Products Processors Accelerators Graphics Adaptive SoCs, FPGAs, & SOMs Software, Tools, & Apps Processors Server CPUs EPYC CPU Portfolio Data Center, Cloud & AI Network & Edge Small Business & Hosting Server CPU Specifications Business Systems Ryzen PRO Laptops Ryzen PRO Desktops Workstations PRO Technologies Ryzen AI for Business Personal & Gaming Ryzen Laptops Ryzen Desktops Advantage Gaming Laptops Advantage Gaming Desktops Ryzen Z Series Handhelds Ryzen AI for Consumer Embedded EPYC and Ryzen Partner Directory Resources Product Specifications Enterprise Blogs & Insights Accelerators GPU Accelerators Instinct GPUs Documentation Cloud Graphics Adaptive Accelerators Alveo Data Center Accelerator Cards Telco Accelerator Cards DPU Accelerators Pensando Salina Ethernet Adapters Pensando AI NICs Alveo X3 Series Solarflare Adapters Graphics Workstations Radeon PRO Desktops AMD Advantage Premium Radeon RX Laptops AMD Advantage Premium Radeon Mobile Graphics Resources Product Specifications Documentation Adaptive SoCs, FPGAs, & SOMs Adaptive SoCs & FPGAs Versal Portfolio SoC Portfolio FPGA Portfolio Cost-Optimized Portfolio System-on-Modules (SOMs) Kria SOMs Kria AI Solutions Kria K24 SOM Kria K26 SOM Technologies AI Engine Design Security Digital Signal Processing Functional Safety High Speed Serial Memory Solutions Power Efficiency Resources Intellectual Property Design Hubs Developer Hub Customer Training Evaluation Boards & Kits Evaluation Boards Boards & Kits Accessories Software, Tools, & Apps Processor Tools MEXT Predictive Memory Software PRO Technologies Ryzen AI Software Ryzen Master Overclocking Utility StoreMI Zen Software Studio Graphics Tools & Apps AMD Software: Adrenalin Edition AMD Software: PRO Edition FidelityFX Radeon ProRender Adaptive SoC & FPGA Tools Design Tools AMD Ross Vivado Software Vitis Software Vitis Model Composer Vitis HLS Vitis AI Embedded Software Power Design Manager Intellectual Property & Apps Pre-Built IP Cores Alveo Accelerator App Store Kria SOM App Store GPU Accelerator Tools & Apps ROCm Open Software Infinity Hub Software Containers Enterprise AI Reference Stack Ethernet Adapter Tools Solarflare Onload Software",
+    "Solutions AI Industries Workloads Gaming AI Overview AI Solutions Advancing Science AMD Silo AI Physical AI Sovereign AI For Data Center & Cloud GPU Accelerators Helios Rackscale Solutions Server Processors For Edge & Endpoints Ryzen AI for Business Ryzen AI for Consumer Ryzen AI for Embedded Radeon Graphics Cards Adaptive SoCs for Edge Adaptive SoCs for Embedded System-on-Modules (SOMs) For Developers ROCm AI Developer Hub Vitis AI Developer Hub ZenDNN Inference Libraries Ryzen AI Software AI Developer Program AI Academy Ryzen AI Halo Industries Industries Industries Aerospace & Defense Architecture, Engineering, & Construction Automotive Broadcast & Pro AV Data Center Energy Industries Emulation & Prototyping Financial Services Healthcare High-Performance Computing Home & Lifestyle Industries Industrial Manufacturing Media & Entertainment Product Design Public Sector Industries Retail & E-Commerce Robotics Semiconductor Telco & Networking Test & Measurement Workloads Workloads AI Cloud Computing Database & Analytics Embedded Computing HCI & Virtualization Infrastructure Acceleration Networking Solutions Quantum Computing Gaming Gaming Gaming with AMD Featured Games Systems Advantage Gaming Systems Gaming Desktops Gaming Laptops Gaming Handhelds Technologies Smart Technologies AMD FSR FreeSync HYPR-RX Resources AMD Gaming Community AMD Software: Adrenalin Edition",
+    "Resources & Support Downloads Developer Resources Partner Resources Support Downloads EPYC Processors Client & Data Center Tech Docs EPYC White Papers & Briefs EPYC Tuning Guides Radeon Graphics & AMD Chipsets Drivers Radeon ProRender Plug-ins PRO Certified ISV Applications Adaptive SoCs & FPGAs Vivado Design Suite Vitis Software Platform Vitis Accelerated Libraries Vitis Embedded Platforms Embedded Software Device Models Package Pinout Files Power Design Manager Alveo Accelerators & Kria SOMs Alveo Package Files Alveo App Store Kria App Store Ryzen Processors Ryzen Master Overclocking Utility StoreMI PRO Manageability Tools for IT Administrators Ethernet Adapters Solarflare Software & Downloads Developer Resources Overview Developer Central AI Developer Program AI Academy AI Playbooks Processors Zen Software Studio EPYC Tuning Guides EPYC Whitepapers & Briefs Ryzen AI Software Accelerators ROCm AI Developer Hub ROCm Documentation Enterprise AI Reference Stack Infinity Hub Software Containers Pensando DPUs Embedded Products Vivado Design Suite Vitis Software Developer Tools Vitis AI Developer Hub Documentation Product Training Embedded Partner Solutions Graphics GPUOpen Open Source Tools Documentation Partner Resources Overview Partner Hub Home AMD Partner Network Resources by Product AMD Instinct EPYC Ryzen PRO Ryzen Ryzen Threadripper Radeon PRO Radeon Resources by Type Partner Insights Articles AMD Arena Training Meet the Experts Webinars Marketing Materials Partner FAQs About Our Partners Partner Ecosystems & Solutions Authorized Distributors Support AMD Global Support Support Home Technical Information Portal Warranty Services Product Specifications Product Security (PSIRT) Processors & Graphics Product Support Knowledge Base Technical & Warranty Help PC & Processors Community Drivers & Software Downloads Accelerators Alveo Product Support Pensando Product Support Solarflare Product Support Adaptive SoCs & FPGAs Product Support Knowledge Base Community Forums Design Hubs Product Return",
+    "Shop Shop AMD Shop AMD Gaming & Personal Computing Ryzen Processors Promotions & Bundles Shop All Adaptive & Embedded Computing System-on-Modules (SOMs) Data Center Accelerator Cards Adaptive SoC & FPGA Evaluation Kits Get AMD Fan Gear Visit the Store Shop Our Retail Partners Ryzen Processors Radeon Graphics Cards Advantage Laptops Advantage Desktops Gaming Handhelds",
+    "AI Solutions",
+    "Confidently Build Your AI Business Outcomes",
+    "AI is reshaping every business function. AMD helps you move from ambition to outcomes with a trusted, open, and flexible compute foundation built for real-world AI.",
+    "The AI Challenge",
+    "Why AMD",
+    "Development",
+    "Get Started",
+    "Customer Success Stories",
+    "The Challenge Ahead",
+    "AI expectations are rising fast – and the pressure is specific: commit to an AI strategy that is ambitious, credible, and future-ready, while managing unknown costs, governance requirements, sustainability limits, and infrastructure maturity gaps. As AI agents take on more autonomous roles across your business, your infrastructure must handle concurrent, multi-model workloads at speed without spiraling budgets. AMD helps leaders solve the key challenges to AI adoption and optimization.",
+    "Will this platform scale as AI evolves?",
+    "How do we avoid lock-in?",
+    "Can we manage cost, power, and complexity?",
+    "How do we move from pilots to production?",
+    "Why AMD",
+    "Broadest Portfolio – Agentic AI Ready",
+    "Run AI on the right engine with AMD EPYC server CPUs, AMD Instinct GPUs, AMD RyzenAI processors, adaptive computing, networking, ROCm software, and full-stack solutions. AMD is optimized for efficient inference scaling, agentic workflow framing, and real-world deployment – the workloads enterprises actually run at scale, not just frontier model training.",
+    "No Vendor Lock-In",
+    "Build with more choice through open software, standards-based development, leading frameworks, cloud providers, OEMs, ISVs, and ecosystem partners. Avoid the cost and complexity of proprietary-only stacks—AMD is built on open standards so your infrastructure stays adaptable as AI evolves. An ecosystem that evolves with you, not around you.",
+    "Leadership Performance and Cost",
+    "AMD Instinct accelerators deliver industry-leading performance-per-watt, giving you more tokens per dollar and a lower TCO across your AI infrastructure. Scale AI without hitting power or budget walls—high performance with low environmental impact.",
+    "Deployment Options",
+    "From cloud to data center to edge and AI PCs, AMD helps you build AI where it makes the most sense for your business.",
+    "Cloud AI",
+    "Choose AMD-based virtual machines (VMs) to achieve performance and OPEX advantages in your preferred cloud.",
+    "Data Center AI",
+    "Solve for existing tech debt, manage data readiness, security, and compliance, and find the right-sized solution for your specific data center needs.",
+    "Regulated and Sovereign AI",
+    "Build governed AI capabilities to support data control, ecosystem resilience, governance, resilience, and jurisdictional requirements.",
+    "Hybrid AI",
+    "Flexible architectures that help organizations deploy AI across on-premises, cloud, and hybrid environments while preserving portability and control.",
+    "Edge and Embedded AI",
+    "Adaptive and embedded compute that brings AI closer to data, decisions, and devices.",
+    "AI PCs and Workstations",
+    "Local AI experiences with responsive performance to support the on-device agentic AI tasks your workforce needs – without sending sensitive data to the cloud.",
+    "Get Started",
+    "AI will keep changing. AMD helps you stay ready with open, flexible, efficient infrastructure designed to evolve with new models, workloads, and business needs.",
+    "Free eBook Download",
+    "Modernize AI infrastructure with AMD: build open, scalable, energy-efficient platforms that accelerate business outcomes from data center to edge. Learn more in this eBook for IT leaders.",
+    "Free Ebook Download",
+    "Learn how enterprises modernize IT infrastructure for AI, overcome adoption obstacles, and build scalable, efficient foundations with AMD.",
+    "Customer Success Stories",
+    "See How AMD Helps Customers Move Forward",
+    "AMD and Meta have built one of the industry's deepest AI infrastructure engineering partnerships, collaborating across silicon, systems, networking, software and open AI infrastructure.",
+    "At Advancing Al, AMD and OpenAI demonstrated that their strategic partnership is advancing from roadmap alignment to technical execution.",
+    "AMD and Meta have built one of the industry's deepest AI infrastructure engineering partnerships, collaborating across silicon, systems, networking, software and open AI infrastructure.",
+    "At Advancing Al, AMD and OpenAI demonstrated that their strategic partnership is advancing from roadmap alignment to technical execution.",
+    "AMD and Meta have built one of the industry's deepest AI infrastructure engineering partnerships, collaborating across silicon, systems, networking, software and open AI infrastructure.",
+    "At Advancing Al, AMD and OpenAI demonstrated that their strategic partnership is advancing from roadmap alignment to technical execution.",
+    "Access development platforms, SDKs, libraries, tools, frameworks, technical docs, and more.",
+    "Access cloud credits, premium training, and a community of developers building the future of AI on AMD hardware.",
+    "See how AMD helps customers develop and deploy advanced AI solutions for leadership compute platforms.",
+    "Browse the latest in thought leadership and technical expertise from AMD.",
+    "Linkedin",
+    "AMD AI Server Ryzen Radeon Embedded Gaming",
+    "Instagram",
+    "AMD Developers Gaming",
+    "Facebook",
+    "Developers Gaming",
+    "Subscriptions",
+    "About AMD",
+    "Management Team",
+    "Corporate Responsibility",
+    "Careers",
+    "Contact Us",
+    "Newsroom",
+    "Events",
+    "Media Library",
+    "Developer Central",
+    "Blogs",
+    "Case Studies",
+    "Webinars",
+    "Explore Resources",
+    "AMD Partner Hub",
+    "Authorized Distributors",
+    "AMD University Program",
+    "Investor Relations",
+    "Financial Information",
+    "Board of Directors",
+    "Governance Documents",
+    "SEC Filings",
+    "Terms and Conditions",
+    "Privacy",
+    "Trademarks",
+    "Supply Chain Transparency",
+    "Fair & Open Competition",
+    "UK Tax Strategy",
+    "Cookies Policy",
+    "Your Opt-Out Rights"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "AMD Website Accessibility Statement",
+      "href": "/en/site-notifications/accessibility-statement.html"
+    },
+    {
+      "label": "Products",
+      "href": "#"
+    },
+    {
+      "label": "Solutions",
+      "href": "#"
+    },
+    {
+      "label": "Resources & Support",
+      "href": "#"
+    },
+    {
+      "label": "Shop",
+      "href": "#"
+    },
+    {
+      "label": "EN",
+      "href": "#"
+    },
+    {
+      "label": "The AI Challenge",
+      "href": "#challenge"
+    },
+    {
+      "label": "Why AMD",
+      "href": "#why-amd"
+    },
+    {
+      "label": "Development",
+      "href": "#development"
+    },
+    {
+      "label": "Get Started",
+      "href": "#get-started"
+    },
+    {
+      "label": "Customer Success Stories",
+      "href": "#customer-stories"
+    },
+    {
+      "label": "AMD EPYC",
+      "href": "/en/products/processors/server/epyc/ai.html"
+    },
+    {
+      "label": "AMD Instinct",
+      "href": "/en/products/accelerators/instinct.html"
+    },
+    {
+      "label": "AMD RyzenAI",
+      "href": "/en/products/processors/business-systems/ryzen-ai.html"
+    },
+    {
+      "label": "adaptive computing",
+      "href": "/en/products/adaptive-socs-and-fpgas/soc.html"
+    },
+    {
+      "label": "networking",
+      "href": "/en/solutions/data-center/networking.html"
+    },
+    {
+      "label": "ROCm software",
+      "href": "/en/developer/resources/rocm-hub.html"
+    },
+    {
+      "label": "full-stack",
+      "href": "/en/solutions/ai.html"
+    },
+    {
+      "label": "open software",
+      "href": "/en/products/software/rocm.html"
+    },
+    {
+      "label": "standards-based development",
+      "href": "/en/developer.html"
+    },
+    {
+      "label": "ISVs",
+      "href": "/en/ecosystem/isv.html"
+    },
+    {
+      "label": "Cloud Computing",
+      "href": "/en/solutions/data-center/cloud-computing.html"
+    },
+    {
+      "label": "Data Center",
+      "href": "/en/solutions/data-center.html"
+    },
+    {
+      "label": "Sovereign AI",
+      "href": "/en/solutions/ai/sovereign-ai.html"
+    },
+    {
+      "label": "AI Edge",
+      "href": "/en/products/adaptive-socs-and-fpgas/versal/ai-edge-series.html"
+    },
+    {
+      "label": "Business Systems",
+      "href": "/en/products/processors/business-systems.html"
+    },
+    {
+      "label": "Get Guide",
+      "href": "/en/solutions/data-center/insights/practical-guide-for-it-leaders-modern-infrastructure-ai.html"
+    },
+    {
+      "label": "Get Guide",
+      "href": "/en/solutions/data-center/insights/amd-building-ai-ready-enterprise-ebook.html"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/meta-ai-infrastructure-update"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/meta-ai-infrastructure-update"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/meta-ai-infrastructure-update"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html"
+    },
+    {
+      "label": "View Case Study",
+      "href": "/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html"
+    },
+    {
+      "label": "See More Stories",
+      "href": "/en/resources/case-studies.html#sortCriteria=%40amd_release_date%20descending"
+    },
+    {
+      "label": "Learn More",
+      "href": "/en/developer.html"
+    },
+    {
+      "label": "Learn More",
+      "href": "https://developer.amd.com/ai-developer-program/"
+    },
+    {
+      "label": "Learn More",
+      "href": "/en/solutions/ai/silo-ai.html"
+    },
+    {
+      "label": "View Blogs",
+      "href": "/en/search/blogs.html#sortCriteria=%40amd_release_date%20descending"
+    },
+    {
+      "label": "Subscribe to the latest news from AMD",
+      "href": "/en/preferences/sign-up.html"
+    },
+    {
+      "label": "Linkedin",
+      "href": "https://www.linkedin.com/company/amd"
+    },
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/amd"
+    },
+    {
+      "label": "Facebook",
+      "href": "http://www.facebook.com/amd"
+    },
+    {
+      "label": "Subscriptions",
+      "href": "https://www.amd.com/en/preferences.html"
+    },
+    {
+      "label": "Company",
+      "href": "#!"
+    },
+    {
+      "label": "About AMD",
+      "href": "/en/corporate.html"
+    },
+    {
+      "label": "Management Team",
+      "href": "/en/corporate/leadership.html"
+    },
+    {
+      "label": "Corporate Responsibility",
+      "href": "/en/corporate/corporate-responsibility.html"
+    },
+    {
+      "label": "Careers",
+      "href": "/en/corporate/careers.html"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/en/corporate/contacts.html"
+    },
+    {
+      "label": "News & Events",
+      "href": "#!"
+    },
+    {
+      "label": "Newsroom",
+      "href": "https://newsroom.amd.com/"
+    },
+    {
+      "label": "Events",
+      "href": "/en/corporate/events.html"
+    },
+    {
+      "label": "Media Library",
+      "href": "/en/newsroom/media-library.html"
+    },
+    {
+      "label": "Resources",
+      "href": "#!"
+    },
+    {
+      "label": "Developer Central",
+      "href": "/en/developer.html"
+    },
+    {
+      "label": "Blogs",
+      "href": "/en/blogs.html"
+    },
+    {
+      "label": "Case Studies",
+      "href": "/en/resources/case-studies.html"
+    },
+    {
+      "label": "Webinars",
+      "href": "https://webinar.amd.com/meet-the-experts-hub/en/home"
+    },
+    {
+      "label": "Explore Resources",
+      "href": "/en/resources.html"
+    },
+    {
+      "label": "Partners",
+      "href": "#!"
+    },
+    {
+      "label": "AMD Partner Hub",
+      "href": "/en/partner.html"
+    },
+    {
+      "label": "Authorized Distributors",
+      "href": "/en/partner/about-partners/authorized-distributors.html"
+    },
+    {
+      "label": "AMD University Program",
+      "href": "/en/corporate/university-program.html"
+    },
+    {
+      "label": "Investors",
+      "href": "#!"
+    },
+    {
+      "label": "Investor Relations",
+      "href": "https://ir.amd.com/"
+    },
+    {
+      "label": "Financial Information",
+      "href": "https://ir.amd.com/financial-information"
+    },
+    {
+      "label": "Board of Directors",
+      "href": "https://ir.amd.com/leadership-governance/board-of-directors"
+    },
+    {
+      "label": "Governance Documents",
+      "href": "https://ir.amd.com/leadership-governance/governance-documents"
+    },
+    {
+      "label": "SEC Filings",
+      "href": "https://ir.amd.com/sec-filings"
+    },
+    {
+      "label": "Terms and Conditions",
+      "href": "/en/legal/copyright.html"
+    },
+    {
+      "label": "Privacy",
+      "href": "/en/legal/privacy.html"
+    },
+    {
+      "label": "Trademarks",
+      "href": "/en/legal/trademarks.html"
+    },
+    {
+      "label": "Supply Chain Transparency",
+      "href": "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/supply-chain-transparency.pdf"
+    },
+    {
+      "label": "Fair & Open Competition",
+      "href": "/en/legal/competition.html"
+    },
+    {
+      "label": "UK Tax Strategy",
+      "href": "https://www.amd.com/content/dam/amd/en/documents/corporate/amd-uk-tax-strategy.pdf"
+    },
+    {
+      "label": "Cookies Policy",
+      "href": "/en/legal/cookies.html"
+    },
+    {
+      "label": "Your Opt-Out Rights",
+      "href": "#cookiessettings"
+    },
+    {
+      "label": "Feedback",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.amd.com/en/solutions/ai.html#",
+    "https://www.amd.com/en/site-notifications/accessibility-statement.html",
+    "https://www.amd.com/en.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-386f954cff-item-7fd7783542-collapse",
+    "https://www.amd.com/en/products/processors/server/epyc.html",
+    "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html",
+    "https://www.amd.com/en/products/processors/server/epyc/network-edge.html",
+    "https://www.amd.com/en/products/processors/server/epyc/small-business.html",
+    "https://www.amd.com/en/products/specifications/server-processor.html",
+    "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html",
+    "https://www.amd.com/en/products/processors/ryzen-for-professionals.html",
+    "https://www.amd.com/en/products/workstations.html",
+    "https://www.amd.com/en/products/processors/technologies/pro-technologies.html",
+    "https://www.amd.com/en/products/processors/business-systems/ryzen-ai.html",
+    "https://www.amd.com/en/products/processors/laptop/ryzen.html",
+    "https://www.amd.com/en/products/processors/desktops/ryzen.html",
+    "https://www.amd.com/en/gaming/laptops/advantage-premium.html",
+    "https://www.amd.com/en/gaming/desktops/advantage-premium.html",
+    "https://www.amd.com/en/products/processors/handhelds/ryzen-z-series.html",
+    "https://www.amd.com/en/products/processors/consumer/ryzen-ai.html",
+    "https://www.amd.com/en/products/embedded.html",
+    "https://www.amd.com/en/search/partner/embedded-partners.html",
+    "https://www.amd.com/en/products/specifications.html",
+    "https://www.amd.com/en/resources/enterprise.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-386f954cff-item-9a5ba2c03f-collapse",
+    "https://www.amd.com/en/products/accelerators/instinct.html",
+    "https://www.amd.com/en/search/documentation/hub.html#sortCriteria=%40amd_release_date%20descending&f-amd_product_type=Accelerators",
+    "https://www.amd.com/en/products/accelerators/radeon-pro.html",
+    "https://www.amd.com/en/products/accelerators/alveo.html",
+    "https://www.amd.com/en/solutions/telco-and-networking/telco-accelerators.html",
+    "https://www.amd.com/en/products/data-processing-units/pensando.html",
+    "https://www.amd.com/en/products/network-interface-cards/pensando.html",
+    "https://www.amd.com/en/products/accelerators/alveo/x3/a-x3522-p08g-pq-g.html",
+    "https://www.amd.com/en/products/ethernet-adapters.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-386f954cff-item-a162ccaef2-collapse",
+    "https://www.amd.com/en/products/graphics/workstations.html",
+    "https://www.amd.com/en/products/graphics/desktops/radeon.html",
+    "https://www.amd.com/en/products/graphics/laptops/radeon.html",
+    "https://gpuopen.com/learn/",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-386f954cff-item-89a4ef27bd-collapse",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/soc.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/fpga.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/cost-optimized-portfolio.html",
+    "https://www.amd.com/en/products/system-on-modules/kria.html",
+    "https://www.amd.com/en/products/system-on-modules/kria/ai.html",
+    "https://www.amd.com/en/products/system-on-modules/kria/k24.html",
+    "https://www.amd.com/en/products/system-on-modules/kria/k26.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/ai-engine.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/design-security.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/digital-signal-processing.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/functional-safety.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/high-speed-serial.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/memory.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/technologies/power-efficiency.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/intellectual-property.html",
+    "https://docs.amd.com/v/u/en-US/ug1776-adaptive-computing-design-hubs-lp",
+    "https://www.amd.com/en/developer/browse-by-product-type/adaptive-resources.html",
+    "https://learningcatalog-amd.netexam.com/",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/evaluation-boards.html",
+    "https://www.amd.com/en/search/adaptive-socs-and-fpgas/boards.html#f-amd_product_board_type=Accessories",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-386f954cff-item-bdabeadece-collapse",
+    "https://www.amd.com/en/products/software/mext.html",
+    "https://www.amd.com/en/products/software/ryzen-ai-software.html",
+    "https://www.amd.com/en/products/software/ryzen-master.html",
+    "https://www.amd.com/en/products/software/storemi.html",
+    "https://www.amd.com/en/developer/zen-software-studio.html",
+    "https://www.amd.com/en/products/software/adrenalin.html",
+    "https://www.amd.com/en/pro-edition.html",
+    "https://www.amd.com/en/products/graphics/technologies/fidelityfx.html",
+    "https://www.amd.com/en/products/graphics/software/radeon-prorender.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas.html",
+    "https://www.amd.com/en/products/software/ross-agentic-ai.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-model-composer.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis/vitis-hls.html",
+    "https://www.amd.com/en/products/software/vitis-ai.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/embedded-software.html",
+    "https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/power-design-manager.html",
+    "https://www.amd.com/en/developer/resources/alveo-apps/all-apps.html",
+    "https://www.amd.com/en/developer/resources/kria-apps.html",
+    "https://www.amd.com/en/products/software/rocm.html",
+    "https://www.amd.com/en/developer/resources/infinity-hub.html",
+    "https://www.amd.com/en/products/software/enterprise-ai-reference-stack.html",
+    "https://www.amd.com/en/products/ethernet-adapters/onload.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-cd2f56756e-item-5f064e1f45-collapse",
+    "https://www.amd.com/en/solutions/ai.html",
+    "https://www.amd.com/en/solutions/ai/advancing-science.html",
+    "https://www.amd.com/en/solutions/ai/silo-ai.html",
+    "https://www.amd.com/en/solutions/ai/physical-ai.html",
+    "https://www.amd.com/en/solutions/ai/sovereign-ai.html",
+    "https://www.amd.com/en/products/rackscale-solutions/helios.html",
+    "https://www.amd.com/en/products/processors/server/epyc/ai.html",
+    "https://www.amd.com/en/products/embedded/ryzen-ai.html",
+    "https://www.amd.com/en/products/graphics/radeon-ai.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal/gen2/ai-edge-series.html",
+    "https://www.amd.com/en/developer/resources/rocm-hub.html",
+    "https://www.amd.com/en/developer/resources/vitis-ai.html",
+    "https://www.amd.com/en/developer/zendnn.html",
+    "https://www.amd.com/en/developer/resources/ryzen-ai-software.html",
+    "https://developer.amd.com/ai-developer-program",
+    "https://developer.amd.com/amd-ai-academy",
+    "https://www.amd.com/en/products/processors/desktops/ryzen/ryzen-ai-halo.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-cd2f56756e-item-473082234e-collapse",
+    "https://www.amd.com/en/solutions/aerospace-and-defense.html",
+    "https://www.amd.com/en/solutions/architecture-engineering-and-construction.html",
+    "https://www.amd.com/en/solutions/automotive.html",
+    "https://www.amd.com/en/solutions/broadcast-and-pro-av.html",
+    "https://www.amd.com/en/solutions/data-center.html",
+    "https://www.amd.com/en/solutions/energy.html",
+    "https://www.amd.com/en/solutions/emulation-prototyping.html",
+    "https://www.amd.com/en/solutions/financial-services.html",
+    "https://www.amd.com/en/solutions/healthcare.html",
+    "https://www.amd.com/en/solutions/high-performance-computing.html",
+    "https://www.amd.com/en/solutions/home-and-lifestyle.html",
+    "https://www.amd.com/en/solutions/industrial.html",
+    "https://www.amd.com/en/solutions/manufacturing.html",
+    "https://www.amd.com/en/solutions/media-and-entertainment.html",
+    "https://www.amd.com/en/solutions/product-design.html",
+    "https://www.amd.com/en/solutions/public-sector.html",
+    "https://www.amd.com/en/solutions/retail-and-ecommerce.html",
+    "https://www.amd.com/en/solutions/robotics.html",
+    "https://www.amd.com/en/solutions/semiconductor.html",
+    "https://www.amd.com/en/solutions/telco-and-networking.html",
+    "https://www.amd.com/en/solutions/test-and-measurement.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-cd2f56756e-item-7ace91741c-collapse",
+    "https://www.amd.com/en/solutions/data-center/cloud-computing.html",
+    "https://www.amd.com/en/solutions/database-and-analytics.html",
+    "https://www.amd.com/en/solutions/embedded-computing.html",
+    "https://www.amd.com/en/solutions/hci-and-virtualization.html",
+    "https://www.amd.com/en/solutions/data-center/infrastructure-acceleration.html",
+    "https://www.amd.com/en/solutions/data-center/networking.html",
+    "https://www.amd.com/en/solutions/quantum-computing.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-cd2f56756e-item-c7064786cc-collapse",
+    "https://www.amd.com/en/gaming.html",
+    "https://www.amd.com/en/gaming/featured-games.html",
+    "https://www.amd.com/en/gaming/advantage.html",
+    "https://www.amd.com/en/gaming/desktops.html",
+    "https://www.amd.com/en/gaming/laptops.html",
+    "https://www.amd.com/en/gaming/handhelds.html",
+    "https://www.amd.com/en/gaming/technologies/smart-technologies.html",
+    "https://www.amd.com/en/products/graphics/technologies/fidelityfx/super-resolution.html",
+    "https://www.amd.com/en/products/graphics/technologies/freesync.html",
+    "https://www.amd.com/en/products/software/adrenalin/hypr-rx.html",
+    "https://www.amdgaming.com/",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-a58a50d2a0-item-f2931226c7-collapse",
+    "https://www.amd.com/en/search/documentation/hub.html#sortCriteria=%40amd_release_date%20descending&f-amd_archive_status=Active&f-amd_audience=Technical",
+    "https://www.amd.com/en/search/documentation/hub.html#sortCriteria=%40amd_release_date%20descending&f-amd_document_type=Solution%20Briefs,Performance%20Briefs,White%20Papers,Product%20Briefs&f-amd_archive_status=Active&f-amd_product_brand=EPYC,Instinct&f-amd_form_factor=Servers",
+    "https://www.amd.com/en/search/documentation/hub.html#sortCriteria=%40amd_release_date%20descending&f-amd_document_type=Tuning%20Guides&f-amd_archive_status=Active&f-amd_product_brand=EPYC",
+    "https://www.amd.com/en/support/download/drivers.html",
+    "https://www.amd.com/en/search/certified-drivers.html",
+    "https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/development-tools.html",
+    "https://github.com/Xilinx/Vitis_Libraries",
+    "https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/embedded-software.html",
+    "https://www.amd.com/en/support/downloads/adaptive-socs-and-fpgas/device-models.html",
+    "https://www.amd.com/en/developer/resources/adaptive-socs-and-fpgas/package-pinout-files.html",
+    "https://www.amd.com/en/support/downloads/manageability-tools.html",
+    "https://www.amd.com/en/support/ethernet-adapters/solarflare.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-a58a50d2a0-item-8126f0ed47-collapse",
+    "https://www.amd.com/en/developer.html",
+    "https://developer.amd.com/playbooks/",
+    "https://www.amd.com/en/developer/resources/rocm-hub/dev-ai.html",
+    "https://rocm.docs.amd.com/en/latest/",
+    "https://www.amd.com/en/developer/resources/enterprise-ai-reference-stack.html",
+    "https://www.amd.com/en/developer/browse-by-resource-type/software-tools.html#dpu-accelerators",
+    "https://www.amd.com/en/developer/resources/vivado.html",
+    "https://www.amd.com/en/developer/resources/vitis.html",
+    "https://docs.amd.com/",
+    "https://www.amd.com/en/search/partner/embedded-partner-solutions.html",
+    "https://gpuopen.com/",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-a58a50d2a0-item-1866eb47aa-collapse",
+    "https://www.amd.com/en/partner.html",
+    "https://www.amd.com/en/partner/partner-network.html",
+    "https://www.amd.com/en/partner/browse-by-product/instinct-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/epyc-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/ryzen-pro-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/ryzen-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/ryzen-threadripper-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/radeon-pro-resources.html",
+    "https://www.amd.com/en/partner/browse-by-product/radeon-resources.html",
+    "https://www.amd.com/en/partner/browse-by-resource/partner-insights-articles.html",
+    "https://www.amd.com/en/partner/browse-by-resource/amd-arena-training.html",
+    "https://www.amd.com/en/partner/browse-by-resource/meet-the-experts-webinars.html",
+    "https://www.amd.com/en/partner/browse-by-resource/marketing-materials.html",
+    "https://www.amd.com/en/partner/browse-by-resource/faqs.html",
+    "https://www.amd.com/en/partner/about-partners/partner-ecosystems-solutions.html",
+    "https://www.amd.com/en/partner/about-partners/authorized-distributors.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-a58a50d2a0-item-498b9948f9-collapse",
+    "https://www.amd.com/en/support.html",
+    "https://www.amd.com/en/support/warranty.html",
+    "https://www.amd.com/en/resources/product-security.html",
+    "https://www.amd.com/en/forms/contact-us/support.html",
+    "https://www.amd.com/en/resources/support-articles/knowledge-base-search.html",
+    "https://pcforum.amd.com/s/",
+    "https://adaptivesupport.amd.com/s/?language=en_US",
+    "https://www.amd.com/en/support/accelerators/pensando.html",
+    "https://adaptivesupport.amd.com/",
+    "https://adaptivesupport.amd.com/s/knowledge-base",
+    "https://adaptivesupport.amd.com/s/topiccatalog",
+    "https://www.xilinx.com/support/quality/product-return.html",
+    "https://www.amd.com/en/solutions/ai.html#headerMenu-23c6ff2c31-item-de1bf49851-collapse",
+    "https://shop-us-en.amd.com/processors",
+    "https://shop-us-en.amd.com/amd-promotions/",
+    "https://shop-us-en.amd.com/",
+    "https://shop-us-en.amd.com/adaptive-embedded-computing/system-on-modules/",
+    "https://shop-us-en.amd.com/adaptive-embedded-computing/data-center-accelerator-cards/",
+    "https://shop-us-en.amd.com/adaptive-embedded-computing/soc-fpga-evaluation-kits/",
+    "https://amdfanstore.com/",
+    "https://www.amd.com/en/where-to-buy/processors/ryzen.html",
+    "https://www.amd.com/en/where-to-buy/graphics/radeon.html",
+    "https://account.amd.com/en/profile.html",
+    "https://www.amd.com/en/registration/create-account.html",
+    "https://www.amd.com/zh-cn/solutions/ai.html",
+    "https://www.amd.com/zh-tw/solutions/ai.html",
+    "https://www.amd.com/fr/solutions/ai.html",
+    "https://www.amd.com/de/solutions/ai.html",
+    "https://www.amd.com/ja/solutions/ai.html",
+    "https://www.amd.com/ko/solutions/ai.html",
+    "https://www.amd.com/pt/solutions/ai.html",
+    "https://www.amd.com/es/solutions/ai.html",
+    "https://www.amd.com/en/solutions/ai.html#challenge",
+    "https://www.amd.com/en/solutions/ai.html#why-amd",
+    "https://www.amd.com/en/solutions/ai.html#development",
+    "https://www.amd.com/en/solutions/ai.html#get-started",
+    "https://www.amd.com/en/solutions/ai.html#customer-stories",
+    "https://www.amd.com/en/ecosystem/isv.html",
+    "https://www.amd.com/en/products/adaptive-socs-and-fpgas/versal/ai-edge-series.html",
+    "https://www.amd.com/en/products/processors/business-systems.html",
+    "https://www.amd.com/en/solutions/data-center/insights/practical-guide-for-it-leaders-modern-infrastructure-ai.html",
+    "https://www.amd.com/en/solutions/data-center/insights/amd-building-ai-ready-enterprise-ebook.html",
+    "https://newsroom.amd.com/news/meta-ai-infrastructure-update",
+    "https://newsroom.amd.com/news/aai-2026-openai-update/",
+    "https://www.amd.com/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html",
+    "https://www.amd.com/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html",
+    "https://www.amd.com/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html",
+    "https://www.amd.com/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html",
+    "https://www.amd.com/en/resources/case-studies.html#sortCriteria=%40amd_release_date%20descending",
+    "https://developer.amd.com/ai-developer-program/",
+    "https://www.amd.com/en/search/blogs.html#sortCriteria=%40amd_release_date%20descending",
+    "https://amd.cventevents.com/event/8c01f0f1-2830-454c-8570-863b8929ff76/welcome_new?utm_source=AMD&utm_medium=Website&utm_campaign=WorldTour26_BaseSite&utm_content=Banner",
+    "https://www.amd.com/en/preferences/sign-up.html",
+    "https://www.linkedin.com/company/amd",
+    "https://x.com/AMD",
+    "https://x.com/AIatAMD",
+    "https://x.com/AMDServer",
+    "https://x.com/AMDRyzen",
+    "https://x.com/AMDRadeon",
+    "https://x.com/AMDEmbedded",
+    "https://x.com/AMDGaming",
+    "https://www.instagram.com/amd",
+    "https://www.youtube.com/user/amd",
+    "https://www.youtube.com/@AMDDevCentral",
+    "https://www.youtube.com/@Gaming-AMD",
+    "http://www.facebook.com/amd",
+    "https://discord.com/invite/amd-dev",
+    "https://discord.gg/amd-gaming",
+    "https://www.amd.com/en/preferences.html",
+    "https://www.amd.com/en/solutions/ai.html#!",
+    "https://www.amd.com/en/corporate.html",
+    "https://www.amd.com/en/corporate/leadership.html",
+    "https://www.amd.com/en/corporate/corporate-responsibility.html",
+    "https://www.amd.com/en/corporate/careers.html",
+    "https://www.amd.com/en/corporate/contacts.html",
+    "https://newsroom.amd.com/",
+    "https://www.amd.com/en/corporate/events.html",
+    "https://www.amd.com/en/newsroom/media-library.html",
+    "https://www.amd.com/en/blogs.html",
+    "https://www.amd.com/en/resources/case-studies.html",
+    "https://webinar.amd.com/meet-the-experts-hub/en/home",
+    "https://www.amd.com/en/resources.html",
+    "https://www.amd.com/en/corporate/university-program.html",
+    "https://ir.amd.com/",
+    "https://ir.amd.com/financial-information",
+    "https://ir.amd.com/leadership-governance/board-of-directors",
+    "https://ir.amd.com/leadership-governance/governance-documents",
+    "https://ir.amd.com/sec-filings",
+    "https://www.amd.com/en/legal/copyright.html",
+    "https://www.amd.com/en/legal/privacy.html",
+    "https://www.amd.com/en/legal/trademarks.html",
+    "https://www.amd.com/content/dam/amd/en/documents/corporate/cr/supply-chain-transparency.pdf",
+    "https://www.amd.com/en/legal/competition.html",
+    "https://www.amd.com/content/dam/amd/en/documents/corporate/amd-uk-tax-strategy.pdf",
+    "https://www.amd.com/en/legal/cookies.html",
+    "https://www.amd.com/en/solutions/ai.html#cookiessettings",
+    "https://www.onetrust.com/solutions/consent-and-preferences/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://cdn.userway.org/widgetapp/images/spin_wh.svg",
+        "alt": "Spinner: White decorative",
+        "w": 40,
+        "h": 40
+      },
+      {
+        "src": "https://cdn.userway.org/widgetapp/images/body_wh.svg",
+        "alt": "",
+        "w": 60,
+        "h": 60
+      },
+      {
+        "src": "https://cdn.userway.org/widgetapp/images/spin_wh.svg",
+        "alt": "Spinner: White decorative",
+        "w": 40,
+        "h": 40
+      },
+      {
+        "src": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+        "alt": "AMD Logo",
+        "w": 300,
+        "h": 72
+      },
+      {
+        "src": "https://www.amd.com/content/dam/code/images/cart/empty-cart-icon.svg",
+        "alt": "Empty cart",
+        "w": 127,
+        "h": 112
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/abstract/4719371-abstract-dots-lines-transparent-left-fade.png",
+        "alt": "abstract image",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/covers/5100969-modern-infrastructure-ebook-cover.png",
+        "alt": "A Practical Guide for IT Leaders: Modern Infrastructure for the AI Era",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/covers/5100969-ai-ready-enterprise-ebook-cover.png",
+        "alt": "The AI Ready Enterprise",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-meta-2026.jpg",
+        "alt": "AMD >< Meta",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-openai-2026.jpg",
+        "alt": "AMD >< OpenAI",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/5066100-atnt-case-study.jpg",
+        "alt": "Person using a laptop in a data center with server racks, blue network graphics, and an AT&T logo overlay.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4641201-cisco-healthcare-thumbnail.jpg",
+        "alt": "Healthcare professional shows tablet to elderly woman with cane on sofa, Cisco logo overlay, home care setting with cushions and shelves.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4797102-hitachi-case-study/4797102-hitachi-case-study.jpg",
+        "alt": "Hitachi Logo",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4775650-amd-tensorwave-case-study.jpg",
+        "alt": "Teal ocean waves with white foam; text “AMD x TensorWave” and “together we advance_” over water background.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-meta-2026.jpg",
+        "alt": "AMD >< Meta",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-openai-2026.jpg",
+        "alt": "AMD >< OpenAI",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/5066100-atnt-case-study.jpg",
+        "alt": "Person using a laptop in a data center with server racks, blue network graphics, and an AT&T logo overlay.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4641201-cisco-healthcare-thumbnail.jpg",
+        "alt": "Healthcare professional shows tablet to elderly woman with cane on sofa, Cisco logo overlay, home care setting with cushions and shelves.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4797102-hitachi-case-study/4797102-hitachi-case-study.jpg",
+        "alt": "Hitachi Logo",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4775650-amd-tensorwave-case-study.jpg",
+        "alt": "Teal ocean waves with white foam; text “AMD x TensorWave” and “together we advance_” over water background.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-meta-2026.jpg",
+        "alt": "AMD >< Meta",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/5100969-AAI-amd-openai-2026.jpg",
+        "alt": "AMD >< OpenAI",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/5066100-atnt-case-study.jpg",
+        "alt": "Person using a laptop in a data center with server racks, blue network graphics, and an AT&T logo overlay.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4641201-cisco-healthcare-thumbnail.jpg",
+        "alt": "Healthcare professional shows tablet to elderly woman with cane on sofa, Cisco logo overlay, home care setting with cushions and shelves.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4797102-hitachi-case-study/4797102-hitachi-case-study.jpg",
+        "alt": "Hitachi Logo",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/logos/partners/case-studies/4775650-amd-tensorwave-case-study.jpg",
+        "alt": "Teal ocean waves with white foam; text “AMD x TensorWave” and “together we advance_” over water background.",
+        "w": 1200,
+        "h": 675
+      },
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-fade-background-2026.jpg",
+        "alt": "",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/522af4e3-8eb6-419a-ab34-33424f162acd/01926d8c-8e61-7bb9-ae17-c2213c05e05f/bcd52fbb-030b-4c74-9a4a-842216073c0c/AMD-Logo-700x394.png",
+        "alt": "Company Logo",
+        "w": 700,
+        "h": 394
+      },
+      {
+        "src": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 45,
+    "cssBackgrounds": [
+      "https://www.amd.com/content/dam/amd/en/images/products/data-centers/5086250-amd-helios-instinct-epyc-pensando.png"
+    ],
+    "modals": [
+      "AI DevDay World Tour October 29, 2026 - March 30 , 2027 AMD AI DevDay is a free AI developer event with hands-on workshops, technical talks, and ROCm certification. Register for a City Near You",
+      "AI DevDay World Tour October 29, 2026 - March 30 , 2027 AMD AI DevDay is a free AI developer event with hands-on workshops, technical talks, and ROCm certification. Register for a City Near You",
+      "Ask AMDHi! How can I help you today?This AI chat may occasionally be inaccurate. By using it, you agree to AMD's Privacy Policy. Conversations may be recorded to operate and improve the service. Do not share sensitive information.",
+      "Opt out of sale of personal data and targeted advertisingWhen you visit our website, we store cookies on your browser to collect information. The information collected might relate to you, your preferences, or your device and is used to make the site work as you expect it to and to provide a more personalized web experience. However, you can choose not to allow certain types of cookies , which may impact your experience of the site and the services we are able to offer. Click on the different category headings to find out more and change our default settings according to your preference. You cannot opt-out of our First Party Strictly Necessary Cookies as they are deployed to ensure the proper functioning of our website (such as prompting the cookie banner and remembering your settings, to log into your account, to redirect you when you log out, etc.). For more information about the First and Third Party Cookies used please follow this link. More informationAllow All Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese are cookies that are technically required for the operation of the Sites. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging into secure areas of the Sites or filling in forms. These cookies store data such as online identifiers (including IP address and device identifiers) along with the information used to operate the Sites. We may estimate your geographic location based on your IP address to help us display the content available in your location and adjust the operation of the Sites.Cookies DetailsSale of Personal Data and Targeted Advertising Sale of Personal Data and Targeted Advertising Third party trackers collect information to use for analytics and to personalize your experience with targeted ads. Under the Colorado CPA, the Virginia CDPA, the Texas DPSA, the Oregon CPA, the Montana CDPA, and the Florida DBR, you have the right to opt-out of the sale of your personal data to third parties, of targeted advertising related processing, and of some types of profiling. You may exercise your rights by using the toggles below. If you opt out, the ads and content that you see may not be as relevant to you. Under the Colorado CPA, you have the right to opt back in to these categories at any time should you initially choose to opt out, and you may do so using the same toggles provided below. For more details on the data we process and how to exercise your rights, and to view information related to required opt-in disclosures, see our Privacy PolicyTargeting Cookies Switch Label labelThese cookies record online identifiers (including IP address and device identifiers), information about your web browser and operating system, website usage activity information (such as information about your visit to the Sites, the pages you have visited, content you have viewed, and the links you have followed), and content-related activity (including the email and newsletter content you view and click on). The information is used to try to make the Sites, emails, and newsletters, and the advertising displayed on them and other websites more relevant to your interests. For instance, when you visit the Sites, these targeting cookies are used by third party providers for remarketing purposes to allow them to show you advertisements for our products when you visit other websites on the internet. Our third party providers may collect and combine information collected through the Sites, emails, and newsletters with other information about your visits to other websites and apps over time, if those websites and apps also use the same providers.Performance Cookies Switch Label labelThese cookies allow us to recognize and count the number of visitors and to see how visitors move around the Sites when they use them. This helps us to understand what areas of the Sites are of interest to you and to improve the way the Sites work, for example, by helping you find what you are looking for easily. We may use third party web analytics providers to help us analyze the use of the Sites, email, and newsletters. These cookies store data such as online identifiers (including IP address and device identifiers), information about your web browser and operating system, website usage activity information (including the frequency of your visits, your actions on the Sites and, if you arrived at any of the Sites from another website, i.e. the URL of that website), and content-related activity (including the email and newsletter content you view and click on). Functionality Cookies Switch Label labelThese cookies are used to recognize you when you return to the Sites. This enables us to remember your preferences (for example, your choice of language or region) or when you register on areas of the Sites, such as our web programs or extranets. These cookies store data such as online identifiers (including IP address and device identifiers) along with the information used to provide the function.Cookies DetailsBack ButtonCookie List Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label Confirm My Choices"
+    ],
+    "videos": [
+      {
+        "src": null,
+        "poster": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-hero-banner-2026.jpg",
+        "autoplay": false,
+        "loop": true,
+        "muted": true
+      }
+    ],
+    "iframes": []
+  },
+  "customProps": {
+    "--bs-blue": "#0d6efd",
+    "--bs-indigo": "#6610f2",
+    "--bs-purple": "#6f42c1",
+    "--bs-pink": "#d63384",
+    "--bs-red": "#dc3545",
+    "--bs-orange": "#fd7e14",
+    "--bs-yellow": "#ffc107",
+    "--bs-green": "#198754",
+    "--bs-teal": "#00c2de",
+    "--bs-cyan": "#0dcaf0",
+    "--bs-white": "#fff",
+    "--bs-gray": "#6c757d",
+    "--bs-gray-dark": "#343a40",
+    "--bs-gray-100": "#f8f9fa",
+    "--bs-gray-200": "#e9ecef",
+    "--bs-gray-300": "#dee2e6",
+    "--bs-gray-400": "#ced4da",
+    "--bs-gray-500": "#adb5bd",
+    "--bs-gray-600": "#6c757d",
+    "--bs-gray-700": "#495057",
+    "--bs-gray-800": "#343a40",
+    "--bs-gray-900": "#212529",
+    "--bs-primary": "#0d6efd",
+    "--bs-secondary": "#6c757d",
+    "--bs-success": "#198754",
+    "--bs-info": "#0dcaf0",
+    "--bs-warning": "#ffc107",
+    "--bs-danger": "#dc3545",
+    "--bs-light": "#f8f9fa",
+    "--bs-dark": "#212529",
+    "--bs-primary-rgb": "13,110,253",
+    "--bs-secondary-rgb": "108,117,125",
+    "--bs-success-rgb": "25,135,84",
+    "--bs-info-rgb": "13,202,240",
+    "--bs-warning-rgb": "255,193,7",
+    "--bs-danger-rgb": "220,53,69",
+    "--bs-light-rgb": "248,249,250",
+    "--bs-dark-rgb": "33,37,41",
+    "--bs-white-rgb": "255,255,255",
+    "--bs-black-rgb": "0,0,0",
+    "--bs-body-color-rgb": "33,37,41",
+    "--bs-body-bg-rgb": "255,255,255",
+    "--bs-font-sans-serif": "system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Open Sans\",\"Liberation Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--bs-font-monospace": "SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+    "--bs-gradient": "linear-gradient(180deg,hsla(0,0%,100%,.15),hsla(0,0%,100%,0))",
+    "--bs-body-font-family": "system-ui,-apple-system,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Open Sans\",\"Liberation Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+    "--bs-body-font-size": "1rem",
+    "--bs-body-font-weight": "400",
+    "--bs-body-line-height": "1.5",
+    "--bs-body-color": "#212529",
+    "--bs-body-bg": "#fff",
+    "--fa-style-family-sharp": "\"Font Awesome 6 Sharp\"",
+    "--fa-font-sharp-solid": "normal 900 1em/1 \"Font Awesome 6 Sharp\"",
+    "--fa-style-family-brands": "\"Font Awesome 6 Brands\"",
+    "--fa-font-brands": "normal 400 1em/1 \"Font Awesome 6 Brands\"",
+    "--dt-row-selected": "13,110,253",
+    "--dt-row-selected-text": "255,255,255",
+    "--dt-row-selected-link": "228,228,228",
+    "--dt-row-stripe": "0,0,0",
+    "--dt-row-hover": "0,0,0",
+    "--dt-column-ordering": "0,0,0",
+    "--dt-header-align-items": "center",
+    "--dt-header-vertical-align": "middle",
+    "--dt-html-background": "#fff",
+    "--chatbot-bottom-offset": "60px",
+    "--q-floating-multimodal-offset": "60px",
+    "--chatbot-bottom-spacing": "calc(30px + 60px)",
+    "--atomic-font-family": "\"Open Sans\",arial,sans-serif",
+    "--atomic-primary": "#000",
+    "--atomic-primary-light": "#636466",
+    "--atomic-on-background": "#1a1a1b",
+    "--atomic-ring-primary": "#e1e1e2",
+    "--atomic-primary-dark": "#27282b",
+    "--atomic-border-radius": ".25rem",
+    "--atomic-border-radius-md": ".5rem",
+    "--atomic-border-radius-lg": ".75rem",
+    "--atomic-border-radius-xl": "1rem",
+    "--atomic-background": "#fff",
+    "--atomic-neutral-light": "#f6f7f9",
+    "--sbw": "0px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 34,
+    "mainTextLen": 46151,
+    "realImageCount": 34,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 6847
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.amd.com",
+        "path": "/libs/cq/i18n/dict.en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 361,
+        "hits": 3,
+        "example": "https://www.amd.com/libs/cq/i18n/dict.en.json",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "www.amd.com",
+        "path": "/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/N7k5wbc5E7JuSb3wSE/DCRTdgwB/KGA/IC2dcZ0Y",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 201,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.amd.com/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/N7k5wbc5E7JuSb3wSE/DCRTdgwB/KGA/IC2dcZ0Y",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "app.qualified.com",
+        "path": "/w/{n}/wTVZrM1NrP9FvcsY/visitor_events",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 14,
+        "example": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "app.qualified.com",
+        "path": "/w/{n}/wTVZrM1NrP9FvcsY/cookie_consent_policy",
+        "query": [
+          "hostname"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/cookie_consent_policy",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "c.go-mpulse.net",
+        "path": "/api/config.json",
+        "query": [
+          "acao",
+          "ak.ai",
+          "d",
+          "key",
+          "plugins",
+          "si",
+          "sl",
+          "t",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 51,
+        "hits": 1,
+        "example": "https://c.go-mpulse.net/api/config.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "static.cloud.coveo.com",
+        "path": "/atomic/v3.59.2/lang/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://static.cloud.coveo.com/atomic/v3.59.2/lang/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2507,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/17a54836-920d-4fc2-a8f6-3f4c299371d1.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/en.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 4011,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 14830,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": 4613,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "o209747.ingest.us.sentry.io",
+        "path": "/api/{hash}/envelope/",
+        "query": [
+          "sentry_client",
+          "sentry_key",
+          "sentry_version"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://o209747.ingest.us.sentry.io/api/4508915056574464/envelope/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "app.qualified.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://app.qualified.com/cdn-cgi/rum",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 12,
+        "example": "https://www.google.com/ccm/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "status": 200,
+        "bytes": 497,
+        "hits": 1,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/static/ot_guard_logo.svg",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "s.yimg.com",
+        "path": "/wi/config/10150318.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2,
+        "hits": 1,
+        "example": "https://s.yimg.com/wi/config/10150318.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_j1osg5yc/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 65,
+        "hits": 1,
+        "example": "https://pixel-config.reddit.com/pixels/t2_j1osg5yc/config",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://alb.reddit.com/rp",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 200,
+        "bytes": null,
+        "hits": 8,
+        "example": "https://www.google.com/rmkt/collect/970020234/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "t.influ2.com",
+        "path": "/u/",
+        "query": [
+          "cb"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 100,
+        "hits": 1,
+        "example": "https://t.influ2.com/u/",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_ee",
+          "_eu",
+          "_gaz",
+          "_ng",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 4,
+        "example": "https://analytics.google.com/g/collect",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 568,
+        "hits": 1,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "api.userway.org",
+        "path": "/api/v1/tunings/cTNiMqlye2",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1331,
+        "hits": 1,
+        "example": "https://api.userway.org/api/v1/tunings/cTNiMqlye2",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "l.sharethis.com",
+        "path": "/pview",
+        "query": [
+          "cms",
+          "description",
+          "event",
+          "fcmp",
+          "fcmpv2",
+          "fpestid",
+          "has_segmentio",
+          "hostname",
+          "lang",
+          "location",
+          "product",
+          "publisher",
+          "sop",
+          "source",
+          "title",
+          "ua",
+          "ua_full_version_list",
+          "ua_mobile",
+          "ua_platform",
+          "url",
+          "uuid",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "status": 301,
+        "bytes": 998,
+        "hits": 1,
+        "example": "https://l.sharethis.com/pview",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "l.sharethis.com",
+        "path": "/sc",
+        "query": [
+          "cms",
+          "description",
+          "event",
+          "fcmp",
+          "fcmpv2",
+          "fpestid",
+          "has_segmentio",
+          "hostname",
+          "lang",
+          "location",
+          "product",
+          "publisher",
+          "samesite",
+          "sop",
+          "source",
+          "title",
+          "ua",
+          "ua_full_version_list",
+          "ua_mobile",
+          "ua_platform",
+          "url",
+          "uuid",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 51,
+        "hits": 1,
+        "example": "https://l.sharethis.com/sc",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "r.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://r.clarity.ms/collect",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "idx.liadm.com",
+        "path": "/idex/did-00bf/any",
+        "query": [
+          "_fbp",
+          "cd",
+          "did",
+          "duid",
+          "pu",
+          "resolve"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "status": 200,
+        "bytes": 245,
+        "hits": 1,
+        "example": "https://idx.liadm.com/idex/did-00bf/any",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "bat.bing.com",
+        "path": "/p/conversions/c/l",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://bat.bing.com/p/conversions/c/l",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws/events",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn.userway.org",
+        "path": "/remediations/consolidated/{n}/DgNSvHFi0fd8MsWn.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn.userway.org/remediations/consolidated/3516466/DgNSvHFi0fd8MsWn.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "js.zi-scripts.com",
+        "path": "/unified/v1/master/getSubscriptions",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://js.zi-scripts.com/unified/v1/master/getSubscriptions",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 302,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://rp.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "bttype",
+          "category",
+          "cv",
+          "did",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "value"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 1219,
+        "hits": 1,
+        "example": "https://www.googleadservices.com/pagead/conversion/11160453440/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "rp4.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "i6",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 13,
+        "hits": 1,
+        "example": "https://rp4.liadm.com/j",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "ws.zoominfo.com",
+        "path": "/pixel/{hash}/",
+        "query": [
+          "iszitag"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://ws.zoominfo.com/pixel/646e591eece3948b9831408e/",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "static.cloud.coveo.com",
+        "count": 68
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 12
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "count": 8
+      },
+      {
+        "host": "cdn.userway.org",
+        "count": 5
+      },
+      {
+        "host": "js.qualified.com",
+        "count": 4
+      },
+      {
+        "host": "connect.facebook.net",
+        "count": 4
+      },
+      {
+        "host": "bat.bing.com",
+        "count": 3
+      },
+      {
+        "host": "munchkin.marketo.net",
+        "count": 2
+      },
+      {
+        "host": "www.youtube.com",
+        "count": 2
+      },
+      {
+        "host": "t.sharethis.com",
+        "count": 2
+      },
+      {
+        "host": "ga.jspm.io",
+        "count": 1
+      },
+      {
+        "host": "s2.go-mpulse.net",
+        "count": 1
+      },
+      {
+        "host": "www.recaptcha.net",
+        "count": 1
+      },
+      {
+        "host": "www.gstatic.com",
+        "count": 1
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "count": 1
+      },
+      {
+        "host": "assets.qualified.com",
+        "count": 1
+      },
+      {
+        "host": "a.quora.com",
+        "count": 1
+      },
+      {
+        "host": "stackcdn.digitaleast.mobi",
+        "count": 1
+      },
+      {
+        "host": "s.yimg.com",
+        "count": 1
+      },
+      {
+        "host": "static.ads-twitter.com",
+        "count": 1
+      },
+      {
+        "host": "www.redditstatic.com",
+        "count": 1
+      },
+      {
+        "host": "www.influ2.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      },
+      {
+        "host": "bat.bing.net",
+        "count": 1
+      },
+      {
+        "host": "engagement-bff-us1.production.env.icims.tools",
+        "count": 1
+      },
+      {
+        "host": "platform-api.sharethis.com",
+        "count": 1
+      },
+      {
+        "host": "tag.demandbase.com",
+        "count": 1
+      },
+      {
+        "host": "www.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "buttons-config.sharethis.com",
+        "count": 1
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "count": 1
+      },
+      {
+        "host": "d-code.liadm.com",
+        "count": 1
+      },
+      {
+        "host": "a.usbrowserspeed.com",
+        "count": 1
+      },
+      {
+        "host": "js.zi-scripts.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "vue",
+      "marketo-forms",
+      "aem-sites"
+    ],
+    "forms": [],
+    "ariaLiveRegions": 6,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": "#"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "#"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "#"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": "#"
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 8,
+      "thirdPartyEndpoints": 29,
+      "thirdPartyScriptHosts": 33,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/en-solutions-ai-html.png",
+  "renderedHtml": "pages/en-solutions-ai-html.html",
+  "slots": {
+    "type": "program",
+    "program-headline": "AI Solutions Start with AMD",
+    "summary": "Explore AMD AI solutions. Build, deploy, and scale AI with open, flexible, and efficient compute for cloud, data center, edge, and AI PCs.",
+    "hero": {
+      "component": "heroExpressive",
+      "breadcrumb": true,
+      "anchorTabs": true,
+      "medium": "background video"
+    },
+    "feature-grid": [
+      {
+        "anchor": "#challenge",
+        "heading": "AI Is Essential. / The Path Is Complex."
+      },
+      {
+        "anchor": "#why-amd",
+        "heading": "Build AI That Performs at Scale – Without the Trade-Offs",
+        "cards": 3
+      },
+      {
+        "anchor": "#development",
+        "heading": "Powering AI Everywhere",
+        "cards": 6
+      },
+      {
+        "anchor": "#get-started",
+        "heading": "Stay Ready as AI Evolves",
+        "cards": 2
+      },
+      {
+        "module": "card-carousel (case studies)",
+        "heading": "You’re Not Advancing AI Alone",
+        "cards": 6,
+        "cta": "See More Stories"
+      }
+    ],
+    "cta-band": {
+      "heading": "Explore AMD Tools and Expertise for Your AI Journey",
+      "tiles": [
+        "Developer Central",
+        "AI Developer Program",
+        "AMD Silo AI",
+        "Latest Blogs"
+      ]
+    }
+  }
+}

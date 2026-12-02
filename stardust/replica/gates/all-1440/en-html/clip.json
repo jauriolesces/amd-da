@@ -1,0 +1,117 @@
+{
+ "url": "https://main--55a26b6d--aemcoder.aem.page/en",
+ "at": "2026-11-17T03:36:03.808Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 9,
+  "offPage": 15,
+  "textNodes": 123,
+  "controls": 101,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card-body > div.news-card-text > p",
+   "text": "amd shares leadership measured inference performance for mi4",
+   "cutMin": 65,
+   "cutMax": 207
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-copy > div.port-card-title > h3#amd-silo-ai",
+   "text": "amd silo ai",
+   "cutMin": 25,
+   "cutMax": 25
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-copy > div.port-card-text > p",
+   "text": "transform ai potential into real-world business results with",
+   "cutMin": 195,
+   "cutMax": 195
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-links > p > a",
+   "text": "silo ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-links > p > a",
+   "text": "silo ai",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "ul.news-slides > li.news-slide > article.news-card > a.news-card-hit",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "div.news-card-body > div.news-card-title > h5#amd-advances-the-instinct-mi400-series-for-ai > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "div.news-card-body > div.news-card-title > h5#amd-advances-the-instinct-mi400-series-for-ai > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": 195,
+   "cutMax": 195
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 77,
+   "textNodes": 165,
+   "controls": 128,
+   "total": 0
+  }
+ }
+}

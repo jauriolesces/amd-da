@@ -1,0 +1,1344 @@
+{
+ "url": "http://localhost:8791/en-html-proposed.html",
+ "at": "2026-11-16T23:32:32.911Z",
+ "width": 360,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 6349,
+ "pageW": 360,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 16,
+  "offPage": 56,
+  "textNodes": 119,
+  "controls": 110,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 221,
+   "path": "li.glide__slide > div.hero-card.card > div.hero-card__content > h3.hero-card__title",
+   "text": "amd showcases 6th gen amd epyc processors",
+   "clipper": "div.hero-card.card",
+   "rect": {
+    "l": 355,
+    "t": 738,
+    "r": 581,
+    "b": 760,
+    "w": 226,
+    "h": 22
+   },
+   "clip": {
+    "l": 339,
+    "t": 557,
+    "r": 633,
+    "b": 953,
+    "w": 294,
+    "h": 396
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 252,
+   "path": "li.glide__slide > div.hero-card.card > div.hero-card__content > p.hero-card__desc",
+   "text": "amd announces the general availability of the 6th gen amd ep",
+   "clipper": "div.hero-card.card",
+   "rect": {
+    "l": 355,
+    "t": 790,
+    "r": 612,
+    "b": 809,
+    "w": 257,
+    "h": 19
+   },
+   "clip": {
+    "l": 339,
+    "t": 557,
+    "r": 633,
+    "b": 953,
+    "w": 294,
+    "h": 396
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 126,
+   "path": "div.hero-card.card > div.hero-card__content > div.hero-card__buttons > a",
+   "text": "read news release",
+   "clipper": "div.hero-card.card",
+   "rect": {
+    "l": 356,
+    "t": 915,
+    "r": 486,
+    "b": 936,
+    "w": 130,
+    "h": 21
+   },
+   "clip": {
+    "l": 339,
+    "t": 557,
+    "r": 633,
+    "b": 953,
+    "w": 294,
+    "h": 396
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 126,
+   "path": "div.hero-card.card > div.hero-card__content > div.hero-card__buttons > a",
+   "text": "read news release",
+   "clipper": "div.hero-card.card",
+   "rect": {
+    "l": 356,
+    "t": 916,
+    "r": 486,
+    "b": 935,
+    "w": 130,
+    "h": 19
+   },
+   "clip": {
+    "l": 339,
+    "t": 557,
+    "r": 633,
+    "b": 953,
+    "w": 294,
+    "h": 396
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 34,
+   "path": "article.port-card > div.port-card__body > div > h3.port-card__title",
+   "text": "edge ai",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 3816,
+    "r": 394,
+    "b": 3838,
+    "w": 57,
+    "h": 22
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 195,
+   "path": "article.port-card > div.port-card__body > div > p.port-card__text",
+   "text": "integrate and accelerate a wide range of embedded, ai-driven",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 3849,
+    "r": 541,
+    "b": 3868,
+    "w": 204,
+    "h": 19
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   },
+   "lines": 5
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 199,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "ryzen™ embedded apus",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 4033,
+    "r": 559,
+    "b": 4057,
+    "w": 222,
+    "h": 24
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 142,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "ryzen™ embedded apus",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 4035,
+    "r": 502,
+    "b": 4054,
+    "w": 165,
+    "h": 19
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 199,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "versal™ ai edge socs",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 4067,
+    "r": 559,
+    "b": 4091,
+    "w": 222,
+    "h": 24
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 118,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "versal™ ai edge socs",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 337,
+    "t": 4069,
+    "r": 478,
+    "b": 4088,
+    "w": 141,
+    "h": 19
+   },
+   "clip": {
+    "l": 321,
+    "t": 3646,
+    "r": 575,
+    "b": 4117,
+    "w": 254,
+    "h": 471
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 219,
+   "path": "ul.glide__slides > li.news-slide > article.news-card > a.news-card__stretch",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 219,
+   "path": "li.news-slide > article.news-card > div.news-card__media > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge - o",
+   "clipper": "div.news-card__media",
+   "rect": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5077,
+    "w": 258,
+    "h": 145
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5077,
+    "w": 258,
+    "h": 145
+   }
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "cut": 183,
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 337,
+    "t": 5094,
+    "r": 543,
+    "b": 5164,
+    "w": 206,
+    "h": 70
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   }
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 183,
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 337,
+    "t": 5094,
+    "r": 543,
+    "b": 5116,
+    "w": 206,
+    "h": 22
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 190,
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__text",
+   "text": "amd, ook ridge national laboratory and hpe bring ai and high",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 337,
+    "t": 5175,
+    "r": 501,
+    "b": 5194,
+    "w": 164,
+    "h": 19
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   },
+   "lines": 5
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "cut": 105,
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__date",
+   "text": "november 16, 2026",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 337,
+    "t": 5285,
+    "r": 465,
+    "b": 5304,
+    "w": 128,
+    "h": 19
+   },
+   "clip": {
+    "l": 321,
+    "t": 4932,
+    "r": 579,
+    "b": 5321,
+    "w": 258,
+    "h": 389
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 255,
+   "y": 5,
+   "w": 16,
+   "h": 17
+  },
+  {
+   "x": 32,
+   "y": 271,
+   "w": 288,
+   "h": 40
+  },
+  {
+   "x": 32,
+   "y": 306,
+   "w": 48,
+   "h": 40
+  },
+  {
+   "x": 80,
+   "y": 306,
+   "w": 183,
+   "h": 40
+  },
+  {
+   "x": 32,
+   "y": 361,
+   "w": 182,
+   "h": 23
+  },
+  {
+   "x": 32,
+   "y": 387,
+   "w": 178,
+   "h": 23
+  },
+  {
+   "x": 67,
+   "y": 458,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 49,
+   "y": 738,
+   "w": 229,
+   "h": 22
+  },
+  {
+   "x": 49,
+   "y": 759,
+   "w": 84,
+   "h": 22
+  },
+  {
+   "x": 49,
+   "y": 790,
+   "w": 254,
+   "h": 19
+  },
+  {
+   "x": 49,
+   "y": 810,
+   "w": 202,
+   "h": 19
+  },
+  {
+   "x": 49,
+   "y": 830,
+   "w": 257,
+   "h": 19
+  },
+  {
+   "x": 49,
+   "y": 850,
+   "w": 208,
+   "h": 19
+  },
+  {
+   "x": 49,
+   "y": 870,
+   "w": 230,
+   "h": 19
+  },
+  {
+   "x": 50,
+   "y": 916,
+   "w": 130,
+   "h": 19
+  },
+  {
+   "x": 355,
+   "y": 738,
+   "w": 226,
+   "h": 22
+  },
+  {
+   "x": 355,
+   "y": 759,
+   "w": 124,
+   "h": 22
+  },
+  {
+   "x": 355,
+   "y": 790,
+   "w": 257,
+   "h": 19
+  },
+  {
+   "x": 355,
+   "y": 810,
+   "w": 238,
+   "h": 19
+  },
+  {
+   "x": 355,
+   "y": 830,
+   "w": 244,
+   "h": 19
+  },
+  {
+   "x": 355,
+   "y": 850,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 356,
+   "y": 916,
+   "w": 130,
+   "h": 19
+  },
+  {
+   "x": 132,
+   "y": 1115,
+   "w": 96,
+   "h": 17
+  },
+  {
+   "x": 73,
+   "y": 1146,
+   "w": 214,
+   "h": 60
+  },
+  {
+   "x": 58,
+   "y": 1221,
+   "w": 245,
+   "h": 23
+  },
+  {
+   "x": 33,
+   "y": 1247,
+   "w": 295,
+   "h": 23
+  },
+  {
+   "x": 28,
+   "y": 1273,
+   "w": 304,
+   "h": 23
+  },
+  {
+   "x": 68,
+   "y": 1299,
+   "w": 223,
+   "h": 23
+  },
+  {
+   "x": 132,
+   "y": 1325,
+   "w": 95,
+   "h": 23
+  },
+  {
+   "x": 60,
+   "y": 1422,
+   "w": 197,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 1454,
+   "w": 157,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 1503,
+   "w": 195,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1527,
+   "w": 172,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1551,
+   "w": 224,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1575,
+   "w": 161,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1599,
+   "w": 217,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1623,
+   "w": 49,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1750,
+   "w": 178,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 1782,
+   "w": 104,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 1831,
+   "w": 172,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1855,
+   "w": 213,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1879,
+   "w": 155,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1903,
+   "w": 217,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1927,
+   "w": 235,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 1951,
+   "w": 87,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2078,
+   "w": 200,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 2110,
+   "w": 141,
+   "h": 32
+  },
+  {
+   "x": 60,
+   "y": 2159,
+   "w": 223,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2183,
+   "w": 222,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2207,
+   "w": 181,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2231,
+   "w": 182,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2255,
+   "w": 236,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2279,
+   "w": 199,
+   "h": 22
+  },
+  {
+   "x": 60,
+   "y": 2303,
+   "w": 37,
+   "h": 22
+  },
+  {
+   "x": 108,
+   "y": 2429,
+   "w": 134,
+   "h": 19
+  },
+  {
+   "x": 26,
+   "y": 2598,
+   "w": 307,
+   "h": 17
+  },
+  {
+   "x": 100,
+   "y": 2629,
+   "w": 160,
+   "h": 60
+  },
+  {
+   "x": 70,
+   "y": 2683,
+   "w": 221,
+   "h": 60
+  },
+  {
+   "x": 70,
+   "y": 2736,
+   "w": 219,
+   "h": 60
+  },
+  {
+   "x": 56,
+   "y": 2811,
+   "w": 247,
+   "h": 23
+  },
+  {
+   "x": 69,
+   "y": 2837,
+   "w": 222,
+   "h": 23
+  },
+  {
+   "x": 55,
+   "y": 2863,
+   "w": 251,
+   "h": 23
+  },
+  {
+   "x": 47,
+   "y": 2889,
+   "w": 267,
+   "h": 23
+  },
+  {
+   "x": 151,
+   "y": 3238,
+   "w": 58,
+   "h": 19
+  },
+  {
+   "x": 134,
+   "y": 3407,
+   "w": 93,
+   "h": 17
+  },
+  {
+   "x": 77,
+   "y": 3443,
+   "w": 205,
+   "h": 35
+  },
+  {
+   "x": 113,
+   "y": 3481,
+   "w": 134,
+   "h": 35
+  },
+  {
+   "x": 40,
+   "y": 3536,
+   "w": 279,
+   "h": 23
+  },
+  {
+   "x": 45,
+   "y": 3562,
+   "w": 270,
+   "h": 23
+  },
+  {
+   "x": 67,
+   "y": 3816,
+   "w": 112,
+   "h": 22
+  },
+  {
+   "x": 67,
+   "y": 3849,
+   "w": 191,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 3869,
+   "w": 211,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 3889,
+   "w": 214,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 3909,
+   "w": 194,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 3929,
+   "w": 111,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 3967,
+   "w": 101,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 4001,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 4035,
+   "w": 166,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 4069,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 3816,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 337,
+   "y": 3849,
+   "w": 204,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 3869,
+   "w": 195,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 3889,
+   "w": 194,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 3909,
+   "w": 218,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 3929,
+   "w": 139,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 4035,
+   "w": 165,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 4069,
+   "w": 141,
+   "h": 19
+  },
+  {
+   "x": 26,
+   "y": 4433,
+   "w": 229,
+   "h": 17
+  },
+  {
+   "x": 26,
+   "y": 4469,
+   "w": 210,
+   "h": 35
+  },
+  {
+   "x": 26,
+   "y": 4524,
+   "w": 304,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 4550,
+   "w": 292,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 4576,
+   "w": 300,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 4602,
+   "w": 151,
+   "h": 23
+  },
+  {
+   "x": 62,
+   "y": 4672,
+   "w": 177,
+   "h": 19
+  },
+  {
+   "x": 26,
+   "y": 4849,
+   "w": 70,
+   "h": 31
+  },
+  {
+   "x": 26,
+   "y": 4883,
+   "w": 62,
+   "h": 31
+  },
+  {
+   "x": 249,
+   "y": 4867,
+   "w": 74,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5094,
+   "w": 192,
+   "h": 22
+  },
+  {
+   "x": 67,
+   "y": 5118,
+   "w": 220,
+   "h": 22
+  },
+  {
+   "x": 67,
+   "y": 5163,
+   "w": 213,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5183,
+   "w": 131,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5203,
+   "w": 220,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5223,
+   "w": 190,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5243,
+   "w": 122,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5285,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5094,
+   "w": 206,
+   "h": 22
+  },
+  {
+   "x": 337,
+   "y": 5118,
+   "w": 193,
+   "h": 22
+  },
+  {
+   "x": 337,
+   "y": 5142,
+   "w": 43,
+   "h": 22
+  },
+  {
+   "x": 337,
+   "y": 5175,
+   "w": 164,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5195,
+   "w": 213,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5215,
+   "w": 208,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5235,
+   "w": 177,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5255,
+   "w": 109,
+   "h": 19
+  },
+  {
+   "x": 337,
+   "y": 5285,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 67,
+   "y": 5576,
+   "w": 227,
+   "h": 19
+  },
+  {
+   "x": 164,
+   "y": 5597,
+   "w": 32,
+   "h": 19
+  },
+  {
+   "x": 26,
+   "y": 5794,
+   "w": 79,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 5836,
+   "w": 123,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 5878,
+   "w": 85,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 5920,
+   "w": 73,
+   "h": 23
+  },
+  {
+   "x": 26,
+   "y": 5962,
+   "w": 78,
+   "h": 23
+  },
+  {
+   "x": 108,
+   "y": 6058,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 157,
+   "y": 6082,
+   "w": 46,
+   "h": 19
+  },
+  {
+   "x": 141,
+   "y": 6106,
+   "w": 78,
+   "h": 19
+  },
+  {
+   "x": 91,
+   "y": 6130,
+   "w": 177,
+   "h": 19
+  },
+  {
+   "x": 99,
+   "y": 6154,
+   "w": 162,
+   "h": 19
+  },
+  {
+   "x": 129,
+   "y": 6178,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 134,
+   "y": 6202,
+   "w": 92,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 6226,
+   "w": 131,
+   "h": 19
+  },
+  {
+   "x": 78,
+   "y": 6278,
+   "w": 205,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "ryzen™ embedded apus",
+   "cutMin": 199,
+   "cutMax": 199
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "ryzen™ embedded apus",
+   "cutMin": 118,
+   "cutMax": 142
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card.card",
+   "path": "li.glide__slide > div.hero-card.card > div.hero-card__content > h3.hero-card__title",
+   "text": "amd showcases 6th gen amd epyc processors",
+   "cutMin": 221,
+   "cutMax": 221
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card.card",
+   "path": "li.glide__slide > div.hero-card.card > div.hero-card__content > p.hero-card__desc",
+   "text": "amd announces the general availability of the 6th gen amd ep",
+   "cutMin": 252,
+   "cutMax": 252
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card.card",
+   "path": "div.hero-card.card > div.hero-card__content > div.hero-card__buttons > a",
+   "text": "read news release",
+   "cutMin": 126,
+   "cutMax": 126
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card.card",
+   "path": "div.hero-card.card > div.hero-card__content > div.hero-card__buttons > a",
+   "text": "read news release",
+   "cutMin": 126,
+   "cutMax": 126
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div > h3.port-card__title",
+   "text": "edge ai",
+   "cutMin": 34,
+   "cutMax": 34
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div > p.port-card__text",
+   "text": "integrate and accelerate a wide range of embedded, ai-driven",
+   "cutMin": 195,
+   "cutMax": 195
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "ul.glide__slides > li.news-slide > article.news-card > a.news-card__stretch",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 219,
+   "cutMax": 219
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-card__media",
+   "path": "li.news-slide > article.news-card > div.news-card__media > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge - o",
+   "cutMin": 219,
+   "cutMax": 219
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 183,
+   "cutMax": 183
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 183,
+   "cutMax": 183
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__text",
+   "text": "amd, ook ridge national laboratory and hpe bring ai and high",
+   "cutMin": 190,
+   "cutMax": 190
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__date",
+   "text": "november 16, 2026",
+   "cutMin": 105,
+   "cutMax": 105
+  }
+ ],
+ "tier": "chrome"
+}

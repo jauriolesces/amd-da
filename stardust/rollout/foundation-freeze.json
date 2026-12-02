@@ -1,0 +1,38 @@
+{
+  "frozenAt": "2026-11-17T03:38:27.641Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "89c36211f5e59196e8663fcab3e6996e46b3ef89e85167af4632ccee30fb5144",
+    "blocks/footer/footer.js": "cb20807796b1de4beb2cd6b97290ab49fd1fea275c4283a7c69f320d6053c67f",
+    "blocks/header/header.css": "25b54f29602071eded8d86f55a0d39ef5dd7973df9ab6ec5892e1ab72a91b3cf",
+    "blocks/header/header.js": "67a6bc09462d6c423beeecd11b5c80abb8f444ba756893534581aaa405e29753",
+    "fonts/encode-sans-semi-condensed-500.woff2": "9231ea2b77193b14a8b6ec21ea2a2ca83e1553516420919ebc671bdd0fbb5358",
+    "fonts/encode-sans-semi-condensed-600.woff2": "940d6983b15fa0d1efce795f810392cdaebbebbd8016c3d2822d3bda1c7afdd6",
+    "fonts/open-sans-v34-latin-500.woff2": "07bbbb7280e2f6b88c095f9de0dd08865b2d6c3bfee3e1e0cda22b14903eeaa5",
+    "fonts/open-sans-v34-latin-600.woff2": "4ffc35ac4d5e3f1546a4c1a879f425f090ff3336e0fce31a39ae4973b5e8c127",
+    "fonts/open-sans-v34-latin-700.woff2": "d1a17abb1a999842fe425e1a4ace9d90f9c18f3595c21a63d89f0611b90cfd72",
+    "fonts/open-sans-v34-latin-ext-500.woff2": "16ab9f3c9956105f5389295d50a5eec19d917b82fa2f4d2b284463c53b32f5a0",
+    "fonts/open-sans-v34-latin-ext-600.woff2": "17ec0c20d179cf39cbbb164c18165e8a35e9678d5602c8c4f6826ff457b0685e",
+    "fonts/open-sans-v34-latin-ext-700.woff2": "bd067b886f4a67dd25c08fe73777bce7f506beb4c09d17d9f036f8a90901efd2",
+    "fonts/open-sans-v34-latin-ext-regular.woff2": "ee901a5f44fcc6ea6ab97fb2751ce51af915d16dd99995a29a5905d2ce4b0831",
+    "fonts/open-sans-v34-latin-regular.woff2": "b34551ae25916c460423b82beb8e0675b27f76a9a2908f18286260fbd6de6681",
+    "head.html": "febf320b5244a1634f688726999064ba4b95335ec71ef14628d4806501baca65",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/carousel.js": "d3961a6fc7b87ab99ada7d04e7bdcff21331320142491101247bc4321e97709d",
+    "scripts/consent-check.js": "a91ed1784ba7b2f8b44ffef97c1218139d7ae5f1951e54466b5b33bcd3a00de0",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "61a437bbaffaa8b5033340dae0c2beccd7b7a153f0bcec6ba4f3e2ea649a6a02",
+    "scripts/scripts.js": "ef3c564eae66673eb7df3e75764b48011838b1904b0774ebfcf1047590a78c13",
+    "styles/fonts.css": "4fd3101eafc50480068d0c1c032ce668b32b7b1ccdf811a38ced9c1f54648107",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "5af10da21897f424c40be0759f64f08ec4d0c8f30b3b04cb2ef3fd45647721cb"
+  }
+}

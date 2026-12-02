@@ -1,0 +1,3194 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-11-17T00:42:37.848Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.amd.com/en.html",
+   "https://www.amd.com/en/solutions/ai.html"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/en.html": {
+   "url": "https://www.amd.com/en.html",
+   "status": 200,
+   "host": "www.amd.com",
+   "title": "AMD ׀ together we advance_AI",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Products",
+     "href": "https://www.amd.com/en.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 8,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Solutions",
+     "href": "https://www.amd.com/en.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 9,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Resources & Support",
+     "href": "https://www.amd.com/en.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 19,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Shop",
+     "href": "https://www.amd.com/en.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 4,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Your Opt-Out Rights",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 19,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "Ask AMD",
+     "textLen": 230,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Cookie Notice",
+     "textLen": 544,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Opt out of sale of personal data and targeted advertising",
+     "textLen": 5300,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 3,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "//t.sharethis.com/a/t_.htm?ver=1.2141.23440&cid=c010&cls=B#cid=c010&cls=B&dmn=www.amd.com&rnd=1794876163429&tt=t.dhj&dhjLcy=171&lbl=pxcel&flbl=pxcel&ll=d&ver=1.2141.23440&ell=d&cck=__stid&pn=%2Fen.htm",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://9910737.fls.doubleclick.net/activityi;src=9910737;type=rtg;cat=rtg_a0;u2=[URL];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ord=1",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://s.company-target.com/s/sync?exc=lr",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "https://i.liadm.com/sync-container?duid=3bbb5750bb4a--01m7kf9hey542gyb29ve5vynrd&ds=did-00bf&euns=1&s=&version=v3.20.0&cd=.amd.com&pv=2e6fd335-cac7-473e-836a-3cda027a4895",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "//t.sharethis.com/a/t_.htm?ver=1.2141.23440&cid=c010&cls=B#cid=c010&cls=B&dmn=www.amd.com&rnd=1794876163429&tt=t.dhj&dhjLcy=171&lbl=pxcel&flbl=pxcel&ll=d&ver=1.2141.23440&ell=d&cck=__stid&pn=%2Fen.html&qs=na&rdn=www.amd.com&rpn=%2Fen.html&rqs=na&ipaddr=MTA0LjI4LjE1Ny4yMjE%3D&cc=US&cont=NA&rc=TX",
+     "title": "pxcelframe",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": "Accessibility Menu",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://9910737.fls.doubleclick.net/activityi;src=9910737;type=rtg;cat=rtg_a0;u2=[URL];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ord=126680474149.24777?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://s.company-target.com/s/sync?exc=lr",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://i.liadm.com/sync-container?duid=3bbb5750bb4a--01m7kf9hey542gyb29ve5vynrd&ds=did-00bf&euns=1&s=&version=v3.20.0&cd=.amd.com&pv=2e6fd335-cac7-473e-836a-3cda027a4895",
+     "title": "data",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.amd.com/en/products/processors/server/epyc.html",
+    "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html",
+    "https://www.amd.com/en/products/processors/server/epyc/network-edge.html",
+    "https://www.amd.com/en/products/processors/server/epyc/small-business.html",
+    "https://www.amd.com/en/products/specifications/server-processor.html",
+    "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html",
+    "https://www.amd.com/en/products/processors/ryzen-for-professionals.html",
+    "https://www.amd.com/en/products/processors/technologies/pro-technologies.html"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "28",
+     "29"
+    ],
+    "adobeDataLayer": [],
+    "CQ": [
+     "CoreComponents"
+    ]
+   },
+   "framework": "vue",
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "Munchkin",
+    "YT",
+    "clarity",
+    "grecaptcha"
+   ],
+   "clientRendered": [
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "AMD Website Accessibility Statement Products Processors Acce"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "AI Solutions Why AMD AI is reshaping every business function"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "AI Solutions Why AMD AI is reshaping every business function"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "AI is reshaping every business function. AMD helps you move "
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Broadest Portfolio of AI Solutions AMD is the only AI partne"
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Open Ecosystem Approach A commitment to open standards and c"
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Proven Leadership in Innovation AMD delivers industry-leadin"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "To help solve the world’s most important challenges, AMD tec"
+    },
+    {
+     "cls": "glide false glide--ltr",
+     "attrs": [
+      "data-component=cmp-carousel"
+     ],
+     "text": "Data Center AI Accelerate AI deployment on-prem and in the c"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Accelerate AI for Developers Developer Central A comprehensi"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Accelerate AI for Developers Developer Central A comprehensi"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Latest News Newsroom AMD Expands Frontier of Scientific Comp"
+    }
+   ],
+   "listingCandidates": [],
+   "inlineScripts": 46,
+   "inlineFetch": false,
+   "mainText": 7679,
+   "domAddedAfterLoad": 291,
+   "hosts": {
+    "www.amd.com": 61,
+    "ga.jspm.io": 1,
+    "download.amd.com": 16,
+    "static.cloud.coveo.com": 71,
+    "newsroom.amd.com": 8,
+    "s2.go-mpulse.net": 1,
+    "www.recaptcha.net": 1,
+    "www.gstatic.com": 1,
+    "c.go-mpulse.net": 1,
+    "geolocation.onetrust.com": 1,
+    "www.googletagmanager.com": 12,
+    "cdn.userway.org": 10,
+    "cookies-data.onetrust.io": 1,
+    "api.userway.org": 3,
+    "munchkin.marketo.net": 2,
+    "9910737.fls.doubleclick.net": 2,
+    "q.quora.com": 1,
+    "t.teads.tv": 1,
+    "pixel.mathtag.com": 1,
+    "tag.demandbase.com": 1,
+    "js.zi-scripts.com": 2,
+    "platform-api.sharethis.com": 1,
+    "www.youtube.com": 2,
+    "s.yimg.com": 2,
+    "privacyportal.onetrust.com": 1,
+    "connect.facebook.net": 4,
+    "www.clarity.ms": 1,
+    "static.ads-twitter.com": 1,
+    "www.redditstatic.com": 1,
+    "stackcdn.digitaleast.mobi": 1,
+    "www.google.com": 30,
+    "ad.doubleclick.net": 1,
+    "a.quora.com": 1,
+    "www.influ2.com": 1,
+    "bat.bing.net": 1,
+    "snap.licdn.com": 1,
+    "s.company-target.com": 1,
+    "id.rlcdn.com": 2,
+    "dsum-sec.casalemedia.com": 3,
+    "pixel.rubiconproject.com": 1,
+    "image2.pubmatic.com": 1,
+    "partners.tremorhub.com": 1,
+    "segments.company-target.com": 2,
+    "c.clarity.ms": 2,
+    "analytics.twitter.com": 3,
+    "t.co": 3,
+    "c.bing.com": 1,
+    "px.ads.linkedin.com": 10,
+    "engagement-bff-us1.production.env.icims.tools": 1,
+    "buttons-config.sharethis.com": 1,
+    "api.company-target.com": 1,
+    "analytics.google.com": 6,
+    "stats.g.doubleclick.net": 3,
+    "scripts.clarity.ms": 1,
+    "pixel-config.reddit.com": 1,
+    "alb.reddit.com": 1,
+    "services.digitaleast.mobi": 1,
+    "googleads.g.doubleclick.net": 9,
+    "sp.analytics.yahoo.com": 1,
+    "www.linkedin.com": 2,
+    "bat.bing.com": 6,
+    "t.influ2.com": 2,
+    "px4.ads.linkedin.com": 3,
+    "tag-logger.demandbase.com": 1,
+    "l.sharethis.com": 2,
+    "087-zlc-747.mktoresp.com": 1,
+    "885-zyt-361.mktoresp.com": 1,
+    "www.facebook.com": 3,
+    "d-code.liadm.com": 1,
+    "ws.zoominfo.com": 1,
+    "t.sharethis.com": 3,
+    "a.usbrowserspeed.com": 1,
+    "e.clarity.ms": 4,
+    "idx.liadm.com": 1,
+    "cms.analytics.yahoo.com": 1,
+    "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws": 1,
+    "ups.analytics.yahoo.com": 1,
+    "ml314.com": 3,
+    "bcp.crwdcntrl.net": 2,
+    "match.adsrvr.org": 3,
+    "loadus.exelator.com": 2,
+    "ps.eyeota.net": 2,
+    "i.liadm.com": 4,
+    "sync.sharethis.com": 6,
+    "sync.srv.stackadapt.com": 2,
+    "idsync.rlcdn.com": 2,
+    "cdn77.api.userway.org": 4,
+    "rp.liadm.com": 1,
+    "rp4.liadm.com": 1,
+    "www.googleadservices.com": 2,
+    "ib.mookie1.com": 2,
+    "pippio.com": 1,
+    "aorta.clickagy.com": 1,
+    "d.turn.com": 1,
+    "global.ib-ibi.com": 1,
+    "x.bidswitch.net": 3,
+    "c1.adform.net": 2,
+    "i6.liadm.com": 1
+   },
+   "thirdPartyHosts": [
+    "ga.jspm.io",
+    "static.cloud.coveo.com",
+    "s2.go-mpulse.net",
+    "www.recaptcha.net",
+    "www.gstatic.com",
+    "c.go-mpulse.net",
+    "geolocation.onetrust.com",
+    "www.googletagmanager.com",
+    "cdn.userway.org",
+    "cookies-data.onetrust.io",
+    "api.userway.org",
+    "munchkin.marketo.net",
+    "9910737.fls.doubleclick.net",
+    "q.quora.com",
+    "t.teads.tv",
+    "pixel.mathtag.com",
+    "tag.demandbase.com",
+    "js.zi-scripts.com",
+    "platform-api.sharethis.com",
+    "www.youtube.com",
+    "s.yimg.com",
+    "privacyportal.onetrust.com",
+    "connect.facebook.net",
+    "www.clarity.ms",
+    "static.ads-twitter.com",
+    "www.redditstatic.com",
+    "stackcdn.digitaleast.mobi",
+    "www.google.com",
+    "ad.doubleclick.net",
+    "a.quora.com",
+    "www.influ2.com",
+    "bat.bing.net",
+    "snap.licdn.com",
+    "s.company-target.com",
+    "id.rlcdn.com",
+    "dsum-sec.casalemedia.com",
+    "pixel.rubiconproject.com",
+    "image2.pubmatic.com",
+    "partners.tremorhub.com",
+    "segments.company-target.com",
+    "c.clarity.ms",
+    "analytics.twitter.com",
+    "t.co",
+    "c.bing.com",
+    "px.ads.linkedin.com",
+    "engagement-bff-us1.production.env.icims.tools",
+    "buttons-config.sharethis.com",
+    "api.company-target.com",
+    "analytics.google.com",
+    "stats.g.doubleclick.net",
+    "scripts.clarity.ms",
+    "pixel-config.reddit.com",
+    "alb.reddit.com",
+    "services.digitaleast.mobi",
+    "googleads.g.doubleclick.net",
+    "sp.analytics.yahoo.com",
+    "www.linkedin.com",
+    "bat.bing.com",
+    "t.influ2.com",
+    "px4.ads.linkedin.com",
+    "tag-logger.demandbase.com",
+    "l.sharethis.com",
+    "087-zlc-747.mktoresp.com",
+    "885-zyt-361.mktoresp.com",
+    "www.facebook.com",
+    "d-code.liadm.com",
+    "ws.zoominfo.com",
+    "t.sharethis.com",
+    "a.usbrowserspeed.com",
+    "e.clarity.ms",
+    "idx.liadm.com",
+    "cms.analytics.yahoo.com",
+    "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws",
+    "ups.analytics.yahoo.com",
+    "ml314.com",
+    "bcp.crwdcntrl.net",
+    "match.adsrvr.org",
+    "loadus.exelator.com",
+    "ps.eyeota.net",
+    "i.liadm.com",
+    "sync.sharethis.com",
+    "sync.srv.stackadapt.com",
+    "idsync.rlcdn.com",
+    "cdn77.api.userway.org",
+    "rp.liadm.com",
+    "rp4.liadm.com",
+    "www.googleadservices.com",
+    "ib.mookie1.com",
+    "pippio.com",
+    "aorta.clickagy.com",
+    "d.turn.com",
+    "global.ib-ibi.com",
+    "x.bidswitch.net",
+    "c1.adform.net",
+    "i6.liadm.com"
+   ],
+   "scripts": [
+    "https://ga.jspm.io/npm:es-module-shims@1.10.0/dist/es-module-shims.js",
+    "https://download.amd.com/js/analytics/aem/aem-analytics.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/atomic.esm.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-webpack-dependencies.min.js",
+    "https://s2.go-mpulse.net/boomerang/TAWHG-BBP78-83KP7-T63YA-KFJCF",
+    "https://www.recaptcha.net/recaptcha/enterprise.js?hl=en",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-base.min.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/etc.clientlibs/amd-site/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/etc.clientlibs/user-account/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+    "https://download.amd.com/js/glide-library-1.0.0.js",
+    "https://www.gstatic.com/recaptcha/releases/4i3aN5wAweL7i3ADI7BSX4B-/recaptcha__en.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-dynamic-modules/resources/heroshowcase.eaac235679e71427bc5b.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-dynamic-modules/resources/solutionselector.66aa3e17fb87712d3d68.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-dynamic-modules/resources/carousel.56b665dbaa748f9eafc4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/5535.js",
+    "https://download.amd.com/js/analytics/aem-prod/aem-analytics.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-html-5e7dd939.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit_reactive-element-f500ea83.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-d7597df3.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-element-2dee40ff.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-dompurify-ac753588.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit_context-2776c532.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-dayjs-6e08b474.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-i18next-e1e0b2c8.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-tslib-79e5df3b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-i18next-http-backend-732f4fb0.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7994-d5ff81c2.js",
+    "https://download.amd.com/js/analytics/aem-prod/aem-1793707460.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4418-0902c317.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/6051-9b9d8be8.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/565-7aba0056.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4696-9acba884.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1038-fc4d1101.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/5110-b80dc064.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/5239-8581891f.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4244-2f2e8e4c.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4939-a42dcc1b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7814-33b25e58.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/6058-ef732521.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7726-2c48b845.js",
+    "https://download.amd.com/js/analytics/gtmpixel-cb.js?cb=498576",
+    "https://download.amd.com/js/analytics/gtm-cb.js?cb=498576",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/8494-b1b7c897.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/669-c9442645.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9936-7f1a9401.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7439-d53cd19a.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1844-94a000c1.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/2271-a52242e7.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/2991-a499164e.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/8620-1c3590a4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9766-525d668b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/581-2967fdb4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/2070-75817323.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1976-55e7d4f6.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1758-c64a0078.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4115-cea2095a.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1607-3b0929b1.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9608-ca3f0794.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.amd.com",
+     "path": "/libs/cq/i18n/dict.en.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.amd.com/libs/cq/i18n/dict.en.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.amd.com",
+     "path": "/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "query": [],
+     "status": 201,
+     "contentType": "application/json",
+     "example": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/17a54836-920d-4fc2-a8f6-3f4c299371d1.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/en.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/logos/static/ot_guard_logo.svg",
+     "query": [],
+     "status": 200,
+     "contentType": "image/svg+xml",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/static/ot_guard_logo.svg"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET c.go-mpulse.net/api/config.json",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET static.cloud.coveo.com/atomic/v3.59.2/lang/en.json",
+    "POST cookies-data.onetrust.io/cfw/cmp/v1/session",
+    "POST api.userway.org/api/v1/tunings/cTNiMqlye2",
+    "GET cdn.userway.org/widgetapp/2026-11-13-10-20-20/locales/en-US.json",
+    "GET cdn.userway.org/remediations/consolidated/3516466/DgNSvHFi0fd8MsWn.json",
+    "POST privacyportal.onetrust.com/request/v1/consentreceipts/anonymous",
+    "POST www.google.com/ccm/collect",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "GET s.yimg.com/wi/config/10150318.json",
+    "POST api.company-target.com/api/v3/ip.json",
+    "GET js.zi-scripts.com/unified/v1/master/getSubscriptions",
+    "POST analytics.google.com/g/collect",
+    "GET pixel-config.reddit.com/pixels/t2_j1osg5yc/config",
+    "POST alb.reddit.com/rp",
+    "POST www.google.com/rmkt/collect/11160453440/",
+    "POST www.google.com/rmkt/collect/16987083710/",
+    "POST www.google.com/rmkt/collect/970020234/",
+    "GET t.influ2.com/u/",
+    "POST www.google.com/rmkt/collect/11165826762/",
+    "GET tag-logger.demandbase.com/bg9s",
+    "POST px.ads.linkedin.com/wa/",
+    "GET l.sharethis.com/pview",
+    "POST www.google.com/rmkt/collect/741599880/",
+    "GET l.sharethis.com/sc",
+    "POST www.google.com/rmkt/collect/955721484/",
+    "GET ws.zoominfo.com/pixel/646e591eece3948b9831408e/",
+    "POST e.clarity.ms/collect",
+    "GET idx.liadm.com/idex/did-00bf/any",
+    "POST k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws/events",
+    "POST bat.bing.com/p/conversions/c/t",
+    "GET cdn77.api.userway.org/api/img-dscr/v2/cTNiMqlye2/3516466/aSrIzMU1Xzmzkb62/alts.json",
+    "GET rp.liadm.com/j",
+    "GET api.userway.org/api/br-links/v0/links/3516466",
+    "GET rp4.liadm.com/j",
+    "GET api.userway.org/api/a11y-data/v0/page/https%3A%2F%2Fwww.amd.com%2Fen.html/DESKTOP/WIDGET_ON/sta",
+    "GET www.googleadservices.com/pagead/conversion/11160453440/",
+    "POST googleads.g.doubleclick.net/pagead/viewthroughconversion/11160453440/",
+    "GET www.google.com/pagead/1p-conversion/11160453440/"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "body": "{\"sensor_data\":\"3;0;1;2048;3293509;l0ykWe1ZIW6J4rdOSlQMpjVn7ETIVkABi1r043eist0=;47,0,0,1,3,0;~+Xw\\\"a:A\\\"%\\\"mjrsB\\\"^C$\\\"?%{\\\"r\\\"\\\"S\\\"soG\\\"[r<k>\\\"iiv\\\"WkU1N\\\"RW^\\\"4 Abcl \\\"BF{,q]>eFU${3n\\\"Oa\\\"7\\\"z6-w_Jsp%<z^yHTtkz2y_-mz&4nWA&G66q[R8x[65tnt*8p4|_5r~F~-EvZbxg/KY*p~x%R^Bq^UcAwTDli</Y:K16:K~ehlZsTl[\\\"5&>\\\"Q:V\\\"(PAfwb>\\\"U-IG\\\"o1~Kmgwhvwf\\\"3S\\\"V?T0f\\\"%gtG\\\"K0R\\\"XS/\\\"m\\\".;GHl&o`O{WrZsM=\\\";\\\"`Ja\\\"Oh@\\\"/Z8\\\""
+    },
+    {
+     "url": "https://cookies-data.onetrust.io/cfw/cmp/v1/session",
+     "body": "{\"domainId\":\"17a54836-920d-4fc2-a8f6-3f4c299371d1\"}"
+    },
+    {
+     "url": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "body": "{\"sensor_data\":\"3;0;1;0;3293509;l0ykWe1ZIW6J4rdOSlQMpjVn7ETIVkABi1r043eist0=;7,57,0,1,1,323;~7\\\"b,Y\\\"fEg\\\"?n)\\\"k\\\"n\\\"&kR\\\"Y*>\\\"%\\\"x@\\\"[v\\\"bH]\\\"=aY}\\\"W\\\"f\\\"PJj\\\"B)^\\\"O\\\"\\\"5\\\"6H8\\\"S\\\"ov<,@\\\"*\\\"f_w7\\\"7}eD<,\\\"Q{J_oXQ\\\"*Uw^+s@~Al5\\\"PO^-A0-t2!fcP)hi;* \\\"iJeP9?PB]1M$a:Z}\\\"S\\\"x+!\\\"C-]+Im)x.F~K=nkB\\\"W\\\"?mfe\\\"F,\\\"c\\\"QXkW\\\"OV>\\\"A6c\\\"(SFy[ZZ%r67?0\\\"qYIJ\\\"w\\\"\\\"w\\\"DP&P\\\"He0\\\") u\\\"s\\\"A\\\"Ftg\\\"#R6\\\"bYr[/-E\\\"TNNL{z"
+    },
+    {
+     "url": "https://api.userway.org/api/v1/tunings/cTNiMqlye2",
+     "body": "{\"s\":{},\"o\":\"https://www.amd.com\",\"uid\":\"382b0afa-bb3e-4d98-b14a-be33a4be8edb\",\"v\":\"2026-11-13-10-20-20\",\"wl\":\"full\",\"c\":\"\"}"
+    },
+    {
+     "url": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "body": "{\"sensor_data\":\"3;0;1;0;3293509;l0ykWe1ZIW6J4rdOSlQMpjVn7ETIVkABi1r043eist0=;13,57,0,1,6,323;~7\\\"b,Y\\\"fEg\\\"?n)\\\"k\\\"n\\\"&kR\\\"Y*>\\\"%\\\"x@\\\"[v\\\"bH]\\\"=aY}\\\"W\\\"f\\\"PJj\\\"B)^\\\"O\\\"\\\"5\\\"6H8\\\"S\\\"ov<,@\\\"*\\\"f_w7\\\"7y]D<,\\\"Q{J_oXQ\\\"*Uw^+s@~Al5\\\"PO^-A0-t2!fcP)hi;* \\\"iJeP9?PB]1M$a:Z}\\\"S\\\"x+!\\\"C-]+Im)x.F~K=nkB\\\"W\\\"?mfe\\\"F,\\\"c\\\"QXkW\\\"OV>\\\"A6c\\\"(SFy[ZZ%r67?0\\\"qYIJ\\\"w\\\"\\\"w\\\"DP&P\\\"He0\\\") u\\\"s\\\"A\\\"Ftg\\\"#R6\\\"bYr[/-E\\\"TNNL{"
+    },
+    {
+     "url": "https://privacyportal.onetrust.com/request/v1/consentreceipts/anonymous",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6IjQ1NmUwOTJiLTJjNzMtNGYzOS04MDVlLWRkYzA5ODBlYzBhMCIsInByb2Nlc3NWZXJzaW9uIjozLCJpYXQiOiIyMDI0LTExLTI3VDE1OjU3OjMwLjA0NyIsIm1vYyI6IkNPT0tJRSIsInBvbGljeV91cmkiOiJhbWQuY29tIiwic3ViIjoiQ29va2llIFVuaXF1ZSBJZCIsImlzcyI6bnVsbCwidGVuYW50SWQiOiI1MjJhZjRlMy04ZWI2LTQxOWEtYWIzNC0zMzQyNGYxNjJhY2QiLCJkZXNjcmlwdGlvbiI6IlRoaXMgY29s"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=1&ae=g&auid=126411041.1794876161&dt=AMD%20%D7%80%20together%20we%20advance_AI&en=page_view&dl=https%3A%2F%2Fwww.amd.com%2Fen.html&scrsrc=www.googlet",
+     "body": ""
+    },
+    {
+     "url": "https://ad.doubleclick.net/ccm/s/collect?auid=126411041.1794876161&gtm=45He6bd1v846824749za200zd846824749xeaxf1&fmt=8",
+     "body": ""
+    },
+    {
+     "url": "https://api.company-target.com/api/v3/ip.json?referrer=&page=https%3A%2F%2Fwww.amd.com%2Fen.html&page_title=AMD%20%D7%80%20together%20we%20advance_AI",
+     "body": "{\"src\":\"tag\",\"auth\":\"CIBVvldRuQCCAWMguV4Uq65VuoF1bHKJRVXjRI2O\"}"
+    },
+    {
+     "url": "https://analytics.google.com/g/collect?v=2&tid=G-5KTY6V8M8J&gtm=45je6bd1v887152671z876217283za20gzb76217283zd76217283xf1&_p=1794876159125&_gaz=1&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&gdid=dYWJhMj&_eu=",
+     "body": "en=page_view&_fv=1&_nsi=1&_ss=1&ep.hit_full_page_url=https%3A%2F%2Fwww.amd.com%2Fen.html&ep.hit_page_url=https%3A%2F%2Fwww.amd.com%2Fen.html&ep.hit_report_suite_id=(not%20set)&ep.hit_path_level_0=www.amd.com&ep.hit_path_level_1=www.amd.com%2Fen.html&ep.hit_path_level_2=(not%20set)&ep.hit_previous_hit_url=GTM%20-%20Referrer%20from%20c_url%20Cookie&ep.hit_site_region=en&ep.hit_timestamp=2026-11-17%2"
+    },
+    {
+     "url": "https://alb.reddit.com/rp?id=t2_j1osg5yc&event=PageVisit",
+     "body": "ts=1794876161806&id=t2_j1osg5yc&event=PageVisit&uuid=49539847-1343-4130-9645-03c49ef63a25&integration=reddit&opt_out=0&sh=1440&sw=900&v=rdt_fe24cf0d&esurl=https%3A%2F%2Fwww.amd.com%2Fen.html&db=tsc-0.iframe-0.isc-0.pp-0.mo-1.srv_cfg-0.src_pid-0.pms-2&mthd=POST"
+    },
+    {
+     "url": "https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=0&auid=126411041.1794876161&dt=AMD%20%D7%80%20together%20we%20advance_AI&tid=DC-13014622&en=page_view&dl=https%3A%2F%2Fwww.amd.com%2Fen.html&scrsrc",
+     "body": ""
+    }
+   ],
+   "textAtLoad": 5688,
+   "mainEmptyAtLoad": false
+  },
+  "/en/solutions/ai.html": {
+   "url": "https://www.amd.com/en/solutions/ai.html",
+   "status": 200,
+   "host": "www.amd.com",
+   "title": "AMD AI Solutions | AI Infrastructure",
+   "forms": [],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 0,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Products",
+     "href": "https://www.amd.com/en/solutions/ai.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 8,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Solutions",
+     "href": "https://www.amd.com/en/solutions/ai.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 9,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Resources & Support",
+     "href": "https://www.amd.com/en/solutions/ai.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 19,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Shop",
+     "href": "https://www.amd.com/en/solutions/ai.html#",
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 4,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Feedback",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": false,
+     "titleOnTrigger": null,
+     "target": null
+    },
+    {
+     "text": "Your Opt-Out Rights",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 19,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    },
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "body",
+     "heading": "Skip to main content",
+     "textLen": 44876,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": true
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 193,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 193,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 193,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 193,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "div",
+     "heading": "",
+     "textLen": 193,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "amd-modal",
+     "heading": "AMD.com Feedback",
+     "textLen": 16,
+     "hasForm": false,
+     "hasIframe": true,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Ask AMD",
+     "textLen": 230,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Cookie Notice",
+     "textLen": 544,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "Opt out of sale of personal data and targeted advertising",
+     "textLen": 5300,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 12,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "//t.sharethis.com/a/t_.htm?ver=1.2141.23440&cid=c010&cls=B#cid=c010&cls=B&dmn=www.amd.com&rnd=1794876176939&tt=t.dhj&dhjLcy=188&lbl=pxcel&flbl=pxcel&ll=d&ver=1.2141.23440&ell=d&cck=__stid&pn=%2Fen%2Fs",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    },
+    {
+     "tag": "iframe",
+     "src": "/en/forms/feedback/amd-site-feedback.html",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    },
+    {
+     "tag": "iframe",
+     "src": "https://9910737.fls.doubleclick.net/activityi;src=9910737;type=rtg;cat=rtg_a0;u2=[URL];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ord=6",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    },
+    {
+     "tag": "iframe",
+     "src": "https://s.company-target.com/s/sync?exc=lr",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    },
+    {
+     "tag": "iframe",
+     "src": "https://i.liadm.com/sync-container?duid=3bbb5750bb4a--01m7kf9ymc7yx2tdcbwv1ea3wa&ds=did-00bf&euns=1&s=&version=v3.20.0&cd=.amd.com&pv=a1470625-5cc5-423b-b276-4bc24945b32c",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": true
+    },
+    {
+     "tag": "iframe",
+     "src": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/messenger?uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": "//t.sharethis.com/a/t_.htm?ver=1.2141.23440&cid=c010&cls=B#cid=c010&cls=B&dmn=www.amd.com&rnd=1794876176939&tt=t.dhj&dhjLcy=188&lbl=pxcel&flbl=pxcel&ll=d&ver=1.2141.23440&ell=d&cck=__stid&pn=%2Fen%2Fsolutions%2Fai.html&qs=na&rdn=www.amd.com&rpn=%2Fen%2Fsolutions%2Fai.html&rqs=na&ipaddr=MTA0LjI4LjE1Ny4yMjE%3D&cc=US&cont=NA&rc=TX",
+     "title": "pxcelframe",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": "Accessibility Menu",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "/en/forms/feedback/amd-site-feedback.html",
+     "title": "Feedback",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://9910737.fls.doubleclick.net/activityi;src=9910737;type=rtg;cat=rtg_a0;u2=[URL];dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;npa=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ord=6218630412956.168?",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://s.company-target.com/s/sync?exc=lr",
+     "title": null,
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://i.liadm.com/sync-container?duid=3bbb5750bb4a--01m7kf9ymc7yx2tdcbwv1ea3wa&ds=did-00bf&euns=1&s=&version=v3.20.0&cd=.amd.com&pv=a1470625-5cc5-423b-b276-4bc24945b32c",
+     "title": "data",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/messenger?uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "title": "Qualified Messenger",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://www.amd.com/en/products/processors/server/epyc.html",
+    "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html",
+    "https://www.amd.com/en/products/processors/server/epyc/network-edge.html",
+    "https://www.amd.com/en/products/processors/server/epyc/small-business.html",
+    "https://www.amd.com/en/products/specifications/server-processor.html",
+    "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html",
+    "https://www.amd.com/en/products/processors/ryzen-for-professionals.html",
+    "https://www.amd.com/en/products/processors/technologies/pro-technologies.html"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": [
+     "https://www.amd.com/zh-cn/solutions/ai.html",
+     "https://www.amd.com/zh-tw/solutions/ai.html",
+     "https://www.amd.com/fr/solutions/ai.html",
+     "https://www.amd.com/de/solutions/ai.html",
+     "https://www.amd.com/ja/solutions/ai.html"
+    ]
+   },
+   "cms": {
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "20",
+     "21",
+     "22",
+     "23",
+     "24",
+     "25",
+     "26",
+     "27",
+     "push"
+    ],
+    "adobeDataLayer": [],
+    "CQ": [
+     "CoreComponents"
+    ]
+   },
+   "framework": "vue",
+   "globals": [
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "gtag",
+    "Munchkin",
+    "YT",
+    "clarity",
+    "grecaptcha"
+   ],
+   "clientRendered": [
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "AMD Website Accessibility Statement Products Processors Acce"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "ON THIS PAGE The AI Challenge Why AMD Development Get Starte"
+    },
+    {
+     "cls": "",
+     "attrs": [
+      "data-component=anchor-bar"
+     ],
+     "text": "ON THIS PAGE The AI Challenge Why AMD Development Get Starte"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "The Challenge Ahead AI Is Essential. The Path Is Complex. AI"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "The Challenge Ahead AI Is Essential. The Path Is Complex. AI"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "The Challenge Ahead AI Is Essential. The Path Is Complex. AI"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Why AMD Build AI That Performs at Scale – Without the Trade-"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Why AMD Build AI That Performs at Scale – Without the Trade-"
+    },
+    {
+     "cls": "cmp-container ",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Broadest Portfolio – Agentic AI Ready Run Every AI Workload "
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Broadest Portfolio – Agentic AI Ready Run Every AI Workload "
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "No Vendor Lock-In Open by Design Build with more choice thro"
+    },
+    {
+     "cls": "cmp-container background-color:rgba(17, 17,",
+     "attrs": [
+      "data-component=cmp-container"
+     ],
+     "text": "Leadership Performance and Cost More AI for Every Watt – and"
+    }
+   ],
+   "listingCandidates": [],
+   "inlineScripts": 47,
+   "inlineFetch": false,
+   "mainText": 7457,
+   "domAddedAfterLoad": 290,
+   "hosts": {
+    "www.amd.com": 38,
+    "static.cloud.coveo.com": 71,
+    "download.amd.com": 16,
+    "ga.jspm.io": 1,
+    "s2.go-mpulse.net": 1,
+    "www.recaptcha.net": 1,
+    "js.qualified.com": 4,
+    "app.qualified.com": 17,
+    "www.gstatic.com": 1,
+    "geolocation.onetrust.com": 1,
+    "www.googletagmanager.com": 13,
+    "messenger-assets.qualified.com": 3,
+    "assets.qualified.com": 4,
+    "static.cloudflareinsights.com": 1,
+    "cookies-data.onetrust.io": 1,
+    "c.go-mpulse.net": 1,
+    "o209747.ingest.us.sentry.io": 1,
+    "cdn.userway.org": 10,
+    "api.userway.org": 3,
+    "munchkin.marketo.net": 2,
+    "s.yimg.com": 2,
+    "privacyportal.onetrust.com": 1,
+    "9910737.fls.doubleclick.net": 2,
+    "pixel.mathtag.com": 1,
+    "q.quora.com": 1,
+    "t.teads.tv": 1,
+    "stackcdn.digitaleast.mobi": 1,
+    "www.redditstatic.com": 1,
+    "a.quora.com": 1,
+    "static.ads-twitter.com": 1,
+    "connect.facebook.net": 4,
+    "ad.doubleclick.net": 1,
+    "www.google.com": 29,
+    "www.influ2.com": 1,
+    "snap.licdn.com": 1,
+    "bat.bing.net": 1,
+    "platform-api.sharethis.com": 1,
+    "tag.demandbase.com": 1,
+    "www.youtube.com": 2,
+    "js.zi-scripts.com": 2,
+    "engagement-bff-us1.production.env.icims.tools": 1,
+    "t.co": 3,
+    "analytics.twitter.com": 3,
+    "px.ads.linkedin.com": 6,
+    "www.linkedin.com": 1,
+    "px4.ads.linkedin.com": 2,
+    "s.company-target.com": 1,
+    "id.rlcdn.com": 2,
+    "sp.analytics.yahoo.com": 1,
+    "www.clarity.ms": 1,
+    "dsum-sec.casalemedia.com": 2,
+    "partners.tremorhub.com": 1,
+    "pixel.rubiconproject.com": 1,
+    "image2.pubmatic.com": 1,
+    "segments.company-target.com": 1,
+    "pixel-config.reddit.com": 1,
+    "alb.reddit.com": 1,
+    "t.influ2.com": 2,
+    "bat.bing.com": 5,
+    "services.digitaleast.mobi": 2,
+    "googleads.g.doubleclick.net": 8,
+    "buttons-config.sharethis.com": 1,
+    "api.company-target.com": 1,
+    "stats.g.doubleclick.net": 3,
+    "analytics.google.com": 4,
+    "885-zyt-361.mktoresp.com": 1,
+    "087-zlc-747.mktoresp.com": 1,
+    "c.clarity.ms": 2,
+    "cm.g.doubleclick.net": 1,
+    "c.bing.com": 1,
+    "scripts.clarity.ms": 1,
+    "tag-logger.demandbase.com": 1,
+    "www.facebook.com": 3,
+    "l.sharethis.com": 2,
+    "d-code.liadm.com": 1,
+    "ws.zoominfo.com": 1,
+    "a.usbrowserspeed.com": 1,
+    "t.sharethis.com": 3,
+    "idx.liadm.com": 1,
+    "p.clarity.ms": 3,
+    "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws": 1,
+    "i.liadm.com": 1,
+    "cms.analytics.yahoo.com": 1,
+    "ups.analytics.yahoo.com": 1,
+    "ml314.com": 3,
+    "match.adsrvr.org": 2,
+    "bcp.crwdcntrl.net": 2,
+    "ps.eyeota.net": 2,
+    "loadus.exelator.com": 2,
+    "sync.srv.stackadapt.com": 2,
+    "sync.sharethis.com": 5,
+    "idsync.rlcdn.com": 1,
+    "cdn77.api.userway.org": 3,
+    "rp.liadm.com": 1,
+    "rp4.liadm.com": 1
+   },
+   "thirdPartyHosts": [
+    "static.cloud.coveo.com",
+    "ga.jspm.io",
+    "s2.go-mpulse.net",
+    "www.recaptcha.net",
+    "js.qualified.com",
+    "app.qualified.com",
+    "www.gstatic.com",
+    "geolocation.onetrust.com",
+    "www.googletagmanager.com",
+    "messenger-assets.qualified.com",
+    "assets.qualified.com",
+    "static.cloudflareinsights.com",
+    "cookies-data.onetrust.io",
+    "c.go-mpulse.net",
+    "o209747.ingest.us.sentry.io",
+    "cdn.userway.org",
+    "api.userway.org",
+    "munchkin.marketo.net",
+    "s.yimg.com",
+    "privacyportal.onetrust.com",
+    "9910737.fls.doubleclick.net",
+    "pixel.mathtag.com",
+    "q.quora.com",
+    "t.teads.tv",
+    "stackcdn.digitaleast.mobi",
+    "www.redditstatic.com",
+    "a.quora.com",
+    "static.ads-twitter.com",
+    "connect.facebook.net",
+    "ad.doubleclick.net",
+    "www.google.com",
+    "www.influ2.com",
+    "snap.licdn.com",
+    "bat.bing.net",
+    "platform-api.sharethis.com",
+    "tag.demandbase.com",
+    "www.youtube.com",
+    "js.zi-scripts.com",
+    "engagement-bff-us1.production.env.icims.tools",
+    "t.co",
+    "analytics.twitter.com",
+    "px.ads.linkedin.com",
+    "www.linkedin.com",
+    "px4.ads.linkedin.com",
+    "s.company-target.com",
+    "id.rlcdn.com",
+    "sp.analytics.yahoo.com",
+    "www.clarity.ms",
+    "dsum-sec.casalemedia.com",
+    "partners.tremorhub.com",
+    "pixel.rubiconproject.com",
+    "image2.pubmatic.com",
+    "segments.company-target.com",
+    "pixel-config.reddit.com",
+    "alb.reddit.com",
+    "t.influ2.com",
+    "bat.bing.com",
+    "services.digitaleast.mobi",
+    "googleads.g.doubleclick.net",
+    "buttons-config.sharethis.com",
+    "api.company-target.com",
+    "stats.g.doubleclick.net",
+    "analytics.google.com",
+    "885-zyt-361.mktoresp.com",
+    "087-zlc-747.mktoresp.com",
+    "c.clarity.ms",
+    "cm.g.doubleclick.net",
+    "c.bing.com",
+    "scripts.clarity.ms",
+    "tag-logger.demandbase.com",
+    "www.facebook.com",
+    "l.sharethis.com",
+    "d-code.liadm.com",
+    "ws.zoominfo.com",
+    "a.usbrowserspeed.com",
+    "t.sharethis.com",
+    "idx.liadm.com",
+    "p.clarity.ms",
+    "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws",
+    "i.liadm.com",
+    "cms.analytics.yahoo.com",
+    "ups.analytics.yahoo.com",
+    "ml314.com",
+    "match.adsrvr.org",
+    "bcp.crwdcntrl.net",
+    "ps.eyeota.net",
+    "loadus.exelator.com",
+    "sync.srv.stackadapt.com",
+    "sync.sharethis.com",
+    "idsync.rlcdn.com",
+    "cdn77.api.userway.org",
+    "rp.liadm.com",
+    "rp4.liadm.com"
+   ],
+   "scripts": [
+    "https://static.cloud.coveo.com/atomic/v3.59.2/atomic.esm.js",
+    "https://download.amd.com/js/analytics/aem/aem-analytics.js",
+    "https://ga.jspm.io/npm:es-module-shims@1.10.0/dist/es-module-shims.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-webpack-dependencies.min.js",
+    "https://s2.go-mpulse.net/boomerang/TAWHG-BBP78-83KP7-T63YA-KFJCF",
+    "https://www.recaptcha.net/recaptcha/enterprise.js?hl=en",
+    "https://js.qualified.com/qualified.js?token=wTVZrM1NrP9FvcsY",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-base.min.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/etc.clientlibs/user-account/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/etc.clientlibs/amd-site/clientlibs/clientlib-webpack.min.js",
+    "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+    "https://download.amd.com/js/glide-library-1.0.0.js",
+    "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-dynamic-modules/resources/carousel.56b665dbaa748f9eafc4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/5535.js",
+    "https://download.amd.com/js/analytics/aem-prod/aem-analytics.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-html-5e7dd939.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-tslib-79e5df3b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit_reactive-element-f500ea83.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-element-2dee40ff.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit-d7597df3.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-lit_context-2776c532.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-dompurify-ac753588.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-i18next-e1e0b2c8.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-i18next-http-backend-732f4fb0.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/669-c9442645.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7994-d5ff81c2.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9936-7f1a9401.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7439-d53cd19a.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4418-0902c317.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/8494-b1b7c897.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4696-9acba884.js",
+    "https://download.amd.com/js/analytics/gtmpixel-cb.js?cb=498576",
+    "https://download.amd.com/js/analytics/gtm-cb.js?cb=498576",
+    "https://download.amd.com/js/analytics/aem-prod/aem-1793707460.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/npm-dayjs-6e08b474.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1038-fc4d1101.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/6051-9b9d8be8.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/565-7aba0056.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/5239-8581891f.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/8620-1c3590a4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1844-94a000c1.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4939-a42dcc1b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7814-33b25e58.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/581-2967fdb4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9766-525d668b.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9958-302ce9ba.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/2070-75817323.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1976-55e7d4f6.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9443-5d165ae4.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/2991-a499164e.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/872-991ed70f.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/462-f48d6b69.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1758-c64a0078.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4115-cea2095a.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/4571-92b31c23.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/9608-ca3f0794.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7884-31f0802e.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/1607-3b0929b1.js",
+    "https://static.cloud.coveo.com/atomic/v3.59.2/7148-05c2e9a8.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.amd.com",
+     "path": "/libs/cq/i18n/dict.en.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://www.amd.com/libs/cq/i18n/dict.en.json"
+    },
+    {
+     "method": "POST",
+     "host": "www.amd.com",
+     "path": "/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "query": [],
+     "status": 201,
+     "contentType": "application/json",
+     "example": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/17a54836-920d-4fc2-a8f6-3f4c299371d1.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/en.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+     "query": [],
+     "status": 200,
+     "contentType": "text/css",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css"
+    },
+    {
+     "method": "GET",
+     "host": "download.amd.com",
+     "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/logos/static/ot_guard_logo.svg",
+     "query": [],
+     "status": 200,
+     "contentType": "image/svg+xml",
+     "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/static/ot_guard_logo.svg"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET app.qualified.com/w/1/wTVZrM1NrP9FvcsY/cookie_consent_policy",
+    "POST app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events",
+    "GET geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+    "GET static.cloud.coveo.com/atomic/v3.59.2/lang/en.json",
+    "POST cookies-data.onetrust.io/cfw/cmp/v1/session",
+    "GET c.go-mpulse.net/api/config.json",
+    "POST o209747.ingest.us.sentry.io/api/4508915056574464/envelope/",
+    "POST app.qualified.com/cdn-cgi/rum",
+    "POST api.userway.org/api/v1/tunings/cTNiMqlye2",
+    "GET cdn.userway.org/widgetapp/2026-11-13-10-20-20/locales/en-US.json",
+    "GET cdn.userway.org/remediations/consolidated/3516466/DgNSvHFi0fd8MsWn.json",
+    "POST privacyportal.onetrust.com/request/v1/consentreceipts/anonymous",
+    "POST ad.doubleclick.net/ccm/s/collect",
+    "POST www.google.com/ccm/collect",
+    "GET s.yimg.com/wi/config/10150318.json",
+    "GET pixel-config.reddit.com/pixels/t2_j1osg5yc/config",
+    "POST alb.reddit.com/rp",
+    "GET t.influ2.com/u/",
+    "POST www.google.com/rmkt/collect/970020234/",
+    "POST www.google.com/rmkt/collect/11160453440/",
+    "POST www.google.com/rmkt/collect/11165826762/",
+    "POST api.company-target.com/api/v3/ip.json",
+    "POST www.google.com/rmkt/collect/16987083710/",
+    "GET js.zi-scripts.com/unified/v1/master/getSubscriptions",
+    "POST analytics.google.com/g/collect",
+    "POST www.google.com/rmkt/collect/741599880/",
+    "POST px.ads.linkedin.com/wa/",
+    "GET tag-logger.demandbase.com/bg9s",
+    "GET l.sharethis.com/pview",
+    "POST www.google.com/rmkt/collect/955721484/",
+    "GET l.sharethis.com/sc",
+    "GET ws.zoominfo.com/pixel/646e591eece3948b9831408e/",
+    "GET idx.liadm.com/idex/did-00bf/any",
+    "POST p.clarity.ms/collect",
+    "POST k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws/events",
+    "POST bat.bing.com/p/conversions/c/j",
+    "GET cdn77.api.userway.org/api/img-dscr/v2/cTNiMqlye2/3516466/aSrIzMU1Xzmzkb62/alts.json",
+    "GET rp.liadm.com/j",
+    "GET api.userway.org/api/br-links/v0/links/3516466",
+    "GET rp4.liadm.com/j"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.amd.com/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+     "body": "{\"sensor_data\":\"3;0;1;2048;3359799;l0ykWe1ZIW6J4rdOSlQMpjVn7ETIVkABi1r043eist0=;31,0,0,1,3,0;m0+W\\\"<Q:\\\"K\\\"regvW\\\"69>\\\"LrO\\\"k\\\"\\\".\\\"M`B\\\"*g[[b\\\"S5(\\\"_qeZv\\\"ft]\\\"/WX_YPf\\\");#IKfjjvgy[_.\\\"l|\\\"{\\\",x(Of79#)5mNlQhGQ*j$MR`__U@yhX*;bIc/Ki.[Dpmi9E2j py ip0%,N):NO.T4t6o:+A*^$hNncE1C4[^%:UG#!r8aQc,1d&a:\\\"}TU\\\"iG~\\\"`AL2):A\\\"m>G8\\\"`} c1I/FoQ$\\\"u*\\\"za+YL\\\"=G~4\\\"Ddh\\\"^F#\\\"$\\\"d*a3yk3b8^(D3U.0\\\"_\\\"w:|\\\"24G\\\".S?\\\""
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?",
+     "body": "{\"event\":\"script_time_to_start_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":123,\"tags\":{\"consumer\":\"hosted\",\"load_channel\":\"cdn\"}}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?",
+     "body": "{\"event\":\"widget_time_to_domready_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":7.800000000745058}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?",
+     "body": "{\"event\":\"widget_cookie_consent_policy_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":107.29999999888241,\"tags\":{\"consumer\":\"hosted\",\"outcome\":\"ok\",\"pending_at_init\":\"true\"}}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?wu=e5f386b5-980e-4576-a716-2ed9fc4bc620&uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "body": "{\"event\":\"widget_time_to_visitor_ready_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":91.5}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?wu=e5f386b5-980e-4576-a716-2ed9fc4bc620&uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "body": "{\"event\":\"widget_time_to_init_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":877.5,\"tags\":{\"consumer\":\"hosted\",\"load_channel\":\"cdn\"}}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?wu=e5f386b5-980e-4576-a716-2ed9fc4bc620&uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "body": "{\"event\":\"widget_time_to_cable_connected_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":422}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?wu=e5f386b5-980e-4576-a716-2ed9fc4bc620&uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "body": "{\"event\":\"widget_time_to_init_tracker_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":432.80000000074506}}"
+    },
+    {
+     "url": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events?wu=e5f386b5-980e-4576-a716-2ed9fc4bc620&uuid=9b888302-3ada-4f9e-a07a-1a43418f30aa",
+     "body": "{\"event\":\"widget_time_to_pre_multimodal_ms\",\"type\":\"log\",\"extra\":{\"method\":\"dist\",\"operand\":436.90000000037253}}"
+    },
+    {
+     "url": "https://cookies-data.onetrust.io/cfw/cmp/v1/session",
+     "body": "{\"domainId\":\"17a54836-920d-4fc2-a8f6-3f4c299371d1\"}"
+    },
+    {
+     "url": "https://o209747.ingest.us.sentry.io/api/4508915056574464/envelope/?sentry_key=c36ec735e564530732f0d75311d173b6&sentry_version=7&sentry_client=sentry.javascript.browser%2F7.119.1",
+     "body": "{\"sent_at\":\"2026-11-17T00:42:52.851Z\",\"sdk\":{\"name\":\"sentry.javascript.browser\",\"version\":\"7.119.1\"}}\n{\"type\":\"session\"}\n{\"sid\":\"afd5ec0f615f4a7b88e27cfd3ab99bea\",\"init\":true,\"started\":\"2026-11-17T00:42:52.850Z\",\"timestamp\":\"2026-11-17T00:42:52.850Z\",\"status\":\"ok\",\"errors\":0,\"attrs\":{\"release\":\"20217f9f17528967990b295f5f6bfe77b42ef038\",\"environment\":\"Production\",\"user_agent\":\"Mozilla/5.0 (X11; Lin"
+    },
+    {
+     "url": "https://app.qualified.com/cdn-cgi/rum?",
+     "body": "{\"startTime\":1794876172418,\"pageloadId\":\"0f035671-8992-4423-8a39-551f42308809\",\"eventType\":1,\"nt\":\"navigate\",\"location\":\"https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/messenger\",\"referrer\":\"https://www.amd.com/\",\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.10.1\",\"timings\":2},\"bi\":{\"be\":\"Blink\",\"bev\":\"158\",\"bv\":\"158\"},\"memory\":{\"totalJSHeapSize\":18666739,\"usedJSHeapSize\":15105719,\"jsHeapSizeLimit\":4395"
+    }
+   ],
+   "textAtLoad": 7034,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-cdn-userway-org",
+   "class": "A",
+   "feature": "unknown third-party host cdn.userway.org",
+   "hint": "inspect",
+   "evidence": [
+    "cdn.userway.org"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-cookies-data-onetrust-io",
+   "class": "A",
+   "feature": "unknown third-party host cookies-data.onetrust.io",
+   "hint": "inspect",
+   "evidence": [
+    "cookies-data.onetrust.io"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-userway-org",
+   "class": "A",
+   "feature": "unknown third-party host api.userway.org",
+   "hint": "inspect",
+   "evidence": [
+    "api.userway.org"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-js-zi-scripts-com",
+   "class": "A",
+   "feature": "unknown third-party host js.zi-scripts.com",
+   "hint": "inspect",
+   "evidence": [
+    "js.zi-scripts.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-s-yimg-com",
+   "class": "A",
+   "feature": "unknown third-party host s.yimg.com",
+   "hint": "inspect",
+   "evidence": [
+    "s.yimg.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-www-google-com",
+   "class": "A",
+   "feature": "unknown third-party host www.google.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.google.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-t-co",
+   "class": "A",
+   "feature": "unknown third-party host t.co",
+   "hint": "inspect",
+   "evidence": [
+    "t.co"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-api-company-target-com",
+   "class": "A",
+   "feature": "unknown third-party host api.company-target.com",
+   "hint": "inspect",
+   "evidence": [
+    "api.company-target.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-pixel-config-reddit-com",
+   "class": "A",
+   "feature": "unknown third-party host pixel-config.reddit.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel-config.reddit.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-alb-reddit-com",
+   "class": "A",
+   "feature": "unknown third-party host alb.reddit.com",
+   "hint": "inspect",
+   "evidence": [
+    "alb.reddit.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-t-influ2-com",
+   "class": "A",
+   "feature": "unknown third-party host t.influ2.com",
+   "hint": "inspect",
+   "evidence": [
+    "t.influ2.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-tag-logger-demandbase-com",
+   "class": "A",
+   "feature": "unknown third-party host tag-logger.demandbase.com",
+   "hint": "inspect",
+   "evidence": [
+    "tag-logger.demandbase.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-l-sharethis-com",
+   "class": "A",
+   "feature": "unknown third-party host l.sharethis.com",
+   "hint": "inspect",
+   "evidence": [
+    "l.sharethis.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-ws-zoominfo-com",
+   "class": "A",
+   "feature": "unknown third-party host ws.zoominfo.com",
+   "hint": "inspect",
+   "evidence": [
+    "ws.zoominfo.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-idx-liadm-com",
+   "class": "A",
+   "feature": "unknown third-party host idx.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "idx.liadm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-k6-e4e4123be8e54363900a90353991ca",
+   "class": "A",
+   "feature": "unknown third-party host k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws",
+   "hint": "inspect",
+   "evidence": [
+    "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-cdn77-api-userway-org",
+   "class": "A",
+   "feature": "unknown third-party host cdn77.api.userway.org",
+   "hint": "inspect",
+   "evidence": [
+    "cdn77.api.userway.org"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-rp-liadm-com",
+   "class": "A",
+   "feature": "unknown third-party host rp.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "rp.liadm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-rp4-liadm-com",
+   "class": "A",
+   "feature": "unknown third-party host rp4.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "rp4.liadm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-first-party-api-post-cjfq0b-v6i-wzy-ylmllg-uhoymkia7avysju",
+   "class": "A",
+   "feature": "first-party API POST /cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4",
+   "api": {
+    "method": "POST",
+    "path": "/cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4"
+   },
+   "hint": "api",
+   "evidence": [
+    "POST /cJfQ0B/v6i/Wzy/YLMllg/uhOYmkia7aVYSJum/Cn50XQ/IR/9Ed2ZGDm4 → 201"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-cq",
+   "class": "A",
+   "feature": "CMS / app settings object CQ",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-app-qualified-com",
+   "class": "A",
+   "feature": "unknown third-party host app.qualified.com",
+   "hint": "inspect",
+   "evidence": [
+    "app.qualified.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-cmp-container",
+   "class": "CR",
+   "feature": "client-rendered slot cmp-container ",
+   "hint": "client-rendered",
+   "evidence": [
+    "data-component=cmp-container"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-cmp-container-background-color-rgba-",
+   "class": "CR",
+   "feature": "client-rendered slot cmp-container background-color:rgba(17, 17,",
+   "hint": "client-rendered",
+   "evidence": [
+    "data-component=cmp-container"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "cr-client-framework-vue",
+   "class": "CR",
+   "feature": "client framework vue",
+   "hint": "framework",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-glide-false-glide-ltr",
+   "class": "CR",
+   "feature": "client-rendered slot glide false glide--ltr",
+   "hint": "client-rendered",
+   "evidence": [
+    "data-component=cmp-carousel"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot",
+   "class": "CR",
+   "feature": "client-rendered slot ",
+   "hint": "client-rendered",
+   "evidence": [
+    "data-component=anchor-bar"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-libs-cq-i18n-dict-en-json",
+   "class": "D",
+   "feature": "first-party data file GET /libs/cq/i18n/dict.en.json",
+   "api": {
+    "method": "GET",
+    "path": "/libs/cq/i18n/dict.en.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /libs/cq/i18n/dict.en.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 2
+   }
+  },
+  {
+   "id": "d-first-party-data-file-get-onetrust-202610-1-0-consent-uuid",
+   "class": "D",
+   "feature": "first-party data file GET /OneTrust/202610.1.0/consent/{uuid}/{uuid}.json",
+   "api": {
+    "method": "GET",
+    "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /OneTrust/202610.1.0/consent/{uuid}/{uuid}.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 2
+   }
+  },
+  {
+   "id": "d-first-party-data-file-get-onetrust-202610-1-0-consent-uuid",
+   "class": "D",
+   "feature": "first-party data file GET /OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json",
+   "api": {
+    "method": "GET",
+    "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 2
+   }
+  },
+  {
+   "id": "d-first-party-data-file-get-onetrust-202610-1-0-scripttempla",
+   "class": "D",
+   "feature": "first-party data file GET /OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+   "api": {
+    "method": "GET",
+    "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 2
+   }
+  },
+  {
+   "id": "d-first-party-data-file-get-onetrust-202610-1-0-scripttempla",
+   "class": "D",
+   "feature": "first-party data file GET /OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+   "api": {
+    "method": "GET",
+    "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json → 200"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 2,
+    "of": 2
+   }
+  },
+  {
+   "id": "f-form-protection-captcha-antibot",
+   "class": "F",
+   "feature": "form protection: captcha / antibot",
+   "role": "form protection: captcha / antibot",
+   "hint": "forms",
+   "evidence": [
+    "www.recaptcha.net",
+    "www.gstatic.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "i18n-locale-variants-zh-cn-zh-tw-fr-de-ja",
+   "class": "I18N",
+   "feature": "locale variants zh-cn,zh-tw,fr,de,ja",
+   "hint": "locale",
+   "evidence": [
+    "https://www.amd.com/zh-cn/solutions/ai.html",
+    "https://www.amd.com/zh-tw/solutions/ai.html",
+    "https://www.amd.com/fr/solutions/ai.html"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-button-content",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup → button:content",
+   "hint": "modal",
+   "evidence": [
+    "https://www.amd.com/en.html#",
+    "https://www.amd.com/en/solutions/ai.html#"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ],
+   "reach": {
+    "pages": 11,
+    "of": 2
+   }
+  },
+  {
+   "id": "s-search-hosted-search-service",
+   "class": "S",
+   "feature": "search: hosted search service",
+   "role": "search: hosted search service",
+   "hint": "search",
+   "evidence": [
+    "static.cloud.coveo.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ga-jspm-io",
+   "class": "T",
+   "feature": "unknown third-party host ga.jspm.io",
+   "hint": "inspect",
+   "evidence": [
+    "ga.jspm.io"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-rum-akamai-mpulse",
+   "class": "T",
+   "feature": "RUM: Akamai mPulse",
+   "role": "RUM: Akamai mPulse",
+   "hint": "tags",
+   "evidence": [
+    "s2.go-mpulse.net",
+    "c.go-mpulse.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-consent-onetrust",
+   "class": "T",
+   "feature": "consent: OneTrust",
+   "role": "consent: OneTrust",
+   "hint": "tags",
+   "evidence": [
+    "geolocation.onetrust.com",
+    "privacyportal.onetrust.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-marketing-marketo-munchkin",
+   "class": "T",
+   "feature": "marketing: Marketo Munchkin",
+   "role": "marketing: Marketo Munchkin",
+   "hint": "tags",
+   "evidence": [
+    "munchkin.marketo.net",
+    "087-zlc-747.mktoresp.com",
+    "885-zyt-361.mktoresp.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "9910737.fls.doubleclick.net",
+    "connect.facebook.net",
+    "ad.doubleclick.net",
+    "bat.bing.net",
+    "snap.licdn.com",
+    "pixel.rubiconproject.com",
+    "stats.g.doubleclick.net",
+    "googleads.g.doubleclick.net",
+    "bat.bing.com",
+    "match.adsrvr.org",
+    "cm.g.doubleclick.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-q-quora-com",
+   "class": "T",
+   "feature": "unknown third-party host q.quora.com",
+   "hint": "inspect",
+   "evidence": [
+    "q.quora.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-t-teads-tv",
+   "class": "T",
+   "feature": "unknown third-party host t.teads.tv",
+   "hint": "inspect",
+   "evidence": [
+    "t.teads.tv"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pixel-mathtag-com",
+   "class": "T",
+   "feature": "unknown third-party host pixel.mathtag.com",
+   "hint": "inspect",
+   "evidence": [
+    "pixel.mathtag.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-tag-demandbase-com",
+   "class": "T",
+   "feature": "unknown third-party host tag.demandbase.com",
+   "hint": "inspect",
+   "evidence": [
+    "tag.demandbase.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-platform-api-sharethis-com",
+   "class": "T",
+   "feature": "unknown third-party host platform-api.sharethis.com",
+   "hint": "inspect",
+   "evidence": [
+    "platform-api.sharethis.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-analytics-session-replay",
+   "class": "T",
+   "feature": "analytics: session replay",
+   "role": "analytics: session replay",
+   "hint": "tags",
+   "evidence": [
+    "www.clarity.ms",
+    "c.clarity.ms",
+    "scripts.clarity.ms",
+    "e.clarity.ms",
+    "p.clarity.ms"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-ads-twitter-com",
+   "class": "T",
+   "feature": "unknown third-party host static.ads-twitter.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.ads-twitter.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-redditstatic-com",
+   "class": "T",
+   "feature": "unknown third-party host www.redditstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.redditstatic.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-stackcdn-digitaleast-mobi",
+   "class": "T",
+   "feature": "unknown third-party host stackcdn.digitaleast.mobi",
+   "hint": "inspect",
+   "evidence": [
+    "stackcdn.digitaleast.mobi"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-a-quora-com",
+   "class": "T",
+   "feature": "unknown third-party host a.quora.com",
+   "hint": "inspect",
+   "evidence": [
+    "a.quora.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-influ2-com",
+   "class": "T",
+   "feature": "unknown third-party host www.influ2.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.influ2.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-s-company-target-com",
+   "class": "T",
+   "feature": "unknown third-party host s.company-target.com",
+   "hint": "inspect",
+   "evidence": [
+    "s.company-target.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-id-rlcdn-com",
+   "class": "T",
+   "feature": "unknown third-party host id.rlcdn.com",
+   "hint": "inspect",
+   "evidence": [
+    "id.rlcdn.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-dsum-sec-casalemedia-com",
+   "class": "T",
+   "feature": "unknown third-party host dsum-sec.casalemedia.com",
+   "hint": "inspect",
+   "evidence": [
+    "dsum-sec.casalemedia.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-image2-pubmatic-com",
+   "class": "T",
+   "feature": "unknown third-party host image2.pubmatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "image2.pubmatic.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-partners-tremorhub-com",
+   "class": "T",
+   "feature": "unknown third-party host partners.tremorhub.com",
+   "hint": "inspect",
+   "evidence": [
+    "partners.tremorhub.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-segments-company-target-com",
+   "class": "T",
+   "feature": "unknown third-party host segments.company-target.com",
+   "hint": "inspect",
+   "evidence": [
+    "segments.company-target.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-analytics-twitter-com",
+   "class": "T",
+   "feature": "unknown third-party host analytics.twitter.com",
+   "hint": "inspect",
+   "evidence": [
+    "analytics.twitter.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-c-bing-com",
+   "class": "T",
+   "feature": "unknown third-party host c.bing.com",
+   "hint": "inspect",
+   "evidence": [
+    "c.bing.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-engagement-bff-us1-production-env",
+   "class": "T",
+   "feature": "unknown third-party host engagement-bff-us1.production.env.icims.tools",
+   "hint": "inspect",
+   "evidence": [
+    "engagement-bff-us1.production.env.icims.tools"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-buttons-config-sharethis-com",
+   "class": "T",
+   "feature": "unknown third-party host buttons-config.sharethis.com",
+   "hint": "inspect",
+   "evidence": [
+    "buttons-config.sharethis.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "analytics.google.com",
+    "www.googleadservices.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-services-digitaleast-mobi",
+   "class": "T",
+   "feature": "unknown third-party host services.digitaleast.mobi",
+   "hint": "inspect",
+   "evidence": [
+    "services.digitaleast.mobi"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sp-analytics-yahoo-com",
+   "class": "T",
+   "feature": "unknown third-party host sp.analytics.yahoo.com",
+   "hint": "inspect",
+   "evidence": [
+    "sp.analytics.yahoo.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host www.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.linkedin.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-px4-ads-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host px4.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px4.ads.linkedin.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-facebook-com",
+   "class": "T",
+   "feature": "unknown third-party host www.facebook.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.facebook.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-d-code-liadm-com",
+   "class": "T",
+   "feature": "unknown third-party host d-code.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "d-code.liadm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-t-sharethis-com",
+   "class": "T",
+   "feature": "unknown third-party host t.sharethis.com",
+   "hint": "inspect",
+   "evidence": [
+    "t.sharethis.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-a-usbrowserspeed-com",
+   "class": "T",
+   "feature": "unknown third-party host a.usbrowserspeed.com",
+   "hint": "inspect",
+   "evidence": [
+    "a.usbrowserspeed.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-cms-analytics-yahoo-com",
+   "class": "T",
+   "feature": "unknown third-party host cms.analytics.yahoo.com",
+   "hint": "inspect",
+   "evidence": [
+    "cms.analytics.yahoo.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ups-analytics-yahoo-com",
+   "class": "T",
+   "feature": "unknown third-party host ups.analytics.yahoo.com",
+   "hint": "inspect",
+   "evidence": [
+    "ups.analytics.yahoo.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ml314-com",
+   "class": "T",
+   "feature": "unknown third-party host ml314.com",
+   "hint": "inspect",
+   "evidence": [
+    "ml314.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-bcp-crwdcntrl-net",
+   "class": "T",
+   "feature": "unknown third-party host bcp.crwdcntrl.net",
+   "hint": "inspect",
+   "evidence": [
+    "bcp.crwdcntrl.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-loadus-exelator-com",
+   "class": "T",
+   "feature": "unknown third-party host loadus.exelator.com",
+   "hint": "inspect",
+   "evidence": [
+    "loadus.exelator.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ps-eyeota-net",
+   "class": "T",
+   "feature": "unknown third-party host ps.eyeota.net",
+   "hint": "inspect",
+   "evidence": [
+    "ps.eyeota.net"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-i-liadm-com",
+   "class": "T",
+   "feature": "unknown third-party host i.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "i.liadm.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sync-sharethis-com",
+   "class": "T",
+   "feature": "unknown third-party host sync.sharethis.com",
+   "hint": "inspect",
+   "evidence": [
+    "sync.sharethis.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-sync-srv-stackadapt-com",
+   "class": "T",
+   "feature": "unknown third-party host sync.srv.stackadapt.com",
+   "hint": "inspect",
+   "evidence": [
+    "sync.srv.stackadapt.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-idsync-rlcdn-com",
+   "class": "T",
+   "feature": "unknown third-party host idsync.rlcdn.com",
+   "hint": "inspect",
+   "evidence": [
+    "idsync.rlcdn.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-ib-mookie1-com",
+   "class": "T",
+   "feature": "unknown third-party host ib.mookie1.com",
+   "hint": "inspect",
+   "evidence": [
+    "ib.mookie1.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-pippio-com",
+   "class": "T",
+   "feature": "unknown third-party host pippio.com",
+   "hint": "inspect",
+   "evidence": [
+    "pippio.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-aorta-clickagy-com",
+   "class": "T",
+   "feature": "unknown third-party host aorta.clickagy.com",
+   "hint": "inspect",
+   "evidence": [
+    "aorta.clickagy.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-d-turn-com",
+   "class": "T",
+   "feature": "unknown third-party host d.turn.com",
+   "hint": "inspect",
+   "evidence": [
+    "d.turn.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-global-ib-ibi-com",
+   "class": "T",
+   "feature": "unknown third-party host global.ib-ibi.com",
+   "hint": "inspect",
+   "evidence": [
+    "global.ib-ibi.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-x-bidswitch-net",
+   "class": "T",
+   "feature": "unknown third-party host x.bidswitch.net",
+   "hint": "inspect",
+   "evidence": [
+    "x.bidswitch.net"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-c1-adform-net",
+   "class": "T",
+   "feature": "unknown third-party host c1.adform.net",
+   "hint": "inspect",
+   "evidence": [
+    "c1.adform.net"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-i6-liadm-com",
+   "class": "T",
+   "feature": "unknown third-party host i6.liadm.com",
+   "hint": "inspect",
+   "evidence": [
+    "i6.liadm.com"
+   ],
+   "pages": [
+    "/en.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-js-qualified-com",
+   "class": "T",
+   "feature": "unknown third-party host js.qualified.com",
+   "hint": "inspect",
+   "evidence": [
+    "js.qualified.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-gstatic-com",
+   "class": "T",
+   "feature": "unknown third-party host www.gstatic.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.gstatic.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-messenger-assets-qualified-com",
+   "class": "T",
+   "feature": "unknown third-party host messenger-assets.qualified.com",
+   "hint": "inspect",
+   "evidence": [
+    "messenger-assets.qualified.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-assets-qualified-com",
+   "class": "T",
+   "feature": "unknown third-party host assets.qualified.com",
+   "hint": "inspect",
+   "evidence": [
+    "assets.qualified.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-static-cloudflareinsights-com",
+   "class": "T",
+   "feature": "unknown third-party host static.cloudflareinsights.com",
+   "hint": "inspect",
+   "evidence": [
+    "static.cloudflareinsights.com"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "t-rum-error-monitoring",
+   "class": "T",
+   "feature": "RUM: error monitoring",
+   "role": "RUM: error monitoring",
+   "hint": "tags",
+   "evidence": [
+    "o209747.ingest.us.sentry.io"
+   ],
+   "pages": [
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "v-video-youtube",
+   "class": "V",
+   "feature": "video: YouTube",
+   "role": "video: YouTube",
+   "hint": "media",
+   "evidence": [
+    "www.youtube.com"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "Accessibility Menu",
+    "onetrust-text-resize"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://www.amd.com/en/products/processors/server/epyc.html",
+    "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html",
+    "https://www.amd.com/en/products/processors/server/epyc/network-edge.html",
+    "https://www.amd.com/en/products/processors/server/epyc/small-business.html"
+   ],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-0",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 0)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/en.html",
+    "/en/solutions/ai.html"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 2,
+  "of": 2,
+  "endpoints": {
+   "GET www.amd.com/libs/cq/i18n/dict.en.json": 2,
+   "POST www.amd.com/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/N7k5wbc5E7JuSb3wSE/DCRTdgwB/KGA/IC2dcZ0Y": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json": 2,
+   "GET static.cloud.coveo.com/atomic/v3.59.2/lang/en.json": 2,
+   "GET c.go-mpulse.net/api/config.json": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css": 2,
+   "POST www.google.com/ccm/collect": 2,
+   "GET t.influ2.com/u/": 2,
+   "GET download.amd.com/OneTrust/202610.1.0/consent/{uuid}/{uuid}/logos/static/ot_guard_logo.svg": 2,
+   "POST api.company-target.com/api/v3/ip.json": 2,
+   "GET l.sharethis.com/pview": 2,
+   "POST analytics.google.com/g/collect": 2,
+   "GET l.sharethis.com/sc": 2,
+   "GET tag-logger.demandbase.com/bg9s": 2,
+   "POST api.userway.org/api/v1/tunings/cTNiMqlye2": 2,
+   "GET idx.liadm.com/idex/did-00bf/any": 2,
+   "GET s.yimg.com/wi/config/10150318.json": 2,
+   "GET pixel-config.reddit.com/pixels/t2_j1osg5yc/config": 2,
+   "POST alb.reddit.com/rp": 2,
+   "POST www.google.com/rmkt/collect/{n}/": 2,
+   "POST px.ads.linkedin.com/wa/": 2,
+   "GET rp.liadm.com/j": 2,
+   "POST r.clarity.ms/collect": 2,
+   "GET cdn.userway.org/remediations/consolidated/{n}/DgNSvHFi0fd8MsWn.json": 2,
+   "GET rp4.liadm.com/j": 2,
+   "POST bat.bing.com/p/conversions/c/l": 2,
+   "POST k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws/events": 2,
+   "GET js.zi-scripts.com/unified/v1/master/getSubscriptions": 2,
+   "GET trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt": 1,
+   "GET trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt": 1,
+   "GET naoj3xix243yq2x3p7ra-p97ov5-2933e8f1c-clientnsv4-s.akamaihd.net/eum/results.txt": 1,
+   "GET ws.zoominfo.com/pixel/{hash}/": 2,
+   "GET fie3vrn7bik5ojqacqbjqaaadnvpw77c-p97ov5-053e66868-clienttons-s.akamaihd.net/eum/results.txt": 1,
+   "POST www.googleadservices.com/ccm/conversion/{n}/": 1,
+   "GET www.googleadservices.com/pagead/conversion/{n}/": 2,
+   "GET cdn77.api.userway.org/api/img-dscr/v2/cTNiMqlye2/{n}/aSrIzMU1Xzmzkb62/alts.json": 1,
+   "GET api.userway.org/api/br-links/v0/links/{n}": 1,
+   "POST www.amd.com/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/XNk5wbc5E7Ju/dShZdgwB/XjM/yfkZZJGIHAQ": 1,
+   "POST app.qualified.com/w/{n}/wTVZrM1NrP9FvcsY/visitor_events": 1,
+   "GET app.qualified.com/w/{n}/wTVZrM1NrP9FvcsY/cookie_consent_policy": 1,
+   "POST o209747.ingest.us.sentry.io/api/{hash}/envelope/": 1,
+   "POST app.qualified.com/cdn-cgi/rum": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 0,
+  "triggerPages": {
+   "aria-haspopup": 11
+  }
+ }
+}

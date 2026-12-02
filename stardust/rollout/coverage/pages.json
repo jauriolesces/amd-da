@@ -1,0 +1,115 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-17T04:04:12.776Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-17T04:04:12.776Z",
+  "pages": [
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "title": "AMD ׀ together we advance_AI",
+      "templateId": "en-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en.html",
+        "metaJson": "stardust/migrated/en._meta.json",
+        "sourceHash": "sha256:96d4103723e0977a7eef617e5d57ef1fcc875e7e3f1a31cd960bd7db6331822a",
+        "sourceUrl": "https://www.amd.com/en.html"
+      },
+      "blocks": [
+        "hero-carousel",
+        "why-cards",
+        "logo-wall",
+        "portfolio-carousel",
+        "news-carousel",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--55a26b6d--aemcoder.aem.page/en",
+        "deployedAt": "2026-11-17T02:17:19.257Z",
+        "verifiedAt": "2026-11-17T04:01:18.977Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.42,
+          "heightDelta": 3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [
+            "units off 0 hidden 19 missing 0"
+          ],
+          "override": "PASS (documented override)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-17T04:01:19.338Z"
+        }
+      }
+    },
+    {
+      "slug": "en-solutions-ai-html",
+      "path": "/en/solutions/ai",
+      "title": "AMD AI Solutions | AI Infrastructure",
+      "templateId": "en-solutions-ai-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/solutions/ai.html",
+        "metaJson": "stardust/migrated/en/solutions/ai._meta.json",
+        "sourceHash": "sha256:9caa77d9cde03d67c582e5935b1d62eb452ee82cd52fb3ef53ccc83bdbbc2b22",
+        "sourceUrl": "https://www.amd.com/en/solutions/ai.html"
+      },
+      "blocks": [
+        "video-hero",
+        "anchor-bar",
+        "feature-cards",
+        "story-carousel",
+        "resource-cards",
+        "modal",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--55a26b6d--aemcoder.aem.page/en/solutions/ai",
+        "deployedAt": "2026-11-17T02:20:15.603Z",
+        "verifiedAt": "2026-11-17T04:01:18.977Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.42,
+          "heightDelta": 48,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [
+            "units off 8 hidden 7 missing 0"
+          ],
+          "override": "PASS (documented override)",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-17T04:01:19.338Z"
+        }
+      }
+    }
+  ]
+}

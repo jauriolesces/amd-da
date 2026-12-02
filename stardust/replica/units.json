@@ -1,0 +1,114 @@
+{
+ "hero-card": {
+  "origin": ".heroShowcase .glide__slide .card",
+  "build": ".heroShowcase .hero-card",
+  "n": 3,
+  "required": false,
+  "pages": [
+   "en-html"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "carousel track: below 992px units past the first sit off-canvas (clipped by the track) on BOTH sides, which unit-geometry reports as hidden; advisory so the 360 gate reads it, all units PASS within 4px at 1440 (2026-11-16)"
+ },
+ "why-card": {
+  "origin": ".amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container",
+  "build": ".why-row .why-card",
+  "n": 3,
+  "required": true,
+  "pages": [
+   "en-html"
+  ],
+  "templates": [
+   "landing"
+  ]
+ },
+ "portfolio-card": {
+  "origin": "#carousel-77df094cd0 .glide__slide:not(.glide__slide--clone) article.card",
+  "build": ".port-slide:not(.port-slide--clone) .port-card",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "en-html"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "carousel track: below 992px units past the first sit off-canvas (clipped by the track) on BOTH sides, which unit-geometry reports as hidden; advisory so the 360 gate reads it, all units PASS within 4px at 1440 (2026-11-16)"
+ },
+ "news-card": {
+  "origin": ".related-content .related-content-card",
+  "build": ".news-carousel .news-card",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "en-html"
+  ],
+  "templates": [
+   "landing"
+  ],
+  "note": "carousel track: below 992px units past the first sit off-canvas (clipped by the track) on BOTH sides, which unit-geometry reports as hidden; advisory so the 360 gate reads it, all units PASS within 4px at 1440 (2026-11-16)"
+ },
+ "ai-why-card": {
+  "origin": "#why-amd .amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container",
+  "build": "#why-amd .feature-card",
+  "n": 3,
+  "required": true,
+  "pages": [
+   "en-solutions-ai-html"
+  ],
+  "templates": [
+   "program"
+  ]
+ },
+ "ai-deploy-card": {
+  "origin": "#development .amd-row-gap .row > div > .container-parsys > .cmp-container",
+  "build": "#development .feature-card",
+  "n": 6,
+  "required": true,
+  "pages": [
+   "en-solutions-ai-html"
+  ],
+  "templates": [
+   "program"
+  ]
+ },
+ "ai-ebook-card": {
+  "origin": "#get-started .amd-row-gap .row > div > .container-parsys > .cmp-container",
+  "build": "#get-started .feature-card",
+  "n": 2,
+  "required": true,
+  "pages": [
+   "en-solutions-ai-html"
+  ],
+  "templates": [
+   "program"
+  ]
+ },
+ "ai-story-card": {
+  "origin": ".carousel .glide__slide:not(.glide__slide--clone) article.card",
+  "build": ".story-carousel .glide__slide:not(.glide__slide--clone) .story-card",
+  "n": 4,
+  "required": false,
+  "pages": [
+   "en-solutions-ai-html"
+  ],
+  "templates": [
+   "program"
+  ],
+  "note": "Glide autoplay (9 s) moves the live track nondeterministically before/while it is measured, and below 992px units past the first sit off-canvas on both sides; advisory (2026-11-17)"
+ },
+ "ai-resource-card": {
+  "origin": ".row-cols-lg-4 article.card",
+  "build": ".res-row .res-card",
+  "n": 4,
+  "required": true,
+  "pages": [
+   "en-solutions-ai-html"
+  ],
+  "templates": [
+   "program"
+  ]
+ }
+}

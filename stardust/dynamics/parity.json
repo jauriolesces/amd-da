@@ -1,0 +1,28 @@
+{
+  "_provenance": { "writtenBy": "stardust:dynamics", "writtenAt": "2026-11-17T04:00:28Z" },
+  "method": "self rows rebuilt native as EDS blocks (header, modal, carousels, video-hero) and replayed on the published origin; owner rows ship interim tiers linking to the source hosts; martech checks appended from stardust/martech-contract.json (all parts disabled)",
+  "features": [
+    { "id": "chrome-menu", "feature": "header mega menus + mobile drawer", "class": "M", "pages": 2, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "header contract + chrome-parity 0/0 at C-deliver; mega tabs present on both pages",
+      "checks": [ { "type": "dom-count", "path": "/en", "selector": "header a.mega-tab", "min": 4 }, { "type": "dom-count", "path": "/en/solutions/ai", "selector": "header a.nav-link.top-level", "min": 3 } ] },
+    { "id": "m-modal-trigger", "feature": "timed promotional dialog (#dev-day-26)", "class": "M", "pages": 1, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "verifiedBy": "modal opens ~2 s after DOMContentLoaded as on source; Escape closes",
+      "checks": [ { "type": "dom-count", "path": "/en/solutions/ai", "selector": ".modal[aria-modal=true]:not([hidden])", "min": 1 } ] },
+    { "id": "cr-glide-carousels", "feature": "carousels (hero, portfolio, news, story)", "class": "CR", "pages": 2, "disposition": "static-snapshot", "reproducibility": "self", "status": "done",
+      "verifiedBy": "settled DOM authored as blocks: hero-carousel 27, portfolio 45, news 65, story 48 slide/card nodes",
+      "checks": [ { "type": "dom-count", "path": "/en", "selector": ".hero-carousel [class*=slide]", "min": 2 }, { "type": "dom-count", "path": "/en", "selector": ".news-carousel [class*=card]", "min": 3 }, { "type": "dom-count", "path": "/en/solutions/ai", "selector": ".story-carousel [class*=card]", "min": 3 } ] },
+    { "id": "v-video-hero", "feature": "AI hero background video (autoplay, loop, muted)", "class": "V", "pages": 1, "disposition": "embed-passthrough", "reproducibility": "self", "status": "done",
+      "verifiedBy": "video-hero video is-playing on the live origin",
+      "checks": [ { "type": "video-plays", "path": "/en/solutions/ai", "videoSelector": ".video-hero video" } ] },
+    { "id": "s-search-hosted-search-service", "feature": "Coveo hosted search", "class": "S", "pages": 2, "disposition": "owner-decision", "reproducibility": "needs-business-decision", "status": "interim",
+      "owner": "keep Coveo (org/pipeline on the new host) or replace with index-backed search; interim submits to the source search", "checks": [] },
+    { "id": "ask-amd-chatbot", "feature": "Ask AMD assistant launcher", "class": "X", "pages": 2, "disposition": "owner-decision", "reproducibility": "needs-backend", "status": "interim",
+      "owner": "assistant backend stays on AMD hosts; confirm", "checks": [] },
+    { "id": "x-sign-in-commerce", "feature": "sign-in / account / cart links", "class": "X", "pages": 2, "disposition": "owner-decision", "reproducibility": "needs-backend", "status": "interim",
+      "owner": "links point to source hosts; confirm", "checks": [] },
+    { "id": "i18n-locale-variants", "feature": "locale switcher", "class": "I18N", "pages": 2, "disposition": "owner-decision", "reproducibility": "needs-business-decision", "status": "interim",
+      "owner": "only /en in scope; locale links point to source locales", "checks": [] },
+    { "id": "page-errors", "feature": "no uncaught exceptions", "class": "R", "pages": 2, "disposition": "rebuild-native", "reproducibility": "self", "status": "done",
+      "checks": [ { "type": "no-page-errors", "paths": ["/en", "/en/solutions/ai"] } ] }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+ "source": "http://127.0.0.1:3011/stardust/prototypes/en-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-carousel",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Your Trusted Partner for Advancing AI"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Your Trusted Partner for"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Advancing AI"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Confidently build your AI business outcomes"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Explore AI Solutions",
+     "href": "/en/solutions/ai.html"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "AMD Completes Acquisition of World Labs"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "The acquisition brings together leading AI model researchers and AMD engineers to shape the next generation of AMD hardware, software and systems for the open AI ecosystem."
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Read News Release",
+     "href": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "AMD Showcases 6th Gen AMD EPYC Processors"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "AMD announces the general availability of the 6th Gen AMD EPYC server SP7 processors, based on the new “Zen 6” architecture."
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Read News Release",
+     "href": "https://newsroom.amd.com/news/6th-gen-epyc-lead-ai-enterprise-computing/"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "AMD EPYC Expands Its Leadership at the Foundation of AI"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "5th Gen AMD EPYC processors power Google Cloud TPU 8tx host infrastructure, helping enterprises protect sensitive AI models."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Read News Release",
+     "href": "https://newsroom.amd.com/news/amd-epyc-expands-leadership-foundation-ai"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "LI.glide__slide",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "why-cards",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "AI Solutions"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Why AMD"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "AI is reshaping every business function. AMD helps you move from ambition to outcomes with a trusted, open, and flexible compute foundation."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Broadest Portfolio of AI Solutions"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "AMD is the only AI partner offering CPU, GPU, and adaptive computing solutions, enabling optimized AI deployments tailored to your needs."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Open Ecosystem Approach"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "A commitment to open standards and co-innovation fosters flexibility and investment protection, giving you the confidence to deploy AI end-to-end."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Proven Leadership in Innovation"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "AMD delivers industry-leading TCO, efficiency, and advanced AI capabilities, providing enterprise performance, reliability, and scalability for the data center, edge, and end user."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Explore AI Solutions",
+     "href": "/en/solutions/ai.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 10,
+   "repeats": [
+    {
+     "unitSelector": "DIV.why-col",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "logo-wall",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 10,
+     "text": "The Most Trusted Companies Trust AMD"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Leading Businesses Trust AMD"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "To help solve the world’s most important challenges, AMD technologies partners with the world’s most trusted companies."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "See How",
+     "href": "/en/corporate/amd-story/most-trusted-companies.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.logo-wall",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 153,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "portfolio-carousel",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 14,
+     "text": "AI Portfolio"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "A Comprehensive AI Portfolio"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "End-to-end AI solutions across the data center, edge, and endpoints"
+    },
+    {
+     "role": "heading",
+     "order": 17,
+     "text": "Data Center AI"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Accelerate AI deployment on-prem and in the cloud with AMD GPUs, CPUs, and more – coupled with industry-leading systems design expertise."
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "Instinct™ GPUs",
+     "href": "/en/products/accelerators/instinct.html"
+    },
+    {
+     "role": "cta",
+     "order": 20,
+     "text": "EPYC™ CPUs",
+     "href": "/en/products/processors/server/epyc.html"
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "Pensando™ DPUs & NICs",
+     "href": "/en/solutions/data-center/networking.html"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "Versal™ AI Core SOCs",
+     "href": "/en/products/adaptive-socs-and-fpgas/versal/ai-core-series.html"
+    },
+    {
+     "role": "heading",
+     "order": 23,
+     "text": "Edge AI"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Integrate and accelerate a wide range of embedded, AI-driven applications by leveraging the advanced capabilities of powerful AMD APUs and SOCs."
+    },
+    {
+     "role": "cta",
+     "order": 25,
+     "text": "Ryzen™ Embedded APUs",
+     "href": "/en/products/embedded/ryzen.html"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "Versal™ AI Edge SoCs",
+     "href": "/en/products/adaptive-socs-and-fpgas/versal/gen2/ai-edge-series.html"
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "AI PCs"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Enhance productivity and unlock new levels of creativity with locally-run AI models directly on your PC – without compromising performance or efficiency."
+    },
+    {
+     "role": "cta",
+     "order": 29,
+     "text": "Ryzen™ AI PCs",
+     "href": "/en/products/processors/ai-pcs-powered-by-ryzen-ai.html"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "Ryzen AI Processors",
+     "href": "/en/products/processors/business-systems/ryzen-ai.html"
+    },
+    {
+     "role": "heading",
+     "order": 31,
+     "text": "AMD ROCm™ Software"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Rapidly develop, deploy, and scale cutting-edge AI solutions with open and optimized software built for developers and enterprises."
+    },
+    {
+     "role": "cta",
+     "order": 33,
+     "text": "ROCm for AI",
+     "href": "/en/products/software/rocm/ai.html"
+    },
+    {
+     "role": "cta",
+     "order": 34,
+     "text": "ROCm AI Developer Hub",
+     "href": "/en/developer/resources/rocm-hub/ai-cloud-development.html"
+    },
+    {
+     "role": "heading",
+     "order": 35,
+     "text": "AMD Silo AI"
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Transform AI potential into real-world business results with expertise from a leading AI lab dedicated to empowering your enterprise."
+    },
+    {
+     "role": "cta",
+     "order": 37,
+     "text": "Silo AI",
+     "href": "/en/solutions/ai/silo-ai.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 24,
+   "repeats": [
+    {
+     "unitSelector": "LI.port-slide",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "slab-banner",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Accelerate AI for Developers"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Developer Central"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "A comprehensive resource hub for AI developers, offering access to tools, software, and documentation across AMD product lines"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Explore Developer Central",
+     "href": "/en/developer.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "news-carousel",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Latest News"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Newsroom",
+     "href": "https://newsroom.amd.com/"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "AMD Expands Frontier of Scientific Computing at SC26",
+     "href": "https://newsroom.amd.com/news/sc26-amd-expands-frontier-scientific-computing/"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "AMD Expands Frontier of Scientific Computing at SC26",
+     "href": "https://newsroom.amd.com/news/sc26-amd-expands-frontier-scientific-computing/"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "New deployments, AI for Science platforms, quantum collaborations, HPC support bring heterogeneous computing to world’s challenges."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "November 16, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Lux Supercomputer Opens to Scientific Users at Oak Ridge",
+     "href": "https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Lux Supercomputer Opens to Scientific Users at Oak Ridge",
+     "href": "https://newsroom.amd.com/news/amd-powered-lux-supercomputer-opens-scientific-users/"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "AMD, Ook Ridge National Laboratory and HPE bring AI and high-performance computing to researchers supporting the Genesis Mission."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "November 16, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "AMD Completes Acquisition of World Labs",
+     "href": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "AMD Completes Acquisition of World Labs",
+     "href": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Addition of World Labs adds leading AI research team and deep model expertise to shape future AI infrastructure for the open ecosystem."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "November 16, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "AMD Provides Built-in Protection from Physical Attacks",
+     "href": "https://newsroom.amd.com/news/amd-advances-built-in-protection-physical-attacks-security-critical-systems/"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "AMD Provides Built-in Protection from Physical Attacks",
+     "href": "https://newsroom.amd.com/news/amd-advances-built-in-protection-physical-attacks-security-critical-systems/"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "AMD Versal tamper-resistant devices deliver industry-first built-in protection against silicon backside physical attacks."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "November 12, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "AMD Advances the Instinct MI400 Series for AI",
+     "href": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "AMD Advances the Instinct MI400 Series for AI",
+     "href": "https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "AMD shares leadership measured inference performance for MI455X on the AMD Helios rackscale solution and introduces MI450X on AMD Helios."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "November 12, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "AI Is the New Electricity. And the Meter Is Running.",
+     "href": "https://newsroom.amd.com/news/ai-new-electricity-meter-running/"
+    },
+    {
+     "role": "cta",
+     "order": 23,
+     "text": "AI Is the New Electricity. And the Meter Is Running.",
+     "href": "https://newsroom.amd.com/news/ai-new-electricity-meter-running/"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "AMD helps enterprises scale AI while managing costs with leadership compute, open platforms and ecosystem partnerships."
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "November 11, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 26,
+     "text": "AMD Showcases 6th Gen AMD EPYC Processors",
+     "href": "https://newsroom.amd.com/news/6th-gen-epyc-lead-ai-enterprise-computing/"
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "AMD Showcases 6th Gen AMD EPYC Processors",
+     "href": "https://newsroom.amd.com/news/6th-gen-epyc-lead-ai-enterprise-computing/"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "AMD announces the general availability of the 6th Gen AMD EPYC server SP7 processors, based on the new “Zen 6” architecture."
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "November 10, 2026"
+    },
+    {
+     "role": "cta",
+     "order": 30,
+     "text": "AMD Launches 6th Gen AMD EPYC Embedded Processors",
+     "href": "https://newsroom.amd.com/news/2026-in-depth-embedded-epyc-venice/"
+    },
+    {
+     "role": "cta",
+     "order": 31,
+     "text": "AMD Launches 6th Gen AMD EPYC Embedded Processors",
+     "href": "https://newsroom.amd.com/news/2026-in-depth-embedded-epyc-venice/"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "AMD EPYC Embedded 9006 Series SP7 CPUs deliver up to 256 cores, scalable PCIe Gen 6 and CXL 3.1 connectivity, advanced security and 7-year longevity."
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "November 10, 2026"
+    }
+   ],
+   "imgCount": 9,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.news-slide",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 1,
+      "textRuns": 4
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ],
+ "note": "aligned to the EDS block order: bg-top split per block (why-cards, logo-wall, portfolio-carousel); footer menus dropped (chrome, foundation); raw: en.raw.json"
+}

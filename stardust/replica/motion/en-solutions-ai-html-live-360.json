@@ -1,0 +1,865 @@
+{
+  "url": "https://www.amd.com/en/solutions/ai.html",
+  "width": 360,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 6000,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 7200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 8400,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 9600,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 9475,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 7975,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": ".anchor-bar-toggle",
+      "frames": [
+        {
+          "t": 42665.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 42884.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 43087,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 43290.59999999963,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#nav-icon",
+      "frames": [
+        {
+          "t": 44585.59999999963,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 44796.700000000186,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 45002.200000000186,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 45206.59999999963,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#company-footer-nav",
+      "frames": [
+        {
+          "t": 46248.299999999814,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 46456,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 46659.299999999814,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 46862.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [
+      {
+        "src": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-motion-graphics-2026.mp4",
+        "autoplay": false,
+        "loop": true,
+        "muted": true,
+        "paused": false,
+        "currentTime": 5.329243,
+        "readyState": 4,
+        "inViewport": true,
+        "currentTimeAfter": 6.836079,
+        "playing": true
+      }
+    ],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "opacity",
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 7994,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7994,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7994,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7994,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7994,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 8400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7975,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7975,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7975,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 7975,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-top-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-left-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-right-color",
+        "el": "div.cmp-container__content > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.teaser.teaser-light.aem-GridColumn > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "y": 2400,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "max-height",
+        "el": "div.menu-container > nav.navbar > div.container-fluid > div.row > div.anchor-bar-menu.active",
+        "y": 33,
+        "dur": "1s, 0s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "width",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "opacity",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "height",
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr > div.glide__track > div.glide__slides",
+        "y": 8306,
+        "dur": "0.4s"
+      },
+      {
+        "prop": "height",
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 9184,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "width",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "opacity",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 9184,
+        "dur": "0.25s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 397
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 1474
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 3569
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 6563
+      },
+      {
+        "added": [
+          "glide--ltr",
+          "glide--carousel",
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 7830
+      },
+      {
+        "added": [
+          "glide--carousel",
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 7830
+      },
+      {
+        "added": [
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 7830
+      },
+      {
+        "added": [
+          "glide__bullet--active"
+        ],
+        "el": "div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr > div.glide-bullets.cmp-carousel__item > button.carousel-indicator.opacity-75.glide__bullet--active",
+        "y": 7830
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 8230
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 8227
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 6231
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 3541
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 1440
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.menu-container > nav.navbar > div.container-fluid > div.row > div.nav.navbar-nav.navbar-anchor-bar",
+        "y": 33
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.menu-container > nav.navbar > div.container-fluid > div.row > div.anchor-bar-menu.active",
+        "y": 33
+      },
+      {
+        "added": [
+          "noscroll"
+        ],
+        "el": "html > body.page-editable.page.basicpage",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapse",
+          "show"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapse",
+          "show"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 0
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu.active > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 501
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu.active > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 1753
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu.active > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 3988
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu.active > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 6523
+      },
+      {
+        "added": [
+          "active"
+        ],
+        "el": "div.anchor-bar-menu.active > div > ul.nav.navbar-nav > li > a.nav-link.anchor-bar-link.active",
+        "y": 8306
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 9106
+      },
+      {
+        "added": [
+          "collapsed"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed",
+        "y": 9106
+      },
+      {
+        "added": [
+          "glide__slide--active"
+        ],
+        "el": "div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--active",
+        "y": 9937
+      },
+      {
+        "added": [
+          "glide__bullet--active"
+        ],
+        "el": "div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr > div.glide-bullets.cmp-carousel__item > button.carousel-indicator.opacity-75.glide__bullet--active",
+        "y": 9937
+      },
+      {
+        "added": [
+          "collapse"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 10170
+      },
+      {
+        "added": [
+          "collapse"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 10170
+      }
+    ]
+  }
+}

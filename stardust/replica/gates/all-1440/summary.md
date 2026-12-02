@@ -1,0 +1,11 @@
+# Published-origin gate — all deployed pages, 1440px
+
+2026-11-17T03:36:28.119Z · **1 PASS / 1 FAIL / 0 error of 2** (+1 documented override → 2 delivered)
+
+Verdict: overlap pixel % ≤ 10 AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0
+
+Calibration — pixel-only verdict (criteria 1+2): **2 PASS**; full verdict (1–4): **1 PASS**. Failing by criterion: pixel 0, height 0, clip 0, content 1, units 1; content n/a (origin not probed) 0.
+| page | template | tier | origin | browser | pixel % (text %) | Δh px | clipped | content | units | verdict | reasons |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `/en` | - | - | stitch-live | chrome | 3.58 (12.07) | 2 | 0 | MISSING 0 / HIDDEN 0 | off 0 hidden 0 missing 0 | PASS | - |
+| `/en/solutions/ai` | - | - | stitch-live | chrome | 4.3 (8.15) | 0 | 0 | MISSING 0 / HIDDEN 4 | off 7 hidden 7 missing 0 | FAIL (elements) → PASS (documented override): story-carousel autoplays every 9 s on live and build (blocks/story-carousel AUTOPLAY_MS 9000, source glide autoplay), so origin and build probes land on different slides: content.json 1440 Hitachi slide visible on origin/hidden on build and Meta slide hidden on origin/visible on build; 360 the OpenAI slide flips the same way; every hidden item is a story-carousel glide__slide present in the build DOM (inRoot). Remaining units off rows are measurement-only: (1) the source copy carries U+00A0 ("full-stack&nbsp;solutions", "needs.&nbsp;") which the DA delivery pipeline normalises to a space (stardust/migrated/en/solutions/ai.html has U+00A0, the served .plain.html none), so two feature-card paragraphs and the full-stack link wrap one line differently (-24px each; the whole 360 Δh 48); (2) the story-card <picture> inline box (source box y73 h22 around an img the img row places identically, within 4px); (3) story-card text: the source card text is bare in a growing div.card-text in 5 of 6 cards and wrapped in <p> in the OpenAI card, the build always has <p> (DA), so one card text box differs (+44px) while card geometry matches. Real defect fixed: feature-cards card pictures display:block (ac8e91b). Pixel 4.3%/7.4%. | content MISSING 0 / HIDDEN 4; units off 7 hidden 7 missing 0 |

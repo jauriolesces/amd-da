@@ -1,0 +1,213 @@
+/* portfolio-carousel — "A Comprehensive AI Portfolio" (carousel/teaser cards, glide) */
+.portfolio-carousel .portfolio-inner {
+  padding-top: 0;
+  padding-bottom: 5.625rem;
+}
+
+.portfolio-carousel .head-eyebrow p {
+  display: block;
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.portfolio-carousel .port-carousel {
+  position: relative;
+  margin: 0 -1.625rem;
+  overflow: hidden;
+}
+
+.portfolio-carousel .port-track {
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.portfolio-carousel .port-slides {
+  display: flex;
+  align-items: stretch;
+  margin: 0;
+  padding: 0 0 6px;
+  list-style: none;
+  white-space: nowrap;
+  transform: translateX(-220px);
+  transition: transform 0.4s ease;
+}
+
+.portfolio-carousel .port-slide {
+  display: flex;
+  flex: 0 0 260px;
+  margin-right: 5px;
+  padding: 0 4px 0 0;
+  white-space: normal;
+}
+
+.portfolio-carousel .port-slide + .port-slide {
+  margin-left: 5px;
+}
+
+.portfolio-carousel .port-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+  background-color: var(--c-card);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+
+.portfolio-carousel .port-card-media {
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+}
+
+.portfolio-carousel .port-card-media img {
+  display: inline;
+  width: 100%;
+  height: auto;
+  padding-bottom: 10px;
+  vertical-align: middle;
+}
+
+.portfolio-carousel .port-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.portfolio-carousel .port-card-title :is(h2, h3, h4) {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.portfolio-carousel .port-card-text p {
+  margin-bottom: 16px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.portfolio-carousel .port-card-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio-carousel .port-card-links p {
+  margin: 0;
+}
+
+.portfolio-carousel .port-card-links a:any-link {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: var(--c-link-blue);
+}
+
+.portfolio-carousel .glide-bullets {
+  height: 50px;
+  padding: 8px 0 26px;
+  text-align: center;
+  line-height: 0;
+}
+
+.portfolio-carousel .glide-bullets button {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  padding: 0;
+  background-color: var(--c-grey-mid);
+  border: 0;
+  border-radius: 100%;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.portfolio-carousel .glide-arrow {
+  position: absolute;
+  top: 45%;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (width >= 992px) {
+  .portfolio-carousel .port-carousel {
+    margin: 0;
+    overflow: visible;
+  }
+
+  .portfolio-carousel .port-slides {
+    transform: none;
+  }
+
+  .portfolio-carousel .port-slide {
+    flex: 0 0 calc((100% - 30px) / 4);
+  }
+
+  .portfolio-carousel .port-card-media img {
+    padding-bottom: 0;
+  }
+
+  .portfolio-carousel .port-card-text p {
+    margin-bottom: 10px;
+  }
+
+  .portfolio-carousel .port-slide-clone {
+    display: none;
+  }
+
+  .portfolio-carousel .port-slide-clone + .port-slide {
+    margin-left: 0;
+  }
+
+  .portfolio-carousel .glide-arrow {
+    position: absolute;
+    top: 45%;
+    z-index: 2;
+    display: block;
+    width: 40px;
+    height: 84px;
+    margin: 0;
+    padding: 26px 10px;
+    overflow: visible;
+    clip-path: none;
+    color: #fff;
+    background-color: rgb(34 34 34 / 30%);
+    border: 0;
+    border-radius: 2px;
+    box-shadow: 0 8px 16px 0 rgb(0 0 0 / 10%);
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .portfolio-carousel .glide-arrow .icon {
+    width: 20px;
+    height: 32px;
+  }
+
+  .portfolio-carousel .glide-arrow-prev {
+    left: -40px;
+  }
+
+  .portfolio-carousel .glide-arrow-next {
+    right: -40px;
+  }
+}

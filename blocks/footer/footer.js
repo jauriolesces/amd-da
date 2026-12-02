@@ -1,114 +1,165 @@
 import { getMetadata } from '../../scripts/aem.js';
-import { createTag } from '../../scripts/shared.js';
 import { loadFragment } from '../fragment/fragment.js';
-import {
-  authoredHref, buildMarketSwitcher, fetchChrome, icon, LOGO_MARK, readLabels,
-} from '../header/header.js';
-
-const SOCIAL = [
-  ['instagram', /instagram\.com$/],
-  ['linkedin', /linkedin\.com$/],
-  ['youtube', /(youtube\.com|youtu\.be)$/],
-];
-
-const isExternal = (a) => /^https?:/.test(authoredHref(a));
-const isMarketLink = (a) => /^\/(?:[^/]+\/)*[a-z]{2}\/$/.test(authoredHref(a));
-const isSocialLink = (a) => {
-  try {
-    const host = new URL(a.href).hostname.replace(/^www\./, '');
-    return SOCIAL.some(([, re]) => re.test(host));
-  } catch (e) {
-    return false;
-  }
-};
-
-function buildSocial(list) {
-  if (!list) return null;
-  const ul = createTag('ul', { class: 'footer-social' });
-  list.querySelectorAll('a').forEach((a) => {
-    let host = '';
-    try { host = new URL(a.href).hostname.replace(/^www\./, ''); } catch (e) { /* noop */ }
-    const [name] = SOCIAL.find(([, re]) => re.test(host)) || ['link'];
-    const link = createTag('a', { href: a.href, rel: 'noopener', 'aria-label': a.textContent.trim() });
-    link.innerHTML = icon(name);
-    ul.append(createTag('li', {}, link));
-  });
-  return ul;
-}
-
-/** Copy of an authored paragraph with `{year}` replaced, keeping inline links and emphasis. */
-function legalCopy(p) {
-  const copy = createTag('p', { class: 'footer-legal-copy' });
-  copy.append(...p.cloneNode(true).childNodes);
-  const walker = document.createTreeWalker(copy, NodeFilter.SHOW_TEXT);
-  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
-    node.textContent = node.textContent.replace('{year}', new Date().getFullYear());
-  }
-  copy.querySelectorAll('a').forEach((a) => a.setAttribute('href', authoredHref(a)));
-  return copy;
-}
-
-/** Plain list of authored links. */
-function linkList(list, cls, label) {
-  const ul = createTag('ul', { class: cls, 'aria-label': label });
-  list.querySelectorAll('a').forEach((a) => ul.append(createTag('li', {}, createTag('a', { href: authoredHref(a) }, a.textContent.trim()))));
-  return ul;
-}
 
 /**
- * `footer-layout: legal`: logo + link row, copyright/legal paragraphs, stacked legal links.
- * Section 1: brand link (optional, its text is the wordmark) and a list of links.
- * Section 2: copyright and legal paragraphs (`{year}` is replaced).
- * Section 3: legal links; a list of market links becomes the market switcher and a list of
- * social profile links becomes icons.
- * @param {Element} block
- * @param {HTMLElement[]} sections
+ * AMD common-footer, template-slotted from the gated prototype chrome
+ * (stardust/prototypes/canon.css + canon.js): subscribe + social row, link columns that
+ * collapse into an accordion below 576px, legal row + copyright, the assistant launcher.
+ *
+ * Authored /footer document (default content only, sections classified by content):
+ * - top: a paragraph with the subscribe link + a ul of social links (`:icon: label`; an item
+ *   without a link and with a nested ul is a dropdown)
+ * - columns: heading + ul per column
+ * - legal: a ul of links + the copyright paragraph
+ * - launcher: a paragraph with one icon link (`:comments: label`), fixed bottom right
+ *
+ * Authored nodes are MOVED into the template slots, never copied.
+ * @ew-exempt dropdown and launcher labels ("xtwitter", "Open AMD Assistant", …): kept in a
+ *   hidden span and exposed as the control's aria-label, as the source names them
  */
-function decorateLegal(block, sections) {
-  const [rowSec, copySec, ...restSecs] = sections;
-  const labels = sections.reduce((all, sec) => ({ ...all, ...readLabels(sec) }), {});
-  const inner = createTag('div', { class: 'footer-inner' });
 
-  /* logo + link row */
-  const row = createTag('div', { class: 'footer-legal-row' });
-  const brandLink = rowSec?.querySelector(':scope > p a, :scope > h2 a, :scope > h3 a');
-  const brand = createTag(brandLink ? 'a' : 'p', { class: 'footer-legal-brand' });
-  if (brandLink) brand.setAttribute('href', authoredHref(brandLink));
-  brand.innerHTML = LOGO_MARK;
-  brand.append(createTag('span', {}, brandLink?.textContent.trim() || 'Frescopa'));
-  row.append(brand);
-  const rowList = rowSec?.querySelector('ul');
-  if (rowList) {
-    const nav = createTag('nav', { 'aria-label': labels['footer-nav'] || 'Footer' });
-    nav.append(linkList(rowList, 'footer-legal-links'));
-    row.append(nav);
-  }
-  inner.append(row);
+const MOBILE_ACCORDION = window.matchMedia('(width >= 576px)');
 
-  /* copyright + legal paragraphs */
-  const copy = createTag('div', { class: 'footer-legal-text' });
-  copySec?.querySelectorAll(':scope > p').forEach((p) => copy.append(legalCopy(p)));
-  if (copy.children.length) inner.append(copy);
+function el(tag, attrs = {}, ...children) {
+  const node = document.createElement(tag);
+  Object.entries(attrs).forEach(([k, v]) => node.setAttribute(k, v));
+  node.append(...children);
+  return node;
+}
 
-  /* stacked legal links, market switcher, social icons */
-  const stacks = [];
-  const extras = [];
-  restSecs.flatMap((sec) => [...sec.querySelectorAll('ul')]).forEach((list) => {
-    const links = [...list.querySelectorAll('a')];
-    if (!links.length) return;
-    if (links.every(isMarketLink)) {
-      extras.push(buildMarketSwitcher(list, labels, 'footer-market'));
-    } else if (links.every(isSocialLink)) {
-      extras.push(buildSocial(list));
-    } else {
-      stacks.push(linkList(list, 'footer-legal-stack', labels['legal-nav'] || 'Legal'));
+/** wraps the bare label nodes of an icon link in a visually hidden span */
+function hideLabel(host, keep) {
+  const nodes = [...host.childNodes]
+    .filter((n) => !keep.includes(n) && !n.classList?.contains('icon'));
+  if (nodes.length) host.append(el('span', { class: 'sr-only' }, ...nodes));
+}
+
+function externalize(a) {
+  try {
+    const url = new URL(a.href, window.location.href);
+    if (url.origin !== window.location.origin && url.protocol.startsWith('http')) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  } catch { /* keep the link as authored */ }
+}
+
+function buildSocial(list) {
+  [...list.children].forEach((li) => {
+    // the delivery pipeline may wrap a list item's text in <p>: unwrap it (step-6 #98)
+    li.querySelectorAll(':scope > p').forEach((p) => p.replaceWith(...p.childNodes));
+    const sub = li.querySelector(':scope > ul');
+    const link = li.querySelector(':scope > a');
+    if (sub && !link) {
+      const toggle = el('a', { href: '#', role: 'button', 'aria-expanded': 'false' });
+      const icon = li.querySelector(':scope > .icon');
+      const label = [...li.childNodes].filter((n) => n !== sub && n !== icon);
+      if (icon) toggle.append(icon);
+      const name = el('span', { hidden: '' }, ...label);
+      toggle.append(name);
+      toggle.setAttribute('aria-label', name.textContent.trim());
+      li.prepend(toggle);
+      li.append(el('div', { class: 'dropdown-menu' }, sub));
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        const open = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    } else if (link) {
+      hideLabel(link, []);
     }
   });
-  const bottom = createTag('div', { class: 'footer-legal-bottom' }, [...stacks, ...extras]);
-  if (bottom.children.length) inner.append(bottom);
+  return el('div', { class: 'social-menu' }, list);
+}
 
-  block.classList.add('surface-ink');
-  block.append(inner);
+function buildTop(wrapper) {
+  const p = wrapper.querySelector('p');
+  const list = wrapper.querySelector('ul');
+  const sub = el('div', { class: 'col-sub' }, el('div', { class: 'footer-subscribe' }));
+  if (p) {
+    const a = p.querySelector('a');
+    if (a) a.append(el('span', {}, ...a.childNodes));
+    sub.firstElementChild.append(p);
+  }
+  const social = el('div', { class: 'col-social' });
+  if (list) social.append(buildSocial(list));
+  return el('section', { class: 'menu footer-top' }, el('div', { class: 'row' }, sub, social));
+}
+
+function buildColumns(wrapper, index) {
+  const row = el('div', { class: 'row' }, el('div', { class: 'col-spacer' }));
+  let col = null;
+  [...wrapper.children].forEach((child) => {
+    if (/^H[1-6]$/.test(child.tagName)) {
+      const listId = `footer-col-${index}-${row.children.length}`;
+      // the heading's nodes move into the accordion trigger, inside the authored heading
+      const toggle = el('a', {
+        href: '#',
+        role: 'button',
+        'aria-expanded': 'false',
+        'aria-controls': listId,
+      }, ...child.childNodes);
+      child.append(toggle);
+      const title = el('div', { class: 'footer-col-title' }, child);
+      const column = el('div', { class: 'footer-col' }, title);
+      column.append(el('div', { class: 'footer-col-list', id: listId }));
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault();
+        if (MOBILE_ACCORDION.matches) return;
+        const open = !column.classList.contains('is-open');
+        column.classList.toggle('is-open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      col = column;
+      row.append(col);
+      return;
+    }
+    if (!col) {
+      col = el('div', { class: 'footer-col' }, el('div', { class: 'footer-col-list' }));
+      row.append(col);
+    }
+    col.querySelector('.footer-col-list').append(child);
+  });
+  return el('section', { class: 'menu footer-mid', id: 'footer-main-link' }, row);
+}
+
+function buildLegal(wrapper) {
+  const section = el('section', { class: 'menu footer-bottom' });
+  const legal = el('div', { class: 'legal' });
+  const copyright = el('div', { class: 'copyright-row' });
+  [...wrapper.children].forEach((child) => {
+    if (child.tagName === 'UL' || child.tagName === 'OL') legal.append(child);
+    else {
+      child.append(el('span', { class: 'copyright' }, ...child.childNodes));
+      copyright.append(child);
+    }
+  });
+  section.append(legal, copyright);
+  return section;
+}
+
+function buildLauncher(wrapper) {
+  const launcher = el('div', { class: 'chatbot-launcher' });
+  const p = wrapper.querySelector('p');
+  if (!p) return launcher;
+  const a = p.querySelector('a');
+  if (a) {
+    const name = el('span', { hidden: '' }, ...[...a.childNodes]
+      .filter((n) => !n.classList?.contains('icon')));
+    a.append(name);
+    a.setAttribute('aria-label', name.textContent.trim());
+  }
+  launcher.append(p);
+  return launcher;
+}
+
+function classify(section) {
+  const wrapper = section.querySelector('.default-content-wrapper') || section;
+  if (wrapper.querySelector('h1, h2, h3, h4, h5, h6')) return ['columns', wrapper];
+  if (wrapper.querySelector('ul .icon, ol .icon')) return ['top', wrapper];
+  if (wrapper.querySelector('ul, ol')) return ['legal', wrapper];
+  if (wrapper.querySelector('a')) return ['launcher', wrapper];
+  return ['skip', wrapper];
 }
 
 /**
@@ -116,90 +167,23 @@ function decorateLegal(block, sections) {
  * @param {Element} block The footer block element
  */
 export default async function decorate(block) {
-  const sections = await fetchChrome('footer');
+  // load footer as fragment
+  const footerMeta = getMetadata('footer');
+  const footerPath = footerMeta ? new URL(footerMeta, window.location).pathname : '/footer';
+  const fragment = await loadFragment(footerPath);
+  if (!fragment) return;
 
-  /* optional layout from page/site metadata, e.g. `footer-layout: legal` */
-  const layout = getMetadata('footer-layout').trim().toLowerCase();
-  if (layout) block.classList.add(`footer-layout-${layout}`);
-  if (layout === 'legal') {
-    block.textContent = '';
-    decorateLegal(block, sections);
-    return;
-  }
-
-  const [introSec, colsSec, bottomSec] = sections;
-  const labels = readLabels(introSec);
-  block.textContent = '';
-  block.classList.add('surface-ink');
-
-  const inner = createTag('div', { class: 'footer-inner' });
-  const top = createTag('div', { class: 'footer-top' });
-
-  /* brand statement + newsletter */
-  const intro = createTag('div', { class: 'footer-intro' });
-  const brand = createTag('p', { class: 'footer-brand' });
-  brand.innerHTML = LOGO_MARK;
-  const heading = introSec?.querySelector('h1, h2, h3, h4');
-  if (heading) {
-    const statement = createTag('p', { class: 'footer-statement' });
-    statement.append(...heading.cloneNode(true).childNodes);
-    intro.append(brand, statement);
-  } else {
-    intro.append(brand);
-  }
-  /* a link to a fragment (e.g. /fragments/newsletter) brings in its content, such as a form */
-  const isFragmentLink = (a) => authoredHref(a).startsWith('/fragments/');
-  introSec?.querySelectorAll(':scope > p').forEach((p) => {
-    const link = p.querySelector('a');
-    if (link && isFragmentLink(link)) {
-      const slot = createTag('div', { class: 'footer-fragment' });
-      intro.append(slot);
-      loadFragment(authoredHref(link)).then((fragment) => {
-        if (fragment) slot.append(...fragment.childNodes);
-      });
-      return;
-    }
-    intro.append(createTag('p', { class: 'footer-lede' }, p.textContent.trim()));
+  const container = el('div', { class: 'container-lg' });
+  const extras = [];
+  [...fragment.querySelectorAll(':scope > .section')].forEach((section, i) => {
+    const [role, wrapper] = classify(section);
+    if (role === 'top') container.append(buildTop(wrapper));
+    else if (role === 'columns') container.append(buildColumns(wrapper, i));
+    else if (role === 'legal') container.append(buildLegal(wrapper));
+    else if (role === 'launcher') extras.push(buildLauncher(wrapper));
   });
-  top.append(intro);
+  container.querySelectorAll('a[href]').forEach(externalize);
 
-  /* link columns */
-  if (colsSec) {
-    const nav = createTag('nav', { class: 'footer-cols', 'aria-label': labels['footer-nav'] || 'Footer' });
-    colsSec.querySelectorAll('h2, h3, h4').forEach((h) => {
-      const list = h.nextElementSibling?.matches('ul') ? h.nextElementSibling : null;
-      const col = createTag('div', { class: 'footer-col' }, createTag('h2', {}, h.textContent.trim()));
-      if (list) {
-        const ul = createTag('ul');
-        list.querySelectorAll('a').forEach((a) => ul.append(createTag('li', {}, createTag('a', { href: authoredHref(a) }, a.textContent.trim()))));
-        col.append(ul);
-      }
-      nav.append(col);
-    });
-    top.append(nav);
-  }
-  inner.append(top);
-
-  /* bottom row: market, legal, copyright, social */
-  const bottom = createTag('div', { class: 'footer-bottom' });
-  if (bottomSec) {
-    const lists = [...bottomSec.querySelectorAll('ul')];
-    const marketList = lists.find((ul) => [...ul.querySelectorAll('a')].every(isMarketLink));
-    const socialList = lists.find((ul) => [...ul.querySelectorAll('a')].every(isExternal));
-    const legalList = lists.find((ul) => ul !== marketList && ul !== socialList);
-    const market = buildMarketSwitcher(marketList, labels, 'footer-market');
-    if (market) bottom.append(market);
-    if (legalList) {
-      const ul = createTag('ul', { class: 'footer-legal', 'aria-label': labels['legal-nav'] || 'Legal' });
-      legalList.querySelectorAll('a').forEach((a) => ul.append(createTag('li', {}, createTag('a', { href: authoredHref(a) }, a.textContent.trim()))));
-      bottom.append(ul);
-    }
-    bottomSec.querySelectorAll(':scope > p').forEach((p) => {
-      bottom.append(createTag('p', { class: 'footer-copyright' }, p.textContent.trim().replace('{year}', new Date().getFullYear())));
-    });
-    const social = buildSocial(socialList);
-    if (social) bottom.append(social);
-  }
-  inner.append(bottom);
-  block.append(inner);
+  const root = el('div', { class: 'common-footer', id: 'site-footer' }, container);
+  block.replaceChildren(root, ...extras);
 }

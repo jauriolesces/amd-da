@@ -1,0 +1,45 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": [
+    "scripts/scripts.js",
+    "scripts/aem.js"
+  ],
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]",
+  "sectionClass": "section gains .<name>-container",
+  "defaultContentWrapper": "div.default-content-wrapper",
+  "buttonClasses": [
+    ".button",
+    ".button.primary",
+    ".button.secondary",
+    ".button.accent",
+    "in p.button-wrapper"
+  ],
+  "buttonization": "formatted-only",
+  "buttonMapping": {
+    "primary": "strong link, .btn-teal-border look",
+    "secondary": "em link, .btn-plain look",
+    "accent": "strong+em link, .btn-teal-border look"
+  },
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "sectionScaffold": [
+    "main > .section: margin 0, full-bleed on a black body",
+    "blocks cap themselves with .container-lg (max-width 1600px, padding var(--pad-x))",
+    "default-content-wrapper carries the same cap and the .text colour"
+  ],
+  "icons": [
+    "span.icon.icon-<name> + img /icons/<name>.svg (decorateIcons)",
+    "the canon icon set paints as a currentColor CSS mask; its img is hidden"
+  ],
+  "breakpoints": "mobile-first: (width >= 576px | 768px | 992px | 1200px)",
+  "sharedJs": "scripts/carousel.js (default export initCarousel)",
+  "chrome": {
+    "nav": "/nav",
+    "footer": "/footer",
+    "headerPosition": "static",
+    "navHeight": "56px; 86px from 1200px",
+    "headerDesktopFrom": "1200px",
+    "footerAccordionBelow": "576px"
+  }
+}

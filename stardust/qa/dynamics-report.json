@@ -1,0 +1,119 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-11-17T04:01:00.247Z",
+  "origin": "https://main--55a26b6d--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "header mega menus + mobile drawer",
+   "id": "chrome-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "14 × header a.mega-tab (min 4)",
+   "thirdParty": "",
+   "ms": 2345,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menus + mobile drawer",
+   "id": "chrome-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × header a.nav-link.top-level (min 3)",
+   "thirdParty": "",
+   "ms": 2271,
+   "environmentLimit": null
+  },
+  {
+   "feature": "timed promotional dialog (#dev-day-26)",
+   "id": "m-modal-trigger",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × .modal[aria-modal=true]:not([hidden]) (min 1)",
+   "thirdParty": "",
+   "ms": 2245,
+   "environmentLimit": null
+  },
+  {
+   "feature": "carousels (hero, portfolio, news, story)",
+   "id": "cr-glide-carousels",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × .hero-carousel [class*=slide] (min 2)",
+   "thirdParty": "",
+   "ms": 2088,
+   "environmentLimit": null
+  },
+  {
+   "feature": "carousels (hero, portfolio, news, story)",
+   "id": "cr-glide-carousels",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "56 × .news-carousel [class*=card] (min 3)",
+   "thirdParty": "",
+   "ms": 2086,
+   "environmentLimit": null
+  },
+  {
+   "feature": "carousels (hero, portfolio, news, story)",
+   "id": "cr-glide-carousels",
+   "class": "CR",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "39 × .story-carousel [class*=card] (min 3)",
+   "thirdParty": "",
+   "ms": 2207,
+   "environmentLimit": null
+  },
+  {
+   "feature": "AI hero background video (autoplay, loop, muted)",
+   "id": "v-video-hero",
+   "class": "V",
+   "status": "done",
+   "type": "video-plays",
+   "pass": true,
+   "detail": "iframe/video: false · video playing (Δt 0.80s)",
+   "thirdParty": "",
+   "ms": 7436,
+   "environmentLimit": null
+  },
+  {
+   "feature": "no uncaught exceptions",
+   "id": "page-errors",
+   "class": "R",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 2 page(s)",
+   "thirdParty": "",
+   "ms": 4372,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (2 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6249,
+   "environmentLimit": null
+  }
+ ]
+}

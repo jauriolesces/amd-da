@@ -1,0 +1,629 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-11-17T00:31:46.747Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.amd.com/en/solutions/ai.html",
+      "http://localhost:8791/en-solutions-ai-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from DESIGN.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.amd.com/en/solutions/ai.html",
+    "http://localhost:8791/en-solutions-ai-html-proposed.html"
+  ],
+  "probeNote": "from DESIGN.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.container-parsys.content-wrapper",
+      "isBody": false,
+      "leaves": 176,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 315,
+        "via": "max-width",
+        "selector": "#uw-skip-to-main",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 315,
+        "maxWidth": "315px"
+      },
+      {
+        "kind": "other",
+        "px": 315,
+        "via": "max-width",
+        "selector": "#uw-enable-visibility",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 315,
+        "maxWidth": "315px"
+      },
+      {
+        "kind": "other",
+        "px": 262,
+        "via": "fixed",
+        "selector": "#uw-enable-visibility > span.uw-sl__item__left",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 262,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 315,
+        "via": "max-width",
+        "selector": "#uw-open-accessibility",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 315,
+        "maxWidth": "315px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#challenge > div.cmp-container__content > div.container-lg",
+        "tier": 11,
+        "share": 0.05,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#why-amd > div.cmp-container__content > div.container-lg",
+        "tier": 11,
+        "share": 0.13,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#development > div.cmp-container__content > div.container-lg",
+        "tier": 11,
+        "share": 0.19,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#get-started > div.cmp-container__content > div.container-lg",
+        "tier": 11,
+        "share": 0.07,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "div.container-parsys.fixed-parallax > div.cmp-container > div.cmp-container__content > div.container-lg",
+        "tier": 11,
+        "share": 0.44,
+        "section": 1,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 261,
+        "via": "fixed",
+        "selector": "div.horzcontent > div.card-body > h3.card-title > a.card-heading-link",
+        "tier": 29,
+        "share": 0.01,
+        "section": 1,
+        "w1": 261,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--active",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 261,
+        "via": "fixed",
+        "selector": "div.horzcontent > div.card-body > h3.card-title > a.card-heading-link",
+        "tier": 29,
+        "share": 0.01,
+        "section": 1,
+        "w1": 261,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 261,
+        "via": "fixed",
+        "selector": "div.horzcontent > div.card-body > h3.card-title > a.card-heading-link",
+        "tier": 29,
+        "share": 0.01,
+        "section": 1,
+        "w1": 261,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 348,
+        "via": "other",
+        "selector": "#carousel-01a2c35eb2 > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+        "tier": 17,
+        "share": 0.02,
+        "section": 1,
+        "w1": 308,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "div.container-parsys.fixed-parallax > div.cmp-container > div.cmp-container__content > div.container-lg",
+        "tier": 7,
+        "share": 0.11,
+        "section": 2,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "other",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "tier": 18,
+        "share": 0.02,
+        "section": 2,
+        "w1": 290,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "other",
+        "selector": "#teaser-b2a16e3bc0 > article.card.has-link",
+        "tier": 18,
+        "share": 0.02,
+        "section": 2,
+        "w1": 290,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "other",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "tier": 18,
+        "share": 0.02,
+        "section": 2,
+        "w1": 290,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 330,
+        "via": "other",
+        "selector": "div.aem-Grid.aem-Grid--12 > div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link",
+        "tier": 18,
+        "share": 0.02,
+        "section": 2,
+        "w1": 290,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.anchorBar.parbase",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.container-parsys.fixed-parallax",
+        "px": 1600,
+        "capSelector": "#challenge > div.cmp-container__content > div.container-lg"
+      },
+      {
+        "index": 2,
+        "selector": "div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.container-parsys.fixed-parallax",
+        "px": 1600,
+        "capSelector": "div.container-parsys.fixed-parallax > div.cmp-container > div.cmp-container__content > div.container-lg"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1600,
+    "contentFrom": "module",
+    "maxCap": 1600,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 874
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.noscroll",
+      "isBody": true,
+      "leaves": 173,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "div.container-parsys.hero-parsys > section.ai-hero > div.ai-hero__content > div.container-lg",
+        "tier": 9,
+        "share": 0.02,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#challenge > div.container-lg",
+        "tier": 9,
+        "share": 0.05,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#why-amd > div.container-lg",
+        "tier": 9,
+        "share": 0.13,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#development > div.container-lg",
+        "tier": 9,
+        "share": 0.19,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "#get-started > div.container-lg",
+        "tier": 9,
+        "share": 0.07,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "div.container-parsys.content-wrapper > div.parallax-group > section.parallax > div.container-lg",
+        "tier": 9,
+        "share": 0.13,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 261,
+        "via": "fixed",
+        "selector": "div.story-card > div.story-card__body > h3.story-card__title > a",
+        "tier": 17,
+        "share": 0.01,
+        "section": 0,
+        "w1": 261,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1600,
+        "via": "max-width",
+        "selector": "div.aem-Grid > div.container-parsys.content-wrapper > section.parallax > div.container-lg",
+        "tier": 8,
+        "share": 0.09,
+        "section": 0,
+        "w1": 1440,
+        "maxWidth": "1600px"
+      },
+      {
+        "kind": "module",
+        "px": 800,
+        "via": "max-width",
+        "selector": "#dev-day-26 > div.custom-modal__dialog",
+        "tier": 8,
+        "share": 0.03,
+        "section": 0,
+        "w1": 800,
+        "maxWidth": "800px"
+      },
+      {
+        "kind": "module",
+        "px": 373,
+        "via": "fixed",
+        "selector": "div.custom-modal__dialog > div.custom-modal__body > div.custom-modal__content > div.custom-modal__copy",
+        "tier": 11,
+        "share": 0.03,
+        "section": 0,
+        "w1": 373,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 307,
+        "via": "fixed",
+        "selector": "div.custom-modal__content > div.custom-modal__copy > div.btn-row > a.btn-teal-border",
+        "tier": 13,
+        "share": 0.01,
+        "section": 0,
+        "w1": 307,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.noscroll > div.amd-bs5.background-black",
+        "px": 1600,
+        "capSelector": "div.container-parsys.hero-parsys > section.ai-hero > div.ai-hero__content > div.container-lg"
+      },
+      {
+        "index": 1,
+        "selector": "body.noscroll > button.chatbot-launcher",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1600,
+    "contentFrom": "module",
+    "maxCap": 1600,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 336
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1600px = build 1600px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "sections",
+        "detail": "live 3 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "live full-bleed (div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.anchorBar.parbase) → build 1600px (div.container-parsys.hero-parsys > section.ai-hero > div.ai-hero__content > div.container-lg)",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "live 1600px (#challenge > div.cmp-container__content > div.container-lg) → build full-bleed (body.noscroll > button.chatbot-launcher)",
+        "advisory": true
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-solutions-ai-html-2560/cap-iter.json"
+}

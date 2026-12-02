@@ -1,0 +1,1368 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-16T22:17:15.759Z",
+    "readArtifacts": [
+      "https://www.amd.com/en.html",
+      "https://www.amd.com/en/solutions/ai.html"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.39.4"
+  },
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 2,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 120000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 2,
+    "pagesWithSameSiteData": 2,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 2,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.amd.com",
+        "path": "/libs/cq/i18n/dict.en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.amd.com/libs/cq/i18n/dict.en.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.amd.com",
+        "path": "/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/N7k5wbc5E7JuSb3wSE/DCRTdgwB/KGA/IC2dcZ0Y",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.amd.com/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/N7k5wbc5E7JuSb3wSE/DCRTdgwB/KGA/IC2dcZ0Y",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/17a54836-920d-4fc2-a8f6-3f4c299371d1.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "static.cloud.coveo.com",
+        "path": "/atomic/v3.59.2/lang/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://static.cloud.coveo.com/atomic/v3.59.2/lang/en.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "c.go-mpulse.net",
+        "path": "/api/config.json",
+        "query": [
+          "acao",
+          "ak.ai",
+          "d",
+          "key",
+          "plugins",
+          "si",
+          "sl",
+          "t",
+          "v"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://c.go-mpulse.net/api/config.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/en.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otFlat.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/v2/otPcCenter.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/202610.1.0/assets/otCommonStyles.css",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/ccm/collect",
+        "query": [
+          "ae",
+          "apvc",
+          "auid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "ep.ads_data_redaction",
+          "fmt",
+          "frm",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "navt",
+          "npa",
+          "rcb",
+          "rnd",
+          "scrsrc",
+          "tag_exp",
+          "tfd",
+          "tft"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/ccm/collect",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "t.influ2.com",
+        "path": "/u/",
+        "query": [
+          "cb"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://t.influ2.com/u/",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "download.amd.com",
+        "path": "/OneTrust/202610.1.0/consent/{uuid}/{uuid}/logos/static/ot_guard_logo.svg",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "image/svg+xml",
+        "sameSite": true,
+        "example": "https://download.amd.com/OneTrust/202610.1.0/consent/17a54836-920d-4fc2-a8f6-3f4c299371d1/01936e21-c392-75e7-8009-47655d064329/logos/static/ot_guard_logo.svg",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.company-target.com",
+        "path": "/api/v3/ip.json",
+        "query": [
+          "page",
+          "page_title",
+          "referrer"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.company-target.com/api/v3/ip.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "l.sharethis.com",
+        "path": "/pview",
+        "query": [
+          "cms",
+          "description",
+          "event",
+          "fcmp",
+          "fcmpv2",
+          "fpestid",
+          "has_segmentio",
+          "hostname",
+          "lang",
+          "location",
+          "product",
+          "publisher",
+          "sop",
+          "source",
+          "title",
+          "ua",
+          "ua_full_version_list",
+          "ua_mobile",
+          "ua_platform",
+          "url",
+          "uuid",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://l.sharethis.com/pview",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "analytics.google.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_gaz",
+          "_p",
+          "_s",
+          "_tu",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "frm",
+          "gaf",
+          "gcd",
+          "gcs",
+          "gdid",
+          "gtm",
+          "ir",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://analytics.google.com/g/collect",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "l.sharethis.com",
+        "path": "/sc",
+        "query": [
+          "cms",
+          "description",
+          "event",
+          "fcmp",
+          "fcmpv2",
+          "fpestid",
+          "has_segmentio",
+          "hostname",
+          "lang",
+          "location",
+          "product",
+          "publisher",
+          "samesite",
+          "sop",
+          "source",
+          "title",
+          "ua",
+          "ua_full_version_list",
+          "ua_mobile",
+          "ua_platform",
+          "url",
+          "uuid",
+          "version"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://l.sharethis.com/sc",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "tag-logger.demandbase.com",
+        "path": "/bg9s",
+        "query": [
+          "api-version",
+          "x-amz-cf-id"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": false,
+        "example": "https://tag-logger.demandbase.com/bg9s",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "api.userway.org",
+        "path": "/api/v1/tunings/cTNiMqlye2",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.userway.org/api/v1/tunings/cTNiMqlye2",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "idx.liadm.com",
+        "path": "/idex/did-00bf/any",
+        "query": [
+          "_fbp",
+          "cd",
+          "did",
+          "duid",
+          "pu",
+          "resolve"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://idx.liadm.com/idex/did-00bf/any",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "s.yimg.com",
+        "path": "/wi/config/10150318.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://s.yimg.com/wi/config/10150318.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "pixel-config.reddit.com",
+        "path": "/pixels/t2_j1osg5yc/config",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://pixel-config.reddit.com/pixels/t2_j1osg5yc/config",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "alb.reddit.com",
+        "path": "/rp",
+        "query": [
+          "event",
+          "id"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://alb.reddit.com/rp",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.google.com",
+        "path": "/rmkt/collect/{n}/",
+        "query": [
+          "async",
+          "auid",
+          "bg",
+          "cv",
+          "data",
+          "did",
+          "dma",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gcd",
+          "gcp",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "npa",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://www.google.com/rmkt/collect/11160453440/",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rp.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://rp.liadm.com/j",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "r.clarity.ms",
+        "path": "/collect",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://r.clarity.ms/collect",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn.userway.org",
+        "path": "/remediations/consolidated/{n}/DgNSvHFi0fd8MsWn.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn.userway.org/remediations/consolidated/3516466/DgNSvHFi0fd8MsWn.json",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "rp4.liadm.com",
+        "path": "/j",
+        "query": [
+          "cd",
+          "cl",
+          "did",
+          "dtstmp",
+          "duid",
+          "ext__fbp",
+          "i6",
+          "pu",
+          "pv",
+          "se",
+          "tv",
+          "wpn",
+          "wpv"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://rp4.liadm.com/j",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "bat.bing.com",
+        "path": "/p/conversions/c/l",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://bat.bing.com/p/conversions/c/l",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws",
+        "path": "/events",
+        "query": [
+          "cee"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://k6-e4e4123be8e54363900a90353991ca93.ecs.us-west-1.on.aws/events",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "js.zi-scripts.com",
+        "path": "/unified/v1/master/getSubscriptions",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://js.zi-scripts.com/unified/v1/master/getSubscriptions",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "ws.zoominfo.com",
+        "path": "/pixel/{hash}/",
+        "query": [
+          "iszitag"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/javascript",
+        "sameSite": false,
+        "example": "https://ws.zoominfo.com/pixel/646e591eece3948b9831408e/",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.googleadservices.com",
+        "path": "/pagead/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "bttype",
+          "category",
+          "cv",
+          "did",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "ept",
+          "fmt",
+          "frm",
+          "fst",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "value"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.googleadservices.com/pagead/conversion/11160453440/",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "trial-eum-clientnsv4-s.akamaihd.net",
+        "path": "/eum/getdns.txt",
+        "query": [
+          "c"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://trial-eum-clientnsv4-s.akamaihd.net/eum/getdns.txt",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "trial-eum-clienttons-s.akamaihd.net",
+        "path": "/eum/getdns.txt",
+        "query": [
+          "c"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://trial-eum-clienttons-s.akamaihd.net/eum/getdns.txt",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "naoj3xix243yq2x3p7ra-p97ov5-2933e8f1c-clientnsv4-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://naoj3xix243yq2x3p7ra-p97ov5-2933e8f1c-clientnsv4-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "fie3vrn7bik5ojqacqbjqaaadnvpw77c-p97ov5-053e66868-clienttons-s.akamaihd.net",
+        "path": "/eum/results.txt",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://fie3vrn7bik5ojqacqbjqaaadnvpw77c-p97ov5-053e66868-clienttons-s.akamaihd.net/eum/results.txt",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.googleadservices.com",
+        "path": "/ccm/conversion/{n}/",
+        "query": [
+          "_tu",
+          "async",
+          "auid",
+          "bg",
+          "bttype",
+          "category",
+          "cv",
+          "did",
+          "dma",
+          "ec_mode",
+          "ecsid",
+          "ecsid2",
+          "em",
+          "emd",
+          "en",
+          "fmt",
+          "frm",
+          "fst",
+          "gap.last_label",
+          "gap.last_random",
+          "gcd",
+          "gcl_ctr",
+          "gcs",
+          "gdid",
+          "gtm",
+          "guid",
+          "hn",
+          "label",
+          "npa",
+          "oid",
+          "oidsrc",
+          "pscdl",
+          "random",
+          "rcb",
+          "tag_exp",
+          "tiba",
+          "u_h",
+          "u_w",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "url",
+          "value"
+        ],
+        "resourceType": "fetch",
+        "contentType": "image/gif",
+        "sameSite": false,
+        "example": "https://www.googleadservices.com/ccm/conversion/11160453440/",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn77.api.userway.org",
+        "path": "/api/img-dscr/v2/cTNiMqlye2/{n}/aSrIzMU1Xzmzkb62/alts.json",
+        "query": [
+          "dto"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn77.api.userway.org/api/img-dscr/v2/cTNiMqlye2/3516466/aSrIzMU1Xzmzkb62/alts.json",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "api.userway.org",
+        "path": "/api/br-links/v0/links/{n}",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://api.userway.org/api/br-links/v0/links/3516466",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "www.amd.com",
+        "path": "/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/XNk5wbc5E7Ju/dShZdgwB/XjM/yfkZZJGIHAQ",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://www.amd.com/OkK6C4bJp3t9x/DSaUTgTNp/qq3K4/XNk5wbc5E7Ju/dShZdgwB/XjM/yfkZZJGIHAQ",
+        "pages": 1,
+        "examples": [
+          "en-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "app.qualified.com",
+        "path": "/w/{n}/wTVZrM1NrP9FvcsY/visitor_events",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/visitor_events",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "app.qualified.com",
+        "path": "/w/{n}/wTVZrM1NrP9FvcsY/cookie_consent_policy",
+        "query": [
+          "hostname"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://app.qualified.com/w/1/wTVZrM1NrP9FvcsY/cookie_consent_policy",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "o209747.ingest.us.sentry.io",
+        "path": "/api/{hash}/envelope/",
+        "query": [
+          "sentry_client",
+          "sentry_key",
+          "sentry_version"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://o209747.ingest.us.sentry.io/api/4508915056574464/envelope/",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "app.qualified.com",
+        "path": "/cdn-cgi/rum",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://app.qualified.com/cdn-cgi/rum",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "static.cloud.coveo.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "googleads.g.doubleclick.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "cdn.userway.org",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "connect.facebook.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "bat.bing.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "munchkin.marketo.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.youtube.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "t.sharethis.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "ga.jspm.io",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.recaptcha.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "s2.go-mpulse.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.gstatic.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "stackcdn.digitaleast.mobi",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "static.ads-twitter.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "s.yimg.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "a.quora.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.redditstatic.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.influ2.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "bat.bing.net",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "engagement-bff-us1.production.env.icims.tools",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "platform-api.sharethis.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "tag.demandbase.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "www.clarity.ms",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "buttons-config.sharethis.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "d-code.liadm.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "a.usbrowserspeed.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "scripts.clarity.ms",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "js.zi-scripts.com",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "js.qualified.com",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "static.cloudflareinsights.com",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "host": "assets.qualified.com",
+        "pages": 1,
+        "examples": [
+          "en-solutions-ai-html"
+        ]
+      }
+    ],
+    "frameworkHints": [
+      {
+        "hint": "vue",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "hint": "marketo-forms",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      },
+      {
+        "hint": "aem-sites",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      }
+    ],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 2,
+        "examples": [
+          "en-html",
+          "en-solutions-ai-html"
+        ]
+      }
+    ],
+    "formTargets": []
+  },
+  "userChoice": {
+    "pages": [
+      "https://www.amd.com/en.html",
+      "https://www.amd.com/en/solutions/ai.html"
+    ],
+    "mode": "--prep --dynamics --pages (caller-scoped, 2 pages; no discovery)"
+  },
+  "filteredAsJunk": [],
+  "visionCheck": [
+    {
+      "slug": "en-html",
+      "verdict": "recaptured",
+      "notes": "first capture (medium, 22:10:56Z) showed the OneTrust cookie banner baked over the hero; recaptured at wait slow after the census accepted consent (#onetrust-accept-btn-handler, shared storageState) — clean; hero, palette (black/teal), logo verified"
+    },
+    {
+      "slug": "en-solutions-ai-html",
+      "verdict": "recaptured",
+      "notes": "first capture showed the OneTrust banner and an \"AI DevDay World Tour\" promo modal over the hero; recapture at wait slow is clean; hero video poster + teal waves match record"
+    }
+  ],
+  "siblingCandidates": [
+    {
+      "origin": "https://www.amdgaming.com",
+      "confidence": "medium",
+      "evidence": "nav link out",
+      "decision": "excluded — caller scoped run to 2 pages"
+    },
+    {
+      "origin": "https://newsroom.amd.com",
+      "confidence": "medium",
+      "evidence": "nav/footer link out",
+      "decision": "excluded — caller scoped run to 2 pages"
+    },
+    {
+      "origin": "https://www.xilinx.com",
+      "confidence": "low",
+      "evidence": "nav link out (legacy brand)",
+      "decision": "excluded"
+    }
+  ],
+  "consentDetail": {
+    "manager": "OneTrust",
+    "acceptSelector": "#onetrust-accept-btn-handler",
+    "note": "crawl.mjs dismissal runs at domcontentloaded before OneTrust injects; banner removed on recapture via persisted consent state"
+  },
+  "botManagement": {
+    "observed": "Akamai sensor POST endpoint (same-site obfuscated path, 201) — no challenge served",
+    "blocked": false
+  }
+}

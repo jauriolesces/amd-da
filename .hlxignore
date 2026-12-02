@@ -5,4 +5,7 @@ LICENSE
 package.json
 package-lock.json
 test/*
-workers/*
+sync-block-collection.sh
+stardust/
+DESIGN.json
+content/

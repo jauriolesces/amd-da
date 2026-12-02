@@ -1,0 +1,10 @@
+{
+ "cache-control": "public, max-age=900",
+ "content-security-policy": "frame-ancestors 'self' https://amd.pathfactory.com *.reachcm.com reachcm.com",
+ "server-timing": "cdn-cache; desc=HIT, edge; dur=1, ak_p; desc=\"1794869649095_388971256_16534369_8118_16199_2_0_-\";dur=1",
+ "strict-transport-security": "max-age=31536000",
+ "x-akamai-transformed": "9 25251 0 pmb=mRUM,2",
+ "x-content-type-options": "nosniff",
+ "x-frame-options": "deny",
+ "x-xss-protection": "1; mode=block"
+}

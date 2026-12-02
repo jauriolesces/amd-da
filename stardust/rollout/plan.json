@@ -1,0 +1,93 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-11-17T00:42:07.613Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-17T00:42:07.613Z",
+  "fragments": [
+    {
+      "id": "footer",
+      "blockPath": "fragments/footer.html",
+      "status": "pending"
+    },
+    {
+      "id": "header",
+      "blockPath": "fragments/header.html",
+      "status": "pending"
+    }
+  ],
+  "deliveryOrder": [
+    "en-html",
+    "en-solutions-ai-html"
+  ],
+  "steps": [
+    {
+      "slug": "en-html",
+      "path": "/en",
+      "templateId": "en-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero-carousel",
+          "edsBlockName": "hero-carousel"
+        },
+        {
+          "id": "why-cards",
+          "edsBlockName": "why-cards"
+        },
+        {
+          "id": "logo-wall",
+          "edsBlockName": "logo-wall"
+        },
+        {
+          "id": "portfolio-carousel",
+          "edsBlockName": "portfolio-carousel"
+        },
+        {
+          "id": "news-carousel",
+          "edsBlockName": "news-carousel"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-solutions-ai-html",
+      "path": "/en/solutions/ai",
+      "templateId": "en-solutions-ai-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "video-hero",
+          "edsBlockName": "video-hero"
+        },
+        {
+          "id": "anchor-bar",
+          "edsBlockName": "anchor-bar"
+        },
+        {
+          "id": "feature-cards",
+          "edsBlockName": "feature-cards"
+        },
+        {
+          "id": "story-carousel",
+          "edsBlockName": "story-carousel"
+        },
+        {
+          "id": "resource-cards",
+          "edsBlockName": "resource-cards"
+        },
+        {
+          "id": "modal",
+          "edsBlockName": "modal"
+        }
+      ],
+      "reuse": []
+    }
+  ]
+}

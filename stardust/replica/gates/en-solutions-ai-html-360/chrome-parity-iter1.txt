@@ -1,0 +1,11 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.amd.com/en/solutions/ai.html
+  build: http://localhost:8791/en-solutions-ai-html-proposed.html
+
+■ header: ✓ parity — 1 paired of 1/1 texts, 1/1 icons
+
+■ footer: 1 delta(s) — 40 paired of 40/40 texts, 0/0 icons
+  OFFSET       the region and its 39 paired text(s) sit Δy +180px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+  PAIR         "Subscribe to the latest news from AMD"  Δx -18px (85→67); Δy +180px (10702→10882); Δw +37px (190→227)
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "open sans",
+        "createdAt": "2026-11-16T23:47:45.631Z",
+        "reason": "replica run: Open Sans is the live amd.com body font captured by extract (stardust/current/assets/fonts); pure-replica register forbids changing it"
+      }
+    ]
+  }
+}

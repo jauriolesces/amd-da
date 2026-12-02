@@ -1,0 +1,277 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-11-17T00:42:03.936Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-17T02:54:25.992Z",
+  "blocks": [
+    {
+      "id": "anchor-bar",
+      "label": "anchor-bar",
+      "kind": "module",
+      "signature": "module:anchor-bar",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "anchor-bar",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "feature-cards",
+      "label": "feature-cards",
+      "kind": "module",
+      "signature": "module:feature-cards",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "feature-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "footer",
+      "label": "footer",
+      "kind": "chrome",
+      "signature": "chrome:footer",
+      "source": null,
+      "usedByTemplates": [
+        "en-html",
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-html",
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": null,
+        "blockPath": "fragments/footer.html",
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "header",
+      "label": "header",
+      "kind": "chrome",
+      "signature": "chrome:header",
+      "source": null,
+      "usedByTemplates": [
+        "en-html",
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-html",
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": null,
+        "blockPath": "fragments/header.html",
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero-carousel",
+      "label": "hero-carousel",
+      "kind": "module",
+      "signature": "module:hero-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "logo-wall",
+      "label": "logo-wall",
+      "kind": "module",
+      "signature": "module:logo-wall",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "logo-wall",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "modal",
+      "label": "modal",
+      "kind": "module",
+      "signature": "module:modal",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "modal",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "news-carousel",
+      "label": "news-carousel",
+      "kind": "module",
+      "signature": "module:news-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "news-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "portfolio-carousel",
+      "label": "portfolio-carousel",
+      "kind": "module",
+      "signature": "module:portfolio-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "portfolio-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "resource-cards",
+      "label": "resource-cards",
+      "kind": "module",
+      "signature": "module:resource-cards",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "resource-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "story-carousel",
+      "label": "story-carousel",
+      "kind": "module",
+      "signature": "module:story-carousel",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "story-carousel",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "video-hero",
+      "label": "video-hero",
+      "kind": "module",
+      "signature": "module:video-hero",
+      "source": null,
+      "usedByTemplates": [
+        "en-solutions-ai-html"
+      ],
+      "usedByPages": [
+        "en-solutions-ai-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "video-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "why-cards",
+      "label": "why-cards",
+      "kind": "module",
+      "signature": "module:why-cards",
+      "source": null,
+      "usedByTemplates": [
+        "en-html"
+      ],
+      "usedByPages": [
+        "en-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "why-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

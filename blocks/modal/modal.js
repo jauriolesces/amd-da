@@ -1,126 +1,135 @@
-/*
- * Modal Block – opens fragment links in a dialog instead of navigating.
- */
-
-import { loadFragment } from '../fragment/fragment.js';
-import { createTag, getBlockContext, loadStylesFor } from '../../scripts/shared.js';
-import dynamicBlocks from '../dynamic/index.js';
-
-const FRAGMENT_PREFIX = '/fragments/';
-let initialized = false;
-let openModal;
-
-function getFragmentPath(href = '') {
-  try {
-    const url = new URL(href, window.location.origin);
-    if (!url.pathname.startsWith(FRAGMENT_PREFIX)) return null;
-    return `${url.pathname}${url.search}`;
-  } catch {
-    return null;
-  }
-}
-
-export function setupFragmentModal(el) {
-  if (initialized) return;
-  initialized = true;
-
-  // inside <aem-embed> the modal and its styles live in the embed's shadow root
-  const { eventRoot, body } = getBlockContext(el);
-
-  loadStylesFor(el, new URL('./modal.css', import.meta.url));
-
-  const closeBtn = createTag('button', { type: 'button', class: 'modal-close', 'aria-label': 'Close dialog' }, '×');
-  const content = createTag('div', { class: 'modal-content' });
-  const footer = createTag('div', { class: 'modal-footer', hidden: '' });
-  const dialog = createTag('div', {
-    class: 'modal-dialog',
-    role: 'dialog',
-    'aria-modal': 'true',
-    'aria-label': 'Dialog',
-  }, [closeBtn, content, footer]);
-  const backdrop = createTag('div', { class: 'modal-backdrop', 'aria-hidden': 'true' });
-  const modalRoot = createTag('div', { class: 'modal', hidden: 'true' }, [backdrop, dialog]);
-  body.append(modalRoot);
-  let previousFocus = null;
-  let onClose = null;
-
-  const close = () => {
-    if (modalRoot.hidden) return;
-    modalRoot.hidden = true;
-    content.replaceChildren();
-    if (onClose) onClose();
-    onClose = null;
-    footer.replaceChildren();
-    footer.hidden = true;
-    modalRoot.className = 'modal';
-    dialog.setAttribute('aria-label', 'Dialog');
-    body.classList.remove('is-locked');
-    if (previousFocus?.focus) previousFocus.focus();
-  };
-
-  const open = async (source, options = {}) => {
-    previousFocus = el.getRootNode().activeElement;
-    onClose = options.onClose || null;
-    if (options.className) modalRoot.classList.add(options.className);
-    if (options.label) dialog.setAttribute('aria-label', options.label);
-    if (options.footer) {
-      footer.replaceChildren(options.footer);
-      footer.hidden = false;
-    }
-    modalRoot.hidden = false;
-    body.classList.add('is-locked');
-    content.textContent = 'Loading...';
-    closeBtn.focus();
-
-    try {
-      // a fragment path, or content that is already decorated (e.g. built from a sheet)
-      const fragment = typeof source === 'string' ? await loadFragment(source) : source;
-      if (fragment) {
-        const main = createTag('main', { class: 'modal-main' });
-        main.append(...fragment.childNodes);
-        content.replaceChildren(main);
-        await dynamicBlocks(main);
-      } else {
-        content.textContent = 'Unable to load this content right now.';
-      }
-      dialog.scrollTop = 0;
-    } catch {
-      content.textContent = 'Unable to load this content right now.';
-    }
-  };
-
-  openModal = open;
-  closeBtn.addEventListener('click', close);
-  backdrop.addEventListener('click', close);
-  eventRoot.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modalRoot.hidden) close();
-  });
-
-  eventRoot.addEventListener('click', (e) => {
-    const link = e.target.closest('main a[href*="/fragments/"]');
-    if (!link) return;
-    if (link.closest('header, footer, nav, .modal')) return;
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    if (link.target === '_blank') return;
-    const path = getFragmentPath(link.href);
-    if (!path) return;
-    e.preventDefault();
-    open(path);
-  });
-}
-
 /**
- * Opens a fragment, or ready-made content, in the dialog from anywhere, e.g. a header button.
- * @param {string|Element} source fragment path, or an element whose children are shown
- * @param {object} [options]
- *   footer: element shown under the content; onClose: called when the dialog closes;
- *   className: extra class on the modal for this fragment; label: dialog name
+ * modal — a timed promotional dialog (source: customModal, modal-trigger="delay"): opens about
+ * 2 s after DOMContentLoaded; closing it (button, backdrop, Escape) is remembered for 7 days.
+ *
+ * Authoring (classified by content):
+ *   - picture: key art (first), key art below 576px (second, optional)
+ *   - a picture next to the text: the logo above the copy
+ *   - heading (<em> = teal italic accent), paragraphs, CTA (**link**)
  */
-export async function openFragmentModal(source, options) {
-  setupFragmentModal(document.querySelector('main') || document.body);
-  await openModal(source, options);
+
+const DELAY_MS = 2000;
+const REMEMBER_DAYS = 7;
+
+function div(className, ...children) {
+  const d = document.createElement('div');
+  d.className = className;
+  d.append(...children);
+  return d;
+}
+
+const text = (el) => (el ? el.textContent.trim() : '');
+const isMedia = (el) => el.matches('picture, img') || Boolean(el.querySelector('picture, img'));
+const isCta = (el) => el.matches('p') && Boolean(el.querySelector('a'))
+  && text(el) === text(el.querySelector('a'));
+
+function cellNodes(cell) {
+  const kids = [...cell.children];
+  if (kids.length === 1 && kids[0].matches('p') && kids[0].querySelector('picture')
+    && kids[0].children.length > 1) {
+    return [...kids[0].children];
+  }
+  if (!kids.length && cell.textContent.trim()) {
+    // HARNESS-ONLY fallback (EW5): bare text in a cell is wrapped, never re-created
+    const p = document.createElement('p');
+    p.append(...cell.childNodes);
+    return [p];
+  }
+  return kids;
+}
+
+function storageKey(block) {
+  const h = block.querySelector('h1, h2, h3, h4, h5, h6');
+  const slug = text(h).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return `modal-dismissed-${slug || 'modal'}`;
 }
 
 export default function decorate(block) {
-  setupFragmentModal(block);
+  if (block.querySelector(':scope > .modal-dialog')) return;
+  const key = storageKey(block);
+  const art = [];
+  const copy = [];
+  [...block.children].forEach((row) => {
+    const nodes = [...row.children].flatMap(cellNodes);
+    const textual = nodes.some((n) => text(n));
+    if (!textual && nodes.every(isMedia)) art.push(...nodes);
+    else copy.push(...nodes);
+  });
+
+  const heading = copy.find((n) => n.matches('h1, h2, h3, h4, h5, h6'));
+  const logo = copy.find((n) => isMedia(n) && !text(n));
+  const ctas = copy.filter((n) => n !== heading && isCta(n));
+  const paras = copy.filter((n) => n !== heading && n !== logo && !ctas.includes(n) && text(n));
+
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'modal-close';
+  close.setAttribute('aria-label', 'Close');
+  const x = document.createElement('span');
+  x.className = 'icon icon-xmark';
+  x.setAttribute('aria-hidden', 'true');
+  close.append(x);
+
+  const body = div('modal-body');
+  if (art.length) {
+    const artBox = div('modal-art', div('modal-art-wide', art[0]));
+    if (art[1]) artBox.append(div('modal-art-narrow', art[1]));
+    body.append(artBox);
+  }
+  const copyBox = div('modal-copy');
+  if (logo) copyBox.append(div('modal-logo', logo));
+  const textBox = div('modal-text');
+  if (heading) {
+    heading.id = heading.id || `${key}-title`;
+    block.setAttribute('aria-labelledby', heading.id);
+    textBox.append(div('modal-title', heading));
+  }
+  if (paras.length) textBox.append(div('modal-sub', ...paras));
+  copyBox.append(textBox);
+  if (ctas.length) {
+    ctas.forEach((p) => p.querySelectorAll('a').forEach((a) => {
+      if (a.querySelector('.icon')) return;
+      const icon = document.createElement('span');
+      icon.className = 'icon icon-angle-right';
+      icon.setAttribute('aria-hidden', 'true');
+      a.append(' ', icon);
+    }));
+    copyBox.append(div('modal-cta', ...ctas));
+  }
+  body.append(div('modal-content', div('modal-spacer'), copyBox));
+
+  const dialog = div('modal-dialog', div('modal-header', close), body);
+  block.replaceChildren(dialog);
+  block.setAttribute('role', 'dialog');
+  block.setAttribute('aria-modal', 'true');
+  block.hidden = true;
+
+  const hide = () => {
+    block.hidden = true;
+    document.body.classList.remove('noscroll');
+    try {
+      localStorage.setItem(key, String(Date.now() + REMEMBER_DAYS * 864e5));
+    } catch (e) { /* storage blocked */ }
+  };
+  close.addEventListener('click', hide);
+  block.addEventListener('click', (e) => {
+    if (e.target === block) hide();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !block.hidden) hide();
+  });
+
+  let until = 0;
+  try {
+    until = Number(localStorage.getItem(key)) || 0;
+  } catch (e) { /* storage blocked */ }
+  if (Date.now() <= until) return;
+  const nav = performance.getEntriesByType('navigation')[0];
+  const dcl = nav ? nav.domContentLoadedEventEnd : 0;
+  const wait = Math.max(0, DELAY_MS - (performance.now() - dcl));
+  setTimeout(() => {
+    block.hidden = false;
+    document.body.classList.add('noscroll');
+    close.focus();
+  }, wait);
 }

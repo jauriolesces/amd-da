@@ -1,0 +1,61 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-17T04:04:12.776Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-17T04:04:12.776Z",
+  "templates": [
+    {
+      "id": "en-html",
+      "representativeSlug": "en-html",
+      "pages": [
+        "en-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "footer",
+        "header",
+        "hero-carousel",
+        "logo-wall",
+        "news-carousel",
+        "portfolio-carousel",
+        "why-cards"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-solutions-ai-html",
+      "representativeSlug": "en-solutions-ai-html",
+      "pages": [
+        "en-solutions-ai-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "anchor-bar",
+        "feature-cards",
+        "footer",
+        "header",
+        "modal",
+        "resource-cards",
+        "story-carousel",
+        "video-hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

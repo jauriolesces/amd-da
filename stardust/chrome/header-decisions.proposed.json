@@ -1,0 +1,47 @@
+{
+  "note": "Proposed by the migration run, NOT signed. To accept, the site owner fills by/at and saves as stardust/chrome/header-decisions.json, then re-runs chrome-compare.",
+  "decisions": [
+    {
+      "finding": "panel-content@360 Toggle navigation > Products [click]",
+      "decision": "accept",
+      "reason": "source accordion triggers are #…-collapse anchors, the build uses buttons; the same 5 sections open",
+      "by": "",
+      "at": ""
+    },
+    {
+      "finding": "state-missing@1440 Resources & Support [hover]",
+      "decision": "accept",
+      "reason": "the source hover state is the underline indicator only (0 links, nothing opens); the build shows the same underline",
+      "by": "",
+      "at": ""
+    },
+    {
+      "finding": "panel-visual@360 Toggle navigation > Products [click]",
+      "decision": "accept",
+      "reason": "crop extent: the source crop is the whole viewport/drawer incl. third-party chat + accessibility widgets; the panel content matches (crops reviewed side by side)",
+      "by": "",
+      "at": ""
+    },
+    {
+      "finding": "panel-visual@360 Toggle navigation > Products > Processors [click]",
+      "decision": "accept",
+      "reason": "crop extent: the source crop is the whole viewport/drawer incl. third-party chat + accessibility widgets; the panel content matches (crops reviewed side by side)",
+      "by": "",
+      "at": ""
+    },
+    {
+      "finding": "panel-visual@1440 Solutions [click]",
+      "decision": "accept",
+      "reason": "crop extent: the source crop is the whole viewport/drawer incl. third-party chat + accessibility widgets; the panel content matches (crops reviewed side by side)",
+      "by": "",
+      "at": ""
+    },
+    {
+      "finding": "panel-visual@1440 Resources & Support [click]",
+      "decision": "accept",
+      "reason": "crop extent: the source crop is the whole viewport/drawer incl. third-party chat + accessibility widgets; the panel content matches (crops reviewed side by side)",
+      "by": "",
+      "at": ""
+    }
+  ]
+}

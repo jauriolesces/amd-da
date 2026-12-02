@@ -1,0 +1,1857 @@
+[live-session] waiting to pace live navigations to www.amd.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 947 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/en-html-360/vdiff-iter2/
+
+build red flags (advisory): 
+  • HEADING FACE: <h1> "Your Trusted Partner for Advanci" is 32px Open Sans in build vs 32px Klavika in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • HEADING FACE: <h2> "Your Trusted Partner for Advanci" is 32px Encode Sans Semi Condensed in build vs 32px Klavika in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 948,
+  "textLen": 755,
+  "images": [
+   {
+    "src": "spin_wh.svg",
+    "natural": "40x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "body_wh.svg",
+    "natural": "60x60",
+    "rendered": "44x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spin_wh.svg",
+    "natural": "40x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "amd-header-logo.svg",
+    "natural": "300x72",
+    "rendered": "85x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "empty-cart-icon.svg",
+    "natural": "127x112",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4607950-aai-homepage-hero-m.jpg",
+    "natural": "800x1280",
+    "rendered": "360x948",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5130200-amd-worldlabs-teaser.jpg",
+    "natural": "1200x675",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5513100-amd-epyc-sp7.jpg",
+    "natural": "1200x675",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5513100-amd-epyc.jpg",
+    "natural": "0x0",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": true
+   },
+   {
+    "src": "4956600-homepage-logo-wall-background-enterprise-amd.jpg",
+    "natural": "2560x2471",
+    "rendered": "360x347",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.png",
+    "natural": "1200x162",
+    "rendered": "117x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.png",
+    "natural": "1200x789",
+    "rendered": "117x77",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.png",
+    "natural": "992x558",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.png",
+    "natural": "1200x675",
+    "rendered": "117x66",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3020400-ai-experience-top-young-woman-laptop-background.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-programming-code.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-portfolio-office.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "1569197-enterprise-storage.jpg",
+    "natural": "1260x709",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3365667-robotics-teaser.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3020400-ai-experience-top-young-woman-laptop-background.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-programming-code.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-portfolio-office.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "1569197-enterprise-storage.jpg",
+    "natural": "1260x709",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3365667-robotics-teaser.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3020400-ai-experience-top-young-woman-laptop-background.jpg",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "4956600-02-homepage-developer-background-enterprise-amd.jpg",
+    "natural": "2560x800",
+    "rendered": "360x113",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4956600-homepage-bottom-background-enterprise-amd.jpg",
+    "natural": "2560x500",
+    "rendered": "360x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "915e5152-7645-4202-a28d-d499618da8e7.jpg",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "808408be-e5ee-4a2e-8aff-0fc61e26b4e1.jpg",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "063180c6-5b1a-4200-b238-99d7083699ae.jpg",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d3323b3a-8872-49a2-a107-5517cd927cc0.jpg",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "94aa8d86-458b-4844-988c-cbc7b7237228.jpg",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "9ba35787-aff3-4ec0-b776-5d3d550b29a7.jpeg",
+    "natural": "1200x675",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beb6555b-2f1e-4d74-bed8-f682ca93f8f8.jpg",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "c6d7dae4-0d05-4412-aed4-b23aed67e16d.jpg",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=3&event=%7B%7D&event_id=5850657a-69da-4776-be70-68418a4ba7a1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=11&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=3&event=%7B%7D&event_id=5850657a-69da-4776-be70-68418a4ba7a1&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=11&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=3&event=%7B%7D&event_id=7bf9a73d-46b9-436b-9327-30f87d671a7d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=13&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=3&event=%7B%7D&event_id=7bf9a73d-46b9-436b-9327-30f87d671a7d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=13&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=97199399&Ver=2&mid=a7f372ef-f791-485d-8088-0140cef37cca&bo=1&sid=684926b0e21411f19d649164f649bf6d&vid=68495580e21411f1b00e376036282348&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=360&sh=1000&sc=24&tl=AMD%20%D7%80%20together%20we%20advance_AI&p=https%3A%2F%2Fwww.amd.com%2Fen.html&r=&lt=1793&evt=pageLoad&sv=2&cdb=AQET&rn=179698",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "AMD-Logo-700x394.png",
+    "natural": "700x394",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=1dffd9d8-0c93-4673-9a43-e1912d42bc2f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=1dffd9d8-0c93-4673-9a43-e1912d42bc2f&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=9&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sp.pl?a=10000&d=Mon%2C%2016%20Nov%202026%2023%3A28%3A15%20GMT&n=0&b=AMD%20%D7%80%20together%20we%20advance_AI&.yp=10150318&f=https%3A%2F%2Fwww.amd.com%2Fen.html&enc=UTF-8&yv=1.17.1&tagmgr=gtm",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=ad71f2c6-2ec8-4c14-9625-0b8a9c4ce395&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10062&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=ad71f2c6-2ec8-4c14-9625-0b8a9c4ce395&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10062&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=b8975933-9002-4335-8276-64b3cf3a8fd0&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10065&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=b8975933-9002-4335-8276-64b3cf3a8fd0&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10065&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=66cd2440-82d4-4d22-af39-c59fc30c075a&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10067&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%26360%261000%264%2624%26360%261000%260%26na%261&eci=2&event_id=66cd2440-82d4-4d22-af39-c59fc30c075a&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=a4669f80-1501-424c-b9a8-1f9a315dbe88&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen.html&tw_engaged_ms=10067&tw_iframe_status=0&tw_pid_src=2&tw_session_count=1&tw_session_id=1794871267527-1240408&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Your Trusted Partner for Advanci",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "32px",
+    "family": "Klavika",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Trusted Partner for Advanci",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "32px",
+    "family": "Klavika",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD Completes Acquisition of Wor",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD Showcases 6th Gen AMD EPYC P",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD EPYC Expands Its Leadership ",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "EN",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AI Solutions",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "The Most Trusted Compani",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "AI Portfolio",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Accelerate AI for Develo",
+    "color": "rgb(0, 194, 222)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "col-12",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "cardContent",
+    "width": 294,
+    "left": 33
+   },
+   {
+    "sel": "cardContent",
+    "width": 294,
+    "left": 339
+   },
+   {
+    "sel": "cardContent",
+    "width": 294,
+    "left": 645
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 948,
+  "textLen": 763,
+  "images": [
+   {
+    "src": "amd-header-logo.svg",
+    "natural": "300x72",
+    "rendered": "85x36",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "empty-cart-icon.svg",
+    "natural": "127x112",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4607950-aai-homepage-hero-m.avif",
+    "natural": "800x1280",
+    "rendered": "360x948",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5130200-amd-worldlabs-teaser.avif",
+    "natural": "1200x675",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5513100-amd-epyc-sp7.avif",
+    "natural": "1200x675",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5513100-amd-epyc.avif",
+    "natural": "1200x675",
+    "rendered": "294x165",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4956600-homepage-logo-wall-background-enterprise-amd.avif",
+    "natural": "2560x2471",
+    "rendered": "360x347",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "aws-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "oracle-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "google-cloud-vertical-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2559150-microsoft-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dell-technologies-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "lenovo-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3120550-sonos-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "subaru-logo-white-nonpadded.webp",
+    "natural": "1200x162",
+    "rendered": "150x40",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mercedes-padded-white-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "cisco-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "shell-white-padded-logo.avif",
+    "natural": "1200x789",
+    "rendered": "150x99",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "2539500-siemens-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "1559800-epic-games-logo-white.avif",
+    "natural": "992x558",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "microsoft-azure-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hpe-white-padded-logo.webp",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "salesforce-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ibm-cloud-v2-white-padded-logo.avif",
+    "natural": "1200x675",
+    "rendered": "150x84",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-portfolio-office.avif",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "1569197-enterprise-storage.avif",
+    "natural": "1260x709",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3365667-robotics-teaser.avif",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3020400-ai-experience-top-young-woman-laptop-background.avif",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-programming-code.avif",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "3437050-portfolio-office.avif",
+    "natural": "1200x675",
+    "rendered": "254x153",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "4956600-02-homepage-developer-background-enterprise-amd.avif",
+    "natural": "2560x800",
+    "rendered": "360x113",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4956600-homepage-bottom-background-enterprise-amd.avif",
+    "natural": "2560x500",
+    "rendered": "360x70",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "915e5152-7645-4202-a28d-d499618da8e7.avif",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "808408be-e5ee-4a2e-8aff-0fc61e26b4e1.webp",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "063180c6-5b1a-4200-b238-99d7083699ae.jpeg",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "d3323b3a-8872-49a2-a107-5517cd927cc0.avif",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "94aa8d86-458b-4844-988c-cbc7b7237228.avif",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "9ba35787-aff3-4ec0-b776-5d3d550b29a7.webp",
+    "natural": "1200x675",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beb6555b-2f1e-4d74-bed8-f682ca93f8f8.webp",
+    "natural": "1920x1080",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "c6d7dae4-0d05-4412-aed4-b23aed67e16d.avif",
+    "natural": "1920x1079",
+    "rendered": "258x145",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Your Trusted Partner for Advanci",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "32px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your Trusted Partner for Advanci",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "32px",
+    "family": "Encode Sans Semi Condensed",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD Completes Acquisition of Wor",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD Showcases 6th Gen AMD EPYC P",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "AMD EPYC Expands Its Leadership ",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "15.68px",
+    "family": "Open Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "EN",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "AI Solutions",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "The Most Trusted Compani",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "AI Portfolio",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Accelerate AI for Develo",
+    "color": "rgb(0, 194, 222)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "heroText",
+    "width": 330,
+    "left": 15
+   },
+   {
+    "sel": "hero-card__content",
+    "width": 294,
+    "left": 33
+   },
+   {
+    "sel": "hero-card__content",
+    "width": 294,
+    "left": 339
+   },
+   {
+    "sel": "hero-card__content",
+    "width": 294,
+    "left": 645
+   }
+  ]
+ }
+}
