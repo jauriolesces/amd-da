@@ -1,0 +1,11 @@
+{
+  "variantName": "portfolio-carousel",
+  "baseBlock": "carousel",
+  "canonicalModel": "portfolio-carousel",
+  "visualCharacteristics": "Centred section head and a teaser-card carousel: 4 per view with arrows from 992px; below that one card per step with the last card peeking in, bullets and swipe.",
+  "contentPattern": "Rows classified by content: a head row with the h2 (paragraph before = eyebrow, after = subheadline); one slide row per h3 (picture | h3 title, text, one link paragraph per product link).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "\"A Comprehensive AI Portfolio\" product teaser carousel on the landing page.",
+  "reuseGuidance": "Use for product/portfolio teaser cards with multiple product links per card. For dated news items use news-carousel."
+}

@@ -1,0 +1,10 @@
+{
+  "sites": {
+    "amd-da": {
+      "previewOrg": "jauriolesces",
+      "previewSite": "amd-da",
+      "contentHostUrl": "https://content.da.live/jauriolesces/amd-da/"
+    }
+  },
+  "type": "da"
+}

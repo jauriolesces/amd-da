@@ -1,0 +1,11 @@
+{
+  "variantName": "logo-wall",
+  "baseBlock": "custom",
+  "canonicalModel": "logo-wall",
+  "visualCharacteristics": "Centred section head, two marquee rows of partner logos drifting in opposite directions (static under prefers-reduced-motion) and a CTA.",
+  "contentPattern": "Rows classified by content: a head row with the h2 (paragraph before = eyebrow, after = subheadline); one row per marquee row containing one picture per logo (with alt text); a CTA row with a link paragraph (bold link = teal-border button).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "\"Leading Businesses Trust AMD\" partner logo section on the landing page.",
+  "reuseGuidance": "Use for any animated partner/customer logo strip with a heading and CTA."
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "modal",
+  "baseBlock": "modal",
+  "canonicalModel": "modal",
+  "visualCharacteristics": "Timed promotional dialog that opens about 2 s after page load; closing it (button, backdrop, Escape) is remembered for 7 days.",
+  "contentPattern": "Classified by content: pictures (key art, optional key art below 576px); a picture next to the text as the logo above the copy; heading (<em> = teal italic accent), paragraphs and a bold CTA link.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Promotional pop-up on the AI Solutions program page.",
+  "reuseGuidance": "Use at most once per page for a timed promotion. It is not a click-triggered modal."
+}

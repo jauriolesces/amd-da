@@ -1,0 +1,11 @@
+{
+  "variantName": "news-carousel",
+  "baseBlock": "carousel",
+  "canonicalModel": "news-carousel",
+  "visualCharacteristics": "Title row with a newsroom link, then a carousel of news cards (4 per view with arrows from 992px; one per step with bullets and swipe below) over bottom-aligned section background art.",
+  "contentPattern": "Rows classified by content: an art row with a single picture (section background); a head row (h2 | link paragraph, italic link = plain button, :angle-right: icon); one card row per linked h4-h6 title (picture | title, summary paragraph, date paragraph).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "\"Latest News\" section on the landing page.",
+  "reuseGuidance": "Use for dated news/press teasers with a \"view all\" link. For product teasers use portfolio-carousel."
+}

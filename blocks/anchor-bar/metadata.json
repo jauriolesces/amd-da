@@ -1,0 +1,11 @@
+{
+  "variantName": "anchor-bar",
+  "baseBlock": "custom",
+  "canonicalModel": "anchor-bar",
+  "visualCharacteristics": "Sticky in-page navigation with scroll-spy: centred links with a teal underline on the active one from 1200px; an \"On this page\" drop-down below.",
+  "contentPattern": "A paragraph with the drop-down label (e.g. \"ON THIS PAGE\") and a list of in-page #id links. Targets are element ids or a section id set via section-metadata.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Sticky \"on this page\" navigation below the hero on long program pages.",
+  "reuseGuidance": "Use on long pages with several sections that need jump links. Give each target section an id in its section metadata."
+}

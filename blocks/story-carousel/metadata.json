@@ -1,0 +1,11 @@
+{
+  "variantName": "story-carousel",
+  "baseBlock": "carousel",
+  "canonicalModel": "story-carousel",
+  "visualCharacteristics": "Customer stories: centred head, an autoplaying (9 s) glide carousel of teaser cards with pause/play toggle, hover-pause and arrows from 992px, and a closing CTA over a fixed-parallax background.",
+  "contentPattern": "Classified by content: a head (eyebrow paragraph, h2 with teal <em> accent, subheadline paragraph); one slide per h3 (picture, h3 with the story link, summary paragraph(s), link paragraph); a bold CTA link after the slides closes the section.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Customer story carousel on the AI Solutions program page.",
+  "reuseGuidance": "Use for case-study or story teasers that should rotate automatically."
+}

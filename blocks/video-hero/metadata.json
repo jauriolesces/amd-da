@@ -1,0 +1,11 @@
+{
+  "variantName": "video-hero",
+  "baseBlock": "hero",
+  "canonicalModel": "video-hero",
+  "visualCharacteristics": "Program-page hero: muted looping background video over an authored poster image, a breadcrumb trail and the page h1 with pre-title and sub-title.",
+  "contentPattern": "Classified by content, any row order: pictures (desktop poster, optional mobile poster below 768px); a link to an .mp4 (background video source, never displayed); a list (breadcrumb, home link may use :house: icon); an h1 headline with a paragraph before it as pre-title and paragraphs after it as sub-title.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Hero at the top of solution/program pages such as AI Solutions.",
+  "reuseGuidance": "Use for any page hero with a background video and breadcrumb. For image-only heroes use hero."
+}
