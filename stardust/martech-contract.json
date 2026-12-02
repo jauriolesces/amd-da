@@ -1,0 +1,81 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics plan",
+    "writtenAt": "2026-11-16T22:54:50.820Z",
+    "input": "stardust/current/_dynamics.json",
+    "martech": "stardust/martech"
+  },
+  "productionHosts": [
+    "www.amd.com"
+  ],
+  "consent": {
+    "cmp": {
+      "vendor": "OneTrust",
+      "src": "https://download.amd.com/OneTrust/202610.1.0/scripttemplates/otSDKStub.js",
+      "attrs": {
+        "data-domain-script": "17a54836-920d-4fc2-a8f6-3f4c299371d1",
+        "data-document-language": "true"
+      },
+      "groups": "OnetrustActiveGroups",
+      "event": "OneTrustGroupsUpdated",
+      "viaTagManager": false,
+      "enabled": false,
+      "from": "rendered DOM, stardust/current/pages/en-html.html (self-hosted OneTrust stub on download.amd.com)"
+    },
+    "model": "owner-decision",
+    "categories": [],
+    "ruleSets": 0,
+    "consentMode": null
+  },
+  "routes": [
+    {
+      "id": "google-tag-manager-1",
+      "vendor": "Google Tag Manager",
+      "src": "https://www.googletagmanager.com/gtm.js?id=GTM-58DFX4Z",
+      "boot": "gtm",
+      "category": null,
+      "cmpGroups": [],
+      "enabled": false,
+      "from": "rendered DOM, stardust/current/pages/*.html (injected by the source clientlib)"
+    },
+    {
+      "id": "google-tag-manager-2",
+      "vendor": "Google Tag Manager",
+      "src": "https://www.googletagmanager.com/gtm.js?id=GTM-WQZXB59",
+      "boot": "gtm",
+      "category": null,
+      "cmpGroups": [],
+      "enabled": false,
+      "from": "rendered DOM, stardust/current/pages/*.html (injected by the source clientlib)"
+    }
+  ],
+  "otherTags": [
+    "RUM: Akamai mPulse"
+  ],
+  "tagManagers": [],
+  "dataLayers": [
+    "adobeDataLayer",
+    "dataLayer"
+  ],
+  "tagNotes": {
+    "Google Tag Manager": {
+      "rules": [],
+      "dataElements": [],
+      "notes": [
+        {
+          "text": "Two GTM containers (GTM-58DFX4Z, GTM-WQZXB59) load gtag destinations for Google Ads (AW-*), Floodlight (DC-*) and GA4 (G-5KTY6V8M8J); further tags seen on the rendered pages: Bing UET, Microsoft Clarity, LinkedIn Insight, X/Twitter, Quora, Demandbase, Marketo Munchkin, UserWay, ShareThis, iCIMS — presumed loaded by the containers; confirm with the owner.",
+          "from": "stardust/current/pages/en-html.html script[src]"
+        }
+      ]
+    }
+  },
+  "rewrite": {
+    "library": null,
+    "rules": [],
+    "dataElements": [],
+    "dataLayer": [],
+    "dataLayerPaths": []
+  },
+  "aemMartech": null,
+  "target": null
+}

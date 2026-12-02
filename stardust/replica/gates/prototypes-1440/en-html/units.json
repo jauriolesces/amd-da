@@ -1,0 +1,3098 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-17T00:35:43.425Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.amd.com/en.html",
+  "at": "2026-11-16T23:36:44.525Z",
+  "docH": 5329
+ },
+ "eds": {
+  "url": "http://localhost:8791/en-html-proposed.html",
+  "at": "2026-11-17T00:35:43.152Z",
+  "docH": 5327
+ },
+ "results": [
+  {
+   "sel": ".heroShowcase .glide__slide .card=.heroShowcase .hero-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide.glide__slide--active > div.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.glide__slide > div.hero-card.card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cardContent#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201
+       },
+       "eds": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201,
+        "sel": "div.hero-card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd completes acquisition of world labs",
+       "role": "heading",
+       "text": "amd completes acquisition of world labs",
+       "edsText": "amd completes acquisition of world labs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 248,
+        "w": 349,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 248,
+        "w": 349,
+        "h": 24,
+        "sel": "h3.hero-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/600",
+        "eds": "17/24/600"
+       }
+      },
+      {
+       "key": "text:the acquisition brings together leading ",
+       "role": "text",
+       "text": "the acquisition brings together leading ai model researchers",
+       "edsText": "the acquisition brings together leading ai model researchers",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 290,
+        "w": 379,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 290,
+        "w": 379,
+        "h": 80,
+        "sel": "p.hero-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "box:div.cardButton.button#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26,
+        "sel": "div.cardButton.button",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read news release",
+       "role": "link",
+       "text": "read news release",
+       "edsText": "read news release",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24
+       },
+       "eds": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 90,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "eds": {
+       "x": 90,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide > div.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.glide__slide > div.hero-card.card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cardContent#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201
+       },
+       "eds": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201,
+        "sel": "div.hero-card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd showcases 6th gen amd epyc processor",
+       "role": "heading",
+       "text": "amd showcases 6th gen amd epyc processors",
+       "edsText": "amd showcases 6th gen amd epyc processors",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 248,
+        "w": 379,
+        "h": 47
+       },
+       "eds": {
+        "x": 17,
+        "y": 248,
+        "w": 379,
+        "h": 47,
+        "sel": "h3.hero-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/600",
+        "eds": "17/24/600"
+       }
+      },
+      {
+       "key": "text:amd announces the general availability o",
+       "role": "text",
+       "text": "amd announces the general availability of the 6th gen amd ep",
+       "edsText": "amd announces the general availability of the 6th gen amd ep",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 314,
+        "w": 379,
+        "h": 60
+       },
+       "eds": {
+        "x": 17,
+        "y": 314,
+        "w": 379,
+        "h": 60,
+        "sel": "p.hero-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "box:div.cardButton.button#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26,
+        "sel": "div.cardButton.button",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read news release",
+       "role": "link",
+       "text": "read news release",
+       "edsText": "read news release",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24
+       },
+       "eds": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 513,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "eds": {
+       "x": 513,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide > div.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.glide__slide > div.hero-card.card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:img#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 411,
+        "h": 231,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.cardContent#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201
+       },
+       "eds": {
+        "x": 1,
+        "y": 232,
+        "w": 411,
+        "h": 201,
+        "sel": "div.hero-card__content",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd epyc expands its leadership at the f",
+       "role": "heading",
+       "text": "amd epyc expands its leadership at the foundation of ai",
+       "edsText": "amd epyc expands its leadership at the foundation of ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 248,
+        "w": 379,
+        "h": 47
+       },
+       "eds": {
+        "x": 17,
+        "y": 248,
+        "w": 379,
+        "h": 47,
+        "sel": "h3.hero-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "17/24/600",
+        "eds": "17/24/600"
+       }
+      },
+      {
+       "key": "text:5th gen amd epyc processors power google",
+       "role": "text",
+       "text": "5th gen amd epyc processors power google cloud tpu 8tx host ",
+       "edsText": "5th gen amd epyc processors power google cloud tpu 8tx host ",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 314,
+        "w": 379,
+        "h": 60
+       },
+       "eds": {
+        "x": 17,
+        "y": 314,
+        "w": 379,
+        "h": 60,
+        "sel": "p.hero-card__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "box:div.cardButton.button#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 392,
+        "w": 151,
+        "h": 26,
+        "sel": "div.cardButton.button",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:read news release",
+       "role": "link",
+       "text": "read news release",
+       "edsText": "read news release",
+       "byPosition": false,
+       "origin": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24
+       },
+       "eds": {
+        "x": 18,
+        "y": 393,
+        "w": 149,
+        "h": 24,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 937,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "eds": {
+       "x": 937,
+       "y": 556,
+       "w": 413,
+       "h": 435
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container=.why-row .why-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-78fcc894f2"
+     },
+     "eds": {
+      "path": "div.row.why-row > div.why-col > div.why-card.text"
+     },
+     "rows": [
+      {
+       "key": "heading:broadest portfolio of ai solutions",
+       "role": "heading",
+       "text": "broadest portfolio of ai solutions",
+       "edsText": "broadest portfolio of ai solutions",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 70
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 66,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/32/700",
+        "eds": "25/32/700"
+       }
+      },
+      {
+       "key": "text:amd is the only ai partner offering cpu,",
+       "role": "text",
+       "text": "amd is the only ai partner offering cpu, gpu, and adaptive c",
+       "edsText": "amd is the only ai partner offering cpu, gpu, and adaptive c",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 112,
+        "w": 329,
+        "h": 96
+       },
+       "eds": {
+        "x": 34,
+        "y": 108,
+        "w": 329,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 90,
+       "y": 1433,
+       "w": 397,
+       "h": 284
+      },
+      "eds": {
+       "x": 90,
+       "y": 1434,
+       "w": 397,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-c01352b704"
+     },
+     "eds": {
+      "path": "div.row.why-row > div.why-col > div.why-card.text"
+     },
+     "rows": [
+      {
+       "key": "heading:open ecosystem approach",
+       "role": "heading",
+       "text": "open ecosystem approach",
+       "edsText": "open ecosystem approach",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 35
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 33,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -2,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/32/700",
+        "eds": "25/32/700"
+       }
+      },
+      {
+       "key": "text:a commitment to open standards and co-in",
+       "role": "text",
+       "text": "a commitment to open standards and co-innovation fosters fle",
+       "edsText": "a commitment to open standards and co-innovation fosters fle",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 77,
+        "w": 329,
+        "h": 96
+       },
+       "eds": {
+        "x": 34,
+        "y": 75,
+        "w": 329,
+        "h": 96,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 521,
+       "y": 1433,
+       "w": 397,
+       "h": 284
+      },
+      "eds": {
+       "x": 521,
+       "y": 1434,
+       "w": 397,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-06d7f0a873"
+     },
+     "eds": {
+      "path": "div.row.why-row > div.why-col > div.why-card.text"
+     },
+     "rows": [
+      {
+       "key": "heading:proven leadership in innovation",
+       "role": "heading",
+       "text": "proven leadership in innovation",
+       "edsText": "proven leadership in innovation",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 70
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 329,
+        "h": 66,
+        "sel": "h3",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "25/32/700",
+        "eds": "25/32/700"
+       }
+      },
+      {
+       "key": "text:amd delivers industry-leading tco, effic",
+       "role": "text",
+       "text": "amd delivers industry-leading tco, efficiency, and advanced ",
+       "edsText": "amd delivers industry-leading tco, efficiency, and advanced ",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 112,
+        "w": 329,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 108,
+        "w": 329,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -4,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 953,
+       "y": 1433,
+       "w": 397,
+       "h": 284
+      },
+      "eds": {
+       "x": 953,
+       "y": 1434,
+       "w": 397,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": -4
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#carousel-77df094cd0 .glide__slide:not(.glide__slide--clone) article.card=.port-slide:not(.port-slide--clone) .port-card",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser > article.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.port-slide > article.port-card"
+     },
+     "rows": [
+      {
+       "key": "image:data center with server racks",
+       "role": "image",
+       "text": "data center with server racks",
+       "edsText": "data center with server racks",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:data center ai",
+       "role": "heading",
+       "text": "data center ai",
+       "edsText": "data center ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24,
+        "sel": "h3.port-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:accelerate ai deployment on-prem and in ",
+       "role": "text",
+       "text": "accelerate ai deployment on-prem and in the cloud with amd g",
+       "edsText": "accelerate ai deployment on-prem and in the cloud with amd g",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80,
+        "sel": "p.port-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:instinct™ gpus",
+       "role": "link",
+       "text": "instinct™ gpus",
+       "edsText": "instinct™ gpus",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 311,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 311,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:epyc™ cpus",
+       "role": "link",
+       "text": "epyc™ cpus",
+       "edsText": "epyc™ cpus",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 345,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 345,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:pensando™ dpus & nics",
+       "role": "link",
+       "text": "pensando™ dpus & nics",
+       "edsText": "pensando™ dpus & nics",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:versal™ ai core socs",
+       "role": "link",
+       "text": "versal™ ai core socs",
+       "edsText": "versal™ ai core socs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 90,
+       "y": 2971,
+       "w": 304,
+       "h": 464
+      },
+      "eds": {
+       "x": 90,
+       "y": 2969,
+       "w": 304,
+       "h": 464
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 8,
+      "within": 8,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser > article.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.port-slide > article.port-card"
+     },
+     "rows": [
+      {
+       "key": "image:robotic arm welding in a factory",
+       "role": "image",
+       "text": "robotic arm welding in a factory",
+       "edsText": "robotic arm welding in a factory",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:edge ai",
+       "role": "heading",
+       "text": "edge ai",
+       "edsText": "edge ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24,
+        "sel": "h3.port-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:integrate and accelerate a wide range of",
+       "role": "text",
+       "text": "integrate and accelerate a wide range of embedded, ai-driven",
+       "edsText": "integrate and accelerate a wide range of embedded, ai-driven",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80,
+        "sel": "p.port-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:ryzen™ embedded apus",
+       "role": "link",
+       "text": "ryzen™ embedded apus",
+       "edsText": "ryzen™ embedded apus",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:versal™ ai edge socs",
+       "role": "link",
+       "text": "versal™ ai edge socs",
+       "edsText": "versal™ ai edge socs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 408,
+       "y": 2971,
+       "w": 304,
+       "h": 464
+      },
+      "eds": {
+       "x": 408,
+       "y": 2969,
+       "w": 304,
+       "h": 464
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser > article.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.port-slide > article.port-card"
+     },
+     "rows": [
+      {
+       "key": "image:woman working on a laptop",
+       "role": "image",
+       "text": "woman working on a laptop",
+       "edsText": "woman working on a laptop",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:ai pcs",
+       "role": "heading",
+       "text": "ai pcs",
+       "edsText": "ai pcs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24,
+        "sel": "h3.port-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:enhance productivity and unlock new leve",
+       "role": "text",
+       "text": "enhance productivity and unlock new levels of creativity wit",
+       "edsText": "enhance productivity and unlock new levels of creativity wit",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80,
+        "sel": "p.port-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:ryzen™ ai pcs",
+       "role": "link",
+       "text": "ryzen™ ai pcs",
+       "edsText": "ryzen™ ai pcs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:ryzen ai processors",
+       "role": "link",
+       "text": "ryzen ai processors",
+       "edsText": "ryzen ai processors",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 2971,
+       "w": 304,
+       "h": 464
+      },
+      "eds": {
+       "x": 725,
+       "y": 2969,
+       "w": 304,
+       "h": 464
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser > article.card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.port-slide > article.port-card"
+     },
+     "rows": [
+      {
+       "key": "image:abstract illustration with programming c",
+       "role": "image",
+       "text": "abstract illustration with programming code",
+       "edsText": "abstract illustration with programming code",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 302,
+        "h": 170,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 73,
+        "w": 302,
+        "h": 22,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd rocm™ software",
+       "role": "heading",
+       "text": "amd rocm™ software",
+       "edsText": "amd rocm™ software",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 187,
+        "w": 270,
+        "h": 24,
+        "sel": "h3.port-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:rapidly develop, deploy, and scale cutti",
+       "role": "text",
+       "text": "rapidly develop, deploy, and scale cutting-edge ai solutions",
+       "edsText": "rapidly develop, deploy, and scale cutting-edge ai solutions",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 221,
+        "w": 270,
+        "h": 80,
+        "sel": "p.port-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:rocm for ai",
+       "role": "link",
+       "text": "rocm for ai",
+       "edsText": "rocm for ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 379,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      },
+      {
+       "key": "link:rocm ai developer hub",
+       "role": "link",
+       "text": "rocm ai developer hub",
+       "edsText": "rocm ai developer hub",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 413,
+        "w": 270,
+        "h": 24,
+        "sel": "a.port-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 1043,
+       "y": 2971,
+       "w": 304,
+       "h": 464
+      },
+      "eds": {
+       "x": 1043,
+       "y": 2969,
+       "w": 304,
+       "h": 464
+      },
+      "dx": 0,
+      "dy": -2,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".related-content .related-content-card=.news-carousel .news-card",
+   "family": null,
+   "required": true,
+   "originMatches": 8,
+   "edsMatches": 8,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide.glide__slide--active > div.card.related-content-card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.news-slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "image:amd expands frontier of scientific compu",
+       "role": "image",
+       "text": "amd expands frontier of scientific computing at sc26",
+       "edsText": "amd expands frontier of scientific computing at sc26",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 74,
+        "w": 306,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 75,
+        "w": 306,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd expands frontier of scientific compu",
+       "role": "heading",
+       "text": "amd expands frontier of scientific computing at sc26",
+       "edsText": "amd expands frontier of scientific computing at sc26",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48,
+        "sel": "h5.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:amd expands frontier of scientific compu",
+       "role": "link",
+       "text": "amd expands frontier of scientific computing at sc26",
+       "edsText": "amd expands frontier of scientific computing at sc26",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 190,
+        "w": 266,
+        "h": 46
+       },
+       "eds": {
+        "x": 17,
+        "y": 190,
+        "w": 266,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:new deployments, ai for science platform",
+       "role": "text",
+       "text": "new deployments, ai for science platforms, quantum collabora",
+       "edsText": "new deployments, ai for science platforms, quantum collabora",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80,
+        "sel": "p.news-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:november 16, 2026",
+       "role": "text",
+       "text": "november 16, 2026",
+       "edsText": "november 16, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20
+       },
+       "eds": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 306,
+       "h": 172,
+       "absY": 4157,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#2"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 90,
+       "y": 4159,
+       "w": 308,
+       "h": 384
+      },
+      "eds": {
+       "x": 90,
+       "y": 4156,
+       "w": 308,
+       "h": 384
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide > div.card.related-content-card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.news-slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "image:lux supercomputer opens to scientific us",
+       "role": "image",
+       "text": "lux supercomputer opens to scientific users at oak ridge",
+       "edsText": "lux supercomputer opens to scientific users at oak ridge",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 74,
+        "w": 306,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 75,
+        "w": 306,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:lux supercomputer opens to scientific us",
+       "role": "heading",
+       "text": "lux supercomputer opens to scientific users at oak ridge",
+       "edsText": "lux supercomputer opens to scientific users at oak ridge",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48,
+        "sel": "h5.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:lux supercomputer opens to scientific us",
+       "role": "link",
+       "text": "lux supercomputer opens to scientific users at oak ridge",
+       "edsText": "lux supercomputer opens to scientific users at oak ridge",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 190,
+        "w": 227,
+        "h": 46
+       },
+       "eds": {
+        "x": 17,
+        "y": 190,
+        "w": 227,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:amd, ook ridge national laboratory and h",
+       "role": "text",
+       "text": "amd, ook ridge national laboratory and hpe bring ai and high",
+       "edsText": "amd, ook ridge national laboratory and hpe bring ai and high",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80,
+        "sel": "p.news-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:november 16, 2026",
+       "role": "text",
+       "text": "november 16, 2026",
+       "edsText": "november 16, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20
+       },
+       "eds": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 306,
+       "h": 172,
+       "absY": 4157,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#2"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 408,
+       "y": 4159,
+       "w": 308,
+       "h": 384
+      },
+      "eds": {
+       "x": 408,
+       "y": 4156,
+       "w": 308,
+       "h": 384
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide > div.card.related-content-card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.news-slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "image:amd completes acquisition of world labs",
+       "role": "image",
+       "text": "amd completes acquisition of world labs",
+       "edsText": "amd completes acquisition of world labs",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 74,
+        "w": 306,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 75,
+        "w": 306,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd completes acquisition of world labs",
+       "role": "heading",
+       "text": "amd completes acquisition of world labs",
+       "edsText": "amd completes acquisition of world labs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48,
+        "sel": "h5.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:amd completes acquisition of world labs",
+       "role": "link",
+       "text": "amd completes acquisition of world labs",
+       "edsText": "amd completes acquisition of world labs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 190,
+        "w": 233,
+        "h": 46
+       },
+       "eds": {
+        "x": 17,
+        "y": 190,
+        "w": 233,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:addition of world labs adds leading ai r",
+       "role": "text",
+       "text": "addition of world labs adds leading ai research team and dee",
+       "edsText": "addition of world labs adds leading ai research team and dee",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80,
+        "sel": "p.news-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:november 16, 2026",
+       "role": "text",
+       "text": "november 16, 2026",
+       "edsText": "november 16, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20
+       },
+       "eds": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 306,
+       "h": 172,
+       "absY": 4157,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#2"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 725,
+       "y": 4159,
+       "w": 308,
+       "h": 384
+      },
+      "eds": {
+       "x": 725,
+       "y": 4156,
+       "w": 308,
+       "h": 384
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "ul.glide__slides > li.glide__slide > div.card.related-content-card"
+     },
+     "eds": {
+      "path": "ul.glide__slides > li.news-slide > article.news-card"
+     },
+     "rows": [
+      {
+       "key": "image:amd provides built-in protection from ph",
+       "role": "image",
+       "text": "amd provides built-in protection from physical attacks",
+       "edsText": "amd provides built-in protection from physical attacks",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 306,
+        "h": 172,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "link:a#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 74,
+        "w": 306,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 75,
+        "w": 306,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 1,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd provides built-in protection from ph",
+       "role": "heading",
+       "text": "amd provides built-in protection from physical attacks",
+       "edsText": "amd provides built-in protection from physical attacks",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48
+       },
+       "eds": {
+        "x": 17,
+        "y": 189,
+        "w": 274,
+        "h": 48,
+        "sel": "h5.news-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:amd provides built-in protection from ph",
+       "role": "link",
+       "text": "amd provides built-in protection from physical attacks",
+       "edsText": "amd provides built-in protection from physical attacks",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 190,
+        "w": 252,
+        "h": 46
+       },
+       "eds": {
+        "x": 17,
+        "y": 190,
+        "w": 252,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:amd versal tamper-resistant devices deli",
+       "role": "text",
+       "text": "amd versal tamper-resistant devices deliver industry-first b",
+       "edsText": "amd versal tamper-resistant devices deliver industry-first b",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80
+       },
+       "eds": {
+        "x": 17,
+        "y": 247,
+        "w": 274,
+        "h": 80,
+        "sel": "p.news-card__text",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "text:november 12, 2026",
+       "role": "text",
+       "text": "november 12, 2026",
+       "edsText": "november 12, 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20
+       },
+       "eds": {
+        "x": 17,
+        "y": 337,
+        "w": 274,
+        "h": 20,
+        "sel": "p.news-card__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 306,
+       "h": 172,
+       "absY": 4157,
+       "hidden": false,
+       "fs": 16,
+       "lh": 0,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:a#2"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 1043,
+       "y": 4159,
+       "w": 308,
+       "h": 384
+      },
+      "eds": {
+       "x": 1043,
+       "y": 4156,
+       "w": 308,
+       "h": 384
+      },
+      "dx": 0,
+      "dy": -3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 14,
+  "within": 77,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

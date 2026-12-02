@@ -1,0 +1,227 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout",
+    "writtenAt": "2026-11-17T02:55:24Z",
+    "stardustVersion": "0.39.4"
+  },
+  "site": {
+    "originUrl": "https://www.amd.com",
+    "deployUrl": null,
+    "extractedAt": "2026-11-16T22:14:43.461Z",
+    "pageCap": 2,
+    "totalDiscovered": 2,
+    "crawled": 2,
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-16T22:10:06Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "en-html",
+      "url": "https://www.amd.com/en.html",
+      "title": "AMD ׀ together we advance_AI",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-16T22:12:55.918Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-16T23:46:15Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-16T23:46:15Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-17T02:55:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-html.json",
+      "prototypePath": "stardust/prototypes/en-html-proposed.html",
+      "migratedPath": "stardust/migrated/en.html"
+    },
+    {
+      "slug": "en-solutions-ai-html",
+      "url": "https://www.amd.com/en/solutions/ai.html",
+      "title": "AMD AI Solutions | AI Infrastructure",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-16T22:12:57.456Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-17T00:34:40Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-17T02:55:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-solutions-ai-html.json",
+      "prototypePath": "stardust/prototypes/en-solutions-ai-html-proposed.html",
+      "migratedPath": "stardust/migrated/en/solutions/ai.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-17T00:41:35Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/en.html",
+        "outputPath": "en.html",
+        "slug": "en-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/solutions/ai.html",
+        "outputPath": "en/solutions/ai.html",
+        "slug": "en-solutions-ai-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 100,
+    "bundledAssets": [
+      "canon.css",
+      "canon.js",
+      "en-html.css",
+      "en-html.js",
+      "en-solutions-ai-html.css",
+      "en-solutions-ai-html.js",
+      "fonts/encode-sans-semi-condensed-500.ttf",
+      "fonts/encode-sans-semi-condensed-600.ttf",
+      "fonts/open-sans-v34-latin-500.woff2",
+      "fonts/open-sans-v34-latin-600.woff2",
+      "fonts/open-sans-v34-latin-700.woff2",
+      "fonts/open-sans-v34-latin-ext-500.woff2",
+      "fonts/open-sans-v34-latin-ext-600.woff2",
+      "fonts/open-sans-v34-latin-ext-700.woff2",
+      "fonts/open-sans-v34-latin-ext-regular.woff2",
+      "fonts/open-sans-v34-latin-regular.woff2",
+      "icons/angle-down.svg",
+      "icons/angle-left.svg",
+      "icons/angle-right.svg",
+      "icons/cart.svg",
+      "icons/chevron-down.svg",
+      "icons/chevron-up.svg",
+      "icons/cloud-plus.svg",
+      "icons/cloud.svg",
+      "icons/comments.svg",
+      "icons/discord.svg",
+      "icons/earth-europe.svg",
+      "icons/envelope.svg",
+      "icons/facebook.svg",
+      "icons/globe.svg",
+      "icons/house.svg",
+      "icons/instagram.svg",
+      "icons/laptop.svg",
+      "icons/linkedin.svg",
+      "icons/pause.svg",
+      "icons/play.svg",
+      "icons/search.svg",
+      "icons/server.svg",
+      "icons/user-robot.svg",
+      "icons/user.svg",
+      "icons/x.svg",
+      "icons/xmark.svg",
+      "icons/youtube.svg",
+      "img/063180c6-5b1a-4200-b238-99d7083699ae.jpeg",
+      "img/1559800-epic-games-logo-white.avif",
+      "img/1569197-enterprise-storage.avif",
+      "img/2539500-siemens-white-padded-logo.avif",
+      "img/2559150-microsoft-white-padded-logo.avif",
+      "img/3020400-ai-experience-top-young-woman-laptop-background.avif",
+      "img/3120550-sonos-padded-logo.avif",
+      "img/3365667-robotics-teaser.avif",
+      "img/3437050-portfolio-office.avif",
+      "img/3437050-programming-code.avif",
+      "img/4607950-aai-homepage-hero-m.avif",
+      "img/4607950-aai-homepage-hero.avif",
+      "img/4641201-cisco-healthcare-thumbnail.jpg",
+      "img/4719371-abstract-dots-lines-transparent-left-fade.png",
+      "img/4775650-amd-tensorwave-case-study.jpg",
+      "img/4797102-hitachi-case-study.jpg",
+      "img/4956600-02-homepage-developer-background-enterprise-amd.avif",
+      "img/4956600-homepage-bottom-background-enterprise-amd.avif",
+      "img/4956600-homepage-logo-wall-background-enterprise-amd.avif",
+      "img/4997850-aai-fade-background-2026.jpg",
+      "img/4997850-aai-hero-banner-2026.jpg",
+      "img/5066100-atnt-case-study.jpg",
+      "img/5086250-amd-helios-instinct-epyc-pensando.png",
+      "img/5086250-amd-instinct-mi400-series-og.jpg",
+      "img/5100969-AAI-amd-meta-2026.jpg",
+      "img/5100969-AAI-amd-openai-2026.jpg",
+      "img/5100969-ai-ready-enterprise-ebook-cover.png",
+      "img/5100969-modern-infrastructure-ebook-cover.png",
+      "img/5130200-amd-worldlabs-teaser.avif",
+      "img/5513100-amd-epyc-sp7.avif",
+      "img/5513100-amd-epyc.avif",
+      "img/5534244-amd-world-tour-key-art-m.jpg",
+      "img/5534244-amd-world-tour-key-art-sm.jpg",
+      "img/808408be-e5ee-4a2e-8aff-0fc61e26b4e1.webp",
+      "img/915e5152-7645-4202-a28d-d499618da8e7.avif",
+      "img/94aa8d86-458b-4844-988c-cbc7b7237228.avif",
+      "img/9ba35787-aff3-4ec0-b776-5d3d550b29a7.webp",
+      "img/amd-header-logo.svg",
+      "img/amd-logo-white.png",
+      "img/aws-white-padded-logo.avif",
+      "img/beb6555b-2f1e-4d74-bed8-f682ca93f8f8.webp",
+      "img/c6d7dae4-0d05-4412-aed4-b23aed67e16d.avif",
+      "img/cisco-white-padded-logo.avif",
+      "img/d3323b3a-8872-49a2-a107-5517cd927cc0.avif",
+      "img/dell-technologies-white-padded-logo.webp",
+      "img/empty-cart-icon.svg",
+      "img/favicon.ico",
+      "img/google-cloud-vertical-white-padded-logo.avif",
+      "img/hpe-white-padded-logo.webp",
+      "img/ibm-cloud-v2-white-padded-logo.avif",
+      "img/lenovo-white-padded-logo.avif",
+      "img/mercedes-padded-white-logo.avif",
+      "img/microsoft-azure-white-padded-logo.avif",
+      "img/oracle-white-padded-logo.avif",
+      "img/salesforce-white-padded-logo.avif",
+      "img/shell-white-padded-logo.avif",
+      "img/subaru-logo-white-nonpadded.webp"
+    ],
+    "pages": [
+      {
+        "slug": "en-html",
+        "file": "stardust/migrated/en.html",
+        "assetsBundled": 82
+      },
+      {
+        "slug": "en-solutions-ai-html",
+        "file": "stardust/migrated/en/solutions/ai.html",
+        "assetsBundled": 25
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-17T00:41:35Z",
+      "rendered": [
+        "en-html",
+        "en-solutions-ai-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

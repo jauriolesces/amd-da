@@ -1,0 +1,55 @@
+[live-session] waiting to pace live navigations to www.amd.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 820 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.amd.com/en.html
+  build: http://localhost:8791/en-html-proposed.html
+
+■ header: 3 delta(s) — 5 paired of 5/5 texts, 1/5 icons
+  REGION STYLE position static → relative (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  PAIR         "EN"  fontWeight 500 → 400; lineHeight 18px → 21px; textTransform uppercase → none; paddingTop 1.6px → 0px; paddingBottom 1.6px → 0px; borderRadius 10px → 12px; Δx -13px (1223→1210); Δw -2px (28→26); <a> box 42×42 → 17×17; <a> paddingTop 10px → 0px
+  ICONS        1 live vs 5 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+■ footer: 42 delta(s) — 40 paired of 40/40 texts, 0/7 icons
+  REGION BOX   Δy -2px (4747→4745)
+  PAIR         "Subscribe to the latest news from AMD"  tag <span> → <a>; paddingTop 0px → 16px; paddingRight 0px → 34px; paddingBottom 0px → 16px; paddingLeft 0px → 34px; borderRadius 0px → 2px; Δx -34px (138→104); Δy -19px (4817→4798); Δw +68px (300→368); Δh +34px (22→56)
+  PAIR         "Linkedin"  Δy -2px (4798→4796)
+  PAIR         "Instagram"  Δy -2px (4798→4796)
+  PAIR         "Facebook"  Δy -2px (4798→4796)
+  PAIR         "Subscriptions"  Δy -2px (4798→4796)
+  PAIR         "Company"  Δy -2px (4936→4934)
+  PAIR         "About AMD"  Δy -2px (4977→4975)
+  PAIR         "Management Team"  Δy -3px (5007→5004)
+  PAIR         "Corporate Responsibility"  Δy -2px (5036→5034)
+  PAIR         "Careers"  Δy -3px (5066→5063)
+  PAIR         "Contact Us"  Δy -2px (5095→5093)
+  PAIR         "News & Events"  Δy -2px (4936→4934)
+  PAIR         "Newsroom"  Δy -2px (4977→4975)
+  PAIR         "Events"  Δy -3px (5007→5004)
+  PAIR         "Media Library"  Δy -2px (5036→5034)
+  PAIR         "Resources"  Δy -2px (4936→4934)
+  PAIR         "Developer Central"  Δy -2px (4977→4975)
+  PAIR         "Blogs"  Δy -3px (5007→5004)
+  PAIR         "Case Studies"  Δy -2px (5036→5034)
+  PAIR         "Webinars"  Δy -3px (5066→5063)
+  PAIR         "Explore Resources"  Δy -2px (5095→5093)
+  PAIR         "Partners"  Δy -2px (4936→4934)
+  PAIR         "AMD Partner Hub"  Δy -2px (4977→4975)
+  PAIR         "Authorized Distributors"  Δy -3px (5007→5004)
+  PAIR         "AMD University Program"  Δy -2px (5036→5034)
+  PAIR         "Investors"  Δy -2px (4936→4934)
+  PAIR         "Investor Relations"  Δy -2px (4977→4975)
+  PAIR         "Financial Information"  Δy -3px (5007→5004)
+  PAIR         "Board of Directors"  Δy -2px (5036→5034)
+  PAIR         "Governance Documents"  Δy -3px (5066→5063)
+  PAIR         "SEC Filings"  Δy -2px (5095→5093)
+  PAIR         "Terms and Conditions"  Δy -2px (5206→5204)
+  PAIR         "Privacy"  Δy -2px (5206→5204)
+  PAIR         "Trademarks"  Δy -2px (5206→5204)
+  PAIR         "Supply Chain Transparency"  Δy -2px (5206→5204)
+  PAIR         "Fair & Open Competition"  Δy -2px (5206→5204)
+  PAIR         "UK Tax Strategy"  Δy -2px (5206→5204)
+  PAIR         "Cookies Policy"  Δy -2px (5206→5204)
+  PAIR         "Your Opt-Out Rights"  Δy -2px (5206→5204)
+  PAIR         "© 2026 Advanced Micro Devices, Inc."  Δy -2px (5258→5256)
+  ICONS        0 live vs 7 build (svg/img) — harvest the live vectors verbatim (recreation-procedure.md § Asset harvest), never approximate
+
+✗ 45 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

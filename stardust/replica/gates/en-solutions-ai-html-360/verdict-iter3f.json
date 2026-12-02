@@ -1,0 +1,33 @@
+{
+  "round": "iter3f",
+  "width": 360,
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/en-solutions-ai-html-360/diff-iter3f.png"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-solutions-ai-html-360/content-diff-iter3f.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-solutions-ai-html-360/visual-diff-iter3f.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-solutions-ai-html-360/chrome-parity-iter3f.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-solutions-ai-html-360/clip-iter3f.txt"
+    },
+    "unit-geometry": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/en-solutions-ai-html-360/units-iter3f.txt"
+    }
+  },
+  "structural": 21,
+  "nothingLost": 23,
+  "at": "2026-11-17T00:18:50.379Z"
+}

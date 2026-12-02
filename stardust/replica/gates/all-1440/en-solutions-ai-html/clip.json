@@ -1,0 +1,77 @@
+{
+ "url": "https://main--55a26b6d--aemcoder.aem.page/en/solutions/ai",
+ "at": "2026-11-17T03:36:05.574Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 6,
+  "offPage": 6,
+  "textNodes": 167,
+  "controls": 112,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.story-card",
+   "path": "div.story-card-body > div.story-card-title > h3#hitachi-modernizes-global-employee-computing-with-amd-pro > a",
+   "text": "hitachi modernizes global employee computing with amd pro",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.story-card",
+   "path": "div.story-card-body > div.story-card-title > h3#hitachi-modernizes-global-employee-computing-with-amd-pro > a",
+   "text": "hitachi modernizes global employee computing with amd pro",
+   "cutMin": 47,
+   "cutMax": 181
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.story-card",
+   "path": "div.story-carousel-slides > article.story-carousel-slide.glide__slide > div.story-card > a.story-card-media",
+   "text": "",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.story-card",
+   "path": "div.story-card > div.story-card-body > div.story-card-text > p",
+   "text": "hitachi projects significant cost savings and scales its glo",
+   "cutMin": 196,
+   "cutMax": 196
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 73,
+   "textNodes": 205,
+   "controls": 152,
+   "total": 0
+  }
+ }
+}

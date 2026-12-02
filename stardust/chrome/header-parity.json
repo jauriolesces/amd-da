@@ -1,0 +1,217 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-17T04:32:43.978Z",
+ "source": "https://www.amd.com/en.html",
+ "build": "https://main--55a26b6d--aemcoder.aem.live/en",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  360,
+  1440
+ ],
+ "counts": {
+  "error": 6,
+  "warn": 17,
+  "decided": 0
+ },
+ "findings": [
+  {
+   "key": "panel-content@360 Toggle navigation [click]",
+   "width": 360,
+   "path": "Toggle navigation",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 1 image(s), the build none"
+  },
+  {
+   "key": "control-missing@360 Toggle navigation > Accessibility Menu",
+   "width": 360,
+   "path": "Toggle navigation > Accessibility Menu",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source drawer control opens on click; the build has no control named \"Accessibility Menu\" or of family drawer — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "panel-content@360 Toggle navigation > Products [click]",
+   "width": 360,
+   "path": "Toggle navigation > Products",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "error",
+   "detail": "4 of 5 links missing (https://www.amd.com/en.html#headerMenu-386f954cff-item-9a5ba2c03f-collapse, https://www.amd.com/en.html#headerMenu-386f954cff-item-a162ccaef2-collapse, https://www.amd.com/en.html#headerMenu-386f954cff-item-89a4ef27bd-collapse, https://www.amd.com/en.html#headerMenu-386f954cff-item-bdabeadece-collapse)"
+  },
+  {
+   "key": "panel-content@360 Toggle navigation > Products [click]",
+   "width": 360,
+   "path": "Toggle navigation > Products",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 1 image(s), the build none"
+  },
+  {
+   "key": "state-extra@360 Toggle navigation > Products > Processors [key]",
+   "width": 360,
+   "path": "Toggle navigation > Products > Processors",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "control-missing@360 Toggle navigation > Products > Processors",
+   "width": 360,
+   "path": "Toggle navigation > Products > Processors",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source menu control opens on click; the build has no control named \"Processors\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "budget-truncated@360 (source)",
+   "width": 360,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@360 (build)",
+   "width": 360,
+   "path": "(build)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the build record stopped at request-budget: run the build side with --max-requests 0"
+  },
+  {
+   "key": "link-missing@1440 link",
+   "width": 1440,
+   "path": "link",
+   "id": "link-missing",
+   "severity": "warn",
+   "detail": "top-level link /en not in the build header — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "state-extra@1440 Products [click]",
+   "width": 1440,
+   "path": "Products",
+   "action": "click",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on click on the build only"
+  },
+  {
+   "key": "state-extra@1440 Products [key]",
+   "width": 1440,
+   "path": "Products",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "panel-content@1440 Solutions [click]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 1 image(s), the build none"
+  },
+  {
+   "key": "state-extra@1440 Solutions [key]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "key",
+   "id": "state-extra",
+   "severity": "warn",
+   "detail": "opens on key on the build only"
+  },
+  {
+   "key": "control-missing@1440 Solutions > Accessibility Menu",
+   "width": 1440,
+   "path": "Solutions > Accessibility Menu",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source drawer control opens on hover; the build has no control named \"Accessibility Menu\" or of family drawer — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "state-missing@1440 Resources & Support [hover]",
+   "width": 1440,
+   "path": "Resources & Support",
+   "action": "hover",
+   "id": "state-missing",
+   "severity": "error",
+   "detail": "opens on hover on the source (0 links); nothing opens on the build"
+  },
+  {
+   "key": "panel-content@1440 Resources & Support [click]",
+   "width": 1440,
+   "path": "Resources & Support",
+   "action": "click",
+   "id": "panel-content",
+   "severity": "warn",
+   "detail": "the source panel shows 1 image(s), the build none"
+  },
+  {
+   "key": "control-missing@1440 Shop",
+   "width": 1440,
+   "path": "Shop",
+   "id": "control-missing",
+   "severity": "warn",
+   "detail": "the source menu control opens on key; the build has no control named \"Shop\" — not observed: the build record stopped at the request budget (run the build side with --max-requests 0)"
+  },
+  {
+   "key": "budget-truncated@1440 (source)",
+   "width": 1440,
+   "path": "(source)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the source record stopped at request-budget: raise --max-states/--max-depth for full coverage"
+  },
+  {
+   "key": "budget-truncated@1440 (build)",
+   "width": 1440,
+   "path": "(build)",
+   "id": "budget-truncated",
+   "severity": "warn",
+   "detail": "the build record stopped at request-budget: run the build side with --max-requests 0"
+  },
+  {
+   "key": "panel-visual@360 Toggle navigation > Products [click]",
+   "width": 360,
+   "path": "Toggle navigation > Products",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 61.1% (bar 2%; source 360×731, build 360×285; texture 52% thick)"
+  },
+  {
+   "key": "panel-visual@360 Toggle navigation > Products > Processors [click]",
+   "width": 360,
+   "path": "Toggle navigation > Products > Processors",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 11.4% (bar 2%; source 308×658, build 308×673; texture 39% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Solutions [click]",
+   "width": 1440,
+   "path": "Solutions",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 79.2% (bar 2%; source 1411×868, build 1316×298; texture 89% thick)"
+  },
+  {
+   "key": "panel-visual@1440 Resources & Support [click]",
+   "width": 1440,
+   "path": "Resources & Support",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 61.0% (bar 2%; source 1411×868, build 1316×481; texture 88% thick)"
+  }
+ ]
+}

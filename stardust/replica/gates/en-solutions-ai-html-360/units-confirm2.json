@@ -1,0 +1,4255 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-17T00:30:25.657Z",
+  "tol": 4,
+  "n": 6,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.amd.com/en/solutions/ai.html",
+  "at": "2026-11-17T00:22:50.391Z",
+  "docH": 11368
+ },
+ "eds": {
+  "url": "http://localhost:8791/en-solutions-ai-html-proposed.html",
+  "at": "2026-11-17T00:30:25.464Z",
+  "docH": 11368
+ },
+ "results": [
+  {
+   "sel": "#why-amd .amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container=#why-amd .feature-card",
+   "family": "ai-why-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-c35344d62e"
+     },
+     "eds": {
+      "path": "div.row.card-row > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:broadest portfolio – agentic ai ready",
+       "role": "text",
+       "text": "broadest portfolio – agentic ai ready",
+       "edsText": "broadest portfolio – agentic ai ready",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 40
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 40,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:run every ai workload on the right engin",
+       "role": "heading",
+       "text": "run every ai workload on the right engine",
+       "edsText": "run every ai workload on the right engine",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 82,
+        "w": 240,
+        "h": 58
+       },
+       "eds": {
+        "x": 34,
+        "y": 82,
+        "w": 240,
+        "h": 58,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:run ai on the right engine with server c",
+       "role": "text",
+       "text": "run ai on the right engine with server cpus, gpus, processor",
+       "edsText": "run ai on the right engine with server cpus, gpus, processor",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 156,
+        "w": 240,
+        "h": 336
+       },
+       "eds": {
+        "x": 34,
+        "y": 156,
+        "w": 240,
+        "h": 336,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:amd epyc",
+       "role": "link",
+       "text": "amd epyc",
+       "edsText": "amd epyc",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 181,
+        "w": 78,
+        "h": 22
+       },
+       "eds": {
+        "x": 34,
+        "y": 181,
+        "w": 78,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:amd instinct",
+       "role": "link",
+       "text": "amd instinct",
+       "edsText": "amd instinct",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 181,
+        "w": 216,
+        "h": 46
+       },
+       "eds": {
+        "x": 34,
+        "y": 181,
+        "w": 216,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:amd ryzenai",
+       "role": "link",
+       "text": "amd ryzenai",
+       "edsText": "amd ryzenai",
+       "byPosition": false,
+       "origin": {
+        "x": 142,
+        "y": 205,
+        "w": 99,
+        "h": 22
+       },
+       "eds": {
+        "x": 142,
+        "y": 205,
+        "w": 99,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:adaptive computing",
+       "role": "link",
+       "text": "adaptive computing",
+       "edsText": "adaptive computing",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 229,
+        "w": 154,
+        "h": 46
+       },
+       "eds": {
+        "x": 34,
+        "y": 229,
+        "w": 154,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:rocm software",
+       "role": "link",
+       "text": "rocm software",
+       "edsText": "rocm software",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 253,
+        "w": 228,
+        "h": 46
+       },
+       "eds": {
+        "x": 34,
+        "y": 253,
+        "w": 228,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:networking",
+       "role": "link",
+       "text": "networking",
+       "edsText": "networking",
+       "byPosition": false,
+       "origin": {
+        "x": 122,
+        "y": 253,
+        "w": 84,
+        "h": 22
+       },
+       "eds": {
+        "x": 122,
+        "y": 253,
+        "w": 84,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:full-stack",
+       "role": "link",
+       "text": "full-stack",
+       "edsText": "full-stack",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 277,
+        "w": 135,
+        "h": 46
+       },
+       "eds": {
+        "x": 34,
+        "y": 277,
+        "w": 135,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 2102,
+       "w": 308,
+       "h": 544
+      },
+      "eds": {
+       "x": 26,
+       "y": 2102,
+       "w": 308,
+       "h": 544
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 10,
+      "within": 10,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-ae4a5a14cd"
+     },
+     "eds": {
+      "path": "div.row.card-row > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:no vendor lock-in",
+       "role": "text",
+       "text": "no vendor lock-in",
+       "edsText": "no vendor lock-in",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:open by design",
+       "role": "heading",
+       "text": "open by design",
+       "edsText": "open by design",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 62,
+        "w": 240,
+        "h": 29
+       },
+       "eds": {
+        "x": 34,
+        "y": 62,
+        "w": 240,
+        "h": 29,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:build with more choice through , , leadi",
+       "role": "text",
+       "text": "build with more choice through , , leading frameworks, cloud",
+       "edsText": "build with more choice through , , leading frameworks, cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 107,
+        "w": 240,
+        "h": 312
+       },
+       "eds": {
+        "x": 34,
+        "y": 107,
+        "w": 240,
+        "h": 312,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:open software",
+       "role": "link",
+       "text": "open software",
+       "edsText": "open software",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 132,
+        "w": 108,
+        "h": 22
+       },
+       "eds": {
+        "x": 34,
+        "y": 132,
+        "w": 108,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:standards-based development",
+       "role": "link",
+       "text": "standards-based development",
+       "edsText": "standards-based development",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 132,
+        "w": 196,
+        "h": 46
+       },
+       "eds": {
+        "x": 34,
+        "y": 132,
+        "w": 196,
+        "h": 46,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:isvs",
+       "role": "link",
+       "text": "isvs",
+       "edsText": "isvs",
+       "byPosition": false,
+       "origin": {
+        "x": 86,
+        "y": 204,
+        "w": 30,
+        "h": 22
+       },
+       "eds": {
+        "x": 86,
+        "y": 204,
+        "w": 30,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 2672,
+       "w": 308,
+       "h": 471
+      },
+      "eds": {
+       "x": 26,
+       "y": 2672,
+       "w": 308,
+       "h": 471
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 6,
+      "within": 6,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-209c3e9368"
+     },
+     "eds": {
+      "path": "div.row.card-row > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:leadership performance and cost",
+       "role": "text",
+       "text": "leadership performance and cost",
+       "edsText": "leadership performance and cost",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 40
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 40,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:more ai for every watt – and every dolla",
+       "role": "heading",
+       "text": "more ai for every watt – and every dollar",
+       "edsText": "more ai for every watt – and every dollar",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 82,
+        "w": 240,
+        "h": 58
+       },
+       "eds": {
+        "x": 34,
+        "y": 82,
+        "w": 240,
+        "h": 58,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:amd instinct accelerators deliver indust",
+       "role": "text",
+       "text": "amd instinct accelerators deliver industry-leading performan",
+       "edsText": "amd instinct accelerators deliver industry-leading performan",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 156,
+        "w": 240,
+        "h": 216
+       },
+       "eds": {
+        "x": 34,
+        "y": 156,
+        "w": 240,
+        "h": 216,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 3169,
+       "w": 308,
+       "h": 424
+      },
+      "eds": {
+       "x": 26,
+       "y": 3169,
+       "w": 308,
+       "h": 424
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card",
+   "family": "ai-deploy-card",
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-dfe3107b44"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:cloud ai",
+       "role": "text",
+       "text": "cloud ai",
+       "edsText": "cloud ai",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:meet demand, maximize resources",
+       "role": "heading",
+       "text": "meet demand, maximize resources",
+       "edsText": "meet demand, maximize resources",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:choose amd-based virtual machines (vms) ",
+       "role": "text",
+       "text": "choose amd-based virtual machines (vms) to achieve performan",
+       "edsText": "choose amd-based virtual machines (vms) to achieve performan",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 308,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 308,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:cloud computing",
+       "role": "link",
+       "text": "cloud computing",
+       "edsText": "cloud computing",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 309,
+        "w": 199,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 309,
+        "w": 199,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-cloud",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 33,
+       "h": 26,
+       "absY": 4051,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-cloud#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 191,
+       "y": 330,
+       "w": 9,
+       "h": 14,
+       "absY": 4355,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4025,
+       "w": 308,
+       "h": 417
+      },
+      "eds": {
+       "x": 26,
+       "y": 4025,
+       "w": 308,
+       "h": 417
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-7b35f0127b"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:data center ai",
+       "role": "text",
+       "text": "data center ai",
+       "edsText": "data center ai",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:solve the biggest challenges",
+       "role": "heading",
+       "text": "solve the biggest challenges",
+       "edsText": "solve the biggest challenges",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:solve for existing tech debt, manage dat",
+       "role": "text",
+       "text": "solve for existing tech debt, manage data readiness, securit",
+       "edsText": "solve for existing tech debt, manage data readiness, securit",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 144
+       },
+       "eds": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 144,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 332,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 332,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:data center",
+       "role": "link",
+       "text": "data center",
+       "edsText": "data center",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 333,
+        "w": 164,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 333,
+        "w": 164,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-server",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 26,
+       "h": 26,
+       "absY": 4494,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-server#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 155,
+       "y": 354,
+       "w": 9,
+       "h": 14,
+       "absY": 4821,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4468,
+       "w": 308,
+       "h": 441
+      },
+      "eds": {
+       "x": 26,
+       "y": 4468,
+       "w": 308,
+       "h": 441
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-69baf3c949"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:regulated and sovereign ai",
+       "role": "text",
+       "text": "regulated and sovereign ai",
+       "edsText": "regulated and sovereign ai",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:build for resilience",
+       "role": "heading",
+       "text": "build for resilience",
+       "edsText": "build for resilience",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 29
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 29,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:build governed ai capabilities to suppor",
+       "role": "text",
+       "text": "build governed ai capabilities to support data control, ecos",
+       "edsText": "build governed ai capabilities to support data control, ecos",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 133,
+        "w": 240,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 133,
+        "w": 240,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 279,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 279,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:sovereign ai",
+       "role": "link",
+       "text": "sovereign ai",
+       "edsText": "sovereign ai",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 280,
+        "w": 166,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 280,
+        "w": 166,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-earth-europe",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 26,
+       "h": 26,
+       "absY": 4960,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-earth-europe#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 157,
+       "y": 301,
+       "w": 9,
+       "h": 14,
+       "absY": 5235,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 4934,
+       "w": 308,
+       "h": 388
+      },
+      "eds": {
+       "x": 26,
+       "y": 4934,
+       "w": 308,
+       "h": 388
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-d767387716"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:hybrid ai",
+       "role": "text",
+       "text": "hybrid ai",
+       "edsText": "hybrid ai",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:on-prem+cloud",
+       "role": "heading",
+       "text": "on-prem+cloud",
+       "edsText": "on-prem+cloud",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 29
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 29,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:flexible architectures that help organiz",
+       "role": "text",
+       "text": "flexible architectures that help organizations deploy ai acr",
+       "edsText": "flexible architectures that help organizations deploy ai acr",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 133,
+        "w": 240,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 133,
+        "w": 240,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-cloud-plus",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 33,
+       "h": 26,
+       "absY": 5374,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-cloud-plus#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 5348,
+       "w": 308,
+       "h": 305
+      },
+      "eds": {
+       "x": 26,
+       "y": 5348,
+       "w": 308,
+       "h": 305
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 4,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-c316bf6c5e"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:edge and embedded ai",
+       "role": "text",
+       "text": "edge and embedded ai",
+       "edsText": "edge and embedded ai",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:deliver performance at the edge",
+       "role": "heading",
+       "text": "deliver performance at the edge",
+       "edsText": "deliver performance at the edge",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 58,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:adaptive and embedded compute that bring",
+       "role": "text",
+       "text": "adaptive and embedded compute that brings ai closer to data,",
+       "edsText": "adaptive and embedded compute that brings ai closer to data,",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 72
+       },
+       "eds": {
+        "x": 34,
+        "y": 162,
+        "w": 240,
+        "h": 72,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 260,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 260,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row.btn-row--stack",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:ai edge",
+       "role": "link",
+       "text": "ai edge",
+       "edsText": "ai edge",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 261,
+        "w": 132,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 261,
+        "w": 132,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-user-robot",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 23,
+       "h": 26,
+       "absY": 5705,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-user-robot#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 123,
+       "y": 282,
+       "w": 9,
+       "h": 14,
+       "absY": 5960,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 5679,
+       "w": 308,
+       "h": 379
+      },
+      "eds": {
+       "x": 26,
+       "y": 5679,
+       "w": 308,
+       "h": 379
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 5,
+     "origin": {
+      "path": "div > div.container-parsys > div#container-66372aa451"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "text:ai pcs and workstations",
+       "role": "text",
+       "text": "ai pcs and workstations",
+       "edsText": "ai pcs and workstations",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 52,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:agent computers: delegate, don’t just op",
+       "role": "heading",
+       "text": "agent computers: delegate, don’t just operate",
+       "edsText": "agent computers: delegate, don’t just operate",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 86
+       },
+       "eds": {
+        "x": 34,
+        "y": 88,
+        "w": 240,
+        "h": 86,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:local ai experiences with responsive per",
+       "role": "text",
+       "text": "local ai experiences with responsive performance to support ",
+       "edsText": "local ai experiences with responsive performance to support ",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 190,
+        "w": 240,
+        "h": 144
+       },
+       "eds": {
+        "x": 34,
+        "y": 190,
+        "w": 240,
+        "h": 144,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 360,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 360,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row.btn-row--stack",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:business systems",
+       "role": "link",
+       "text": "business systems",
+       "edsText": "business systems",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 361,
+        "w": 201,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 361,
+        "w": 201,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-laptop",
+       "text": "",
+       "boxed": true,
+       "x": 34,
+       "y": 26,
+       "w": 33,
+       "h": 26,
+       "absY": 6110,
+       "hidden": false,
+       "fs": 26,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(0, 194, 222)",
+       "bg": "rgb(0, 194, 222)",
+       "position": "static",
+       "key": "box:span.icon.icon-laptop#1"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 193,
+       "y": 382,
+       "w": 9,
+       "h": 14,
+       "absY": 6466,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 6084,
+       "w": 308,
+       "h": 480
+      },
+      "eds": {
+       "x": 26,
+       "y": 6084,
+       "w": 308,
+       "h": 480
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 5,
+      "within": 5,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "#get-started .amd-row-gap .row > div > .container-parsys > .cmp-container=#get-started .feature-card",
+   "family": "ai-ebook-card",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.col-xl-5 > div.container-parsys > div#container-9f093f8775"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col.col-xl-5 > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:a practical guide for it leaders: modern",
+       "role": "image",
+       "text": "a practical guide for it leaders: modern infrastructure for ",
+       "edsText": "a practical guide for it leaders: modern infrastructure for ",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:free ebook download",
+       "role": "text",
+       "text": "free ebook download",
+       "edsText": "free ebook download",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 161,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 161,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:a practical guide for it leaders: modern",
+       "role": "heading",
+       "text": "a practical guide for it leaders: modern infrastructure for ",
+       "edsText": "a practical guide for it leaders: modern infrastructure for ",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 197,
+        "w": 240,
+        "h": 115
+       },
+       "eds": {
+        "x": 34,
+        "y": 197,
+        "w": 240,
+        "h": 115,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:modernize ai infrastructure with amd: bu",
+       "role": "text",
+       "text": "modernize ai infrastructure with amd: build open, scalable, ",
+       "edsText": "modernize ai infrastructure with amd: build open, scalable, ",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 328,
+        "w": 240,
+        "h": 168
+       },
+       "eds": {
+        "x": 34,
+        "y": 328,
+        "w": 240,
+        "h": 168,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 522,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 522,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:get guide",
+       "role": "link",
+       "text": "get guide",
+       "edsText": "get guide",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 523,
+        "w": 150,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 523,
+        "w": 150,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 141,
+       "y": 544,
+       "w": 9,
+       "h": 14,
+       "absY": 7557,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 7012,
+       "w": 308,
+       "h": 631
+      },
+      "eds": {
+       "x": 26,
+       "y": 7012,
+       "w": 308,
+       "h": 631
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.col-xl-5 > div.container-parsys > div#container-d78ad830ff"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.card-col.col-xl-5 > div.feature-card"
+     },
+     "rows": [
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135,
+        "sel": "picture",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "image:the ai ready enterprise",
+       "role": "image",
+       "text": "the ai ready enterprise",
+       "edsText": "the ai ready enterprise",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135
+       },
+       "eds": {
+        "x": 34,
+        "y": 26,
+        "w": 240,
+        "h": 135,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/0/400",
+        "eds": "16/0/400"
+       }
+      },
+      {
+       "key": "text:free ebook download",
+       "role": "text",
+       "text": "free ebook download",
+       "edsText": "free ebook download",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 161,
+        "w": 240,
+        "h": 20
+       },
+       "eds": {
+        "x": 34,
+        "y": 161,
+        "w": 240,
+        "h": 20,
+        "sel": "p.text-eyebrow",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/600",
+        "eds": "14/20/600"
+       }
+      },
+      {
+       "key": "heading:the ai ready enterprise",
+       "role": "heading",
+       "text": "the ai ready enterprise",
+       "edsText": "the ai ready enterprise",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 197,
+        "w": 240,
+        "h": 29
+       },
+       "eds": {
+        "x": 34,
+        "y": 197,
+        "w": 240,
+        "h": 29,
+        "sel": "h4",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "19/29/700",
+        "eds": "19/29/700"
+       }
+      },
+      {
+       "key": "text:learn how enterprises modernize it infra",
+       "role": "text",
+       "text": "learn how enterprises modernize it infrastructure for ai, ov",
+       "edsText": "learn how enterprises modernize it infrastructure for ai, ov",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 242,
+        "w": 240,
+        "h": 120
+       },
+       "eds": {
+        "x": 34,
+        "y": 242,
+        "w": 240,
+        "h": 120,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "box:div.button.btn#1",
+       "role": "box",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 34,
+        "y": 388,
+        "w": 240,
+        "h": 57
+       },
+       "eds": {
+        "x": 34,
+        "y": 388,
+        "w": 240,
+        "h": 57,
+        "sel": "div.btn-row",
+        "role": "box"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "link:get guide",
+       "role": "link",
+       "text": "get guide",
+       "edsText": "get guide",
+       "byPosition": false,
+       "origin": {
+        "x": 35,
+        "y": 389,
+        "w": 150,
+        "h": 55
+       },
+       "eds": {
+        "x": 35,
+        "y": 389,
+        "w": 150,
+        "h": 55,
+        "sel": "a.btn-teal-border",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/21/600",
+        "eds": "14/21/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 141,
+       "y": 410,
+       "w": 9,
+       "h": 14,
+       "absY": 8079,
+       "hidden": false,
+       "fs": 14,
+       "lh": 21,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": "rgb(255, 255, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 7670,
+       "w": 308,
+       "h": 497
+      },
+      "eds": {
+       "x": 26,
+       "y": 7670,
+       "w": 308,
+       "h": 497
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 7,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card",
+   "family": "ai-story-card",
+   "required": false,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.glide__slides > article.glide__slide > div.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.card-image-link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "a.story-card__media",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "amd >< openai",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 65,
+        "w": 254,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -64,
+       "dw": 0,
+       "dh": 131,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:meta and amd advancing ai infrastructure",
+       "role": "heading",
+       "text": "meta and amd advancing ai infrastructure through deep engine",
+       "edsText": "amd and openal: collaborating across every layer of the stac",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 96
+       },
+       "eds": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 72,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -24,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:amd and meta have built one of the indus",
+       "role": "text",
+       "text": "amd and meta have built one of the industry's deepest ai inf",
+       "edsText": "at advancing al, amd and openai demonstrated that their stra",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 276,
+        "w": 222,
+        "h": 140
+       },
+       "eds": {
+        "x": 17,
+        "y": 252,
+        "w": 222,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -24,
+       "dw": 0,
+       "dh": -40,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:learn more",
+       "role": "link",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 432,
+        "w": 222,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 432,
+        "w": 222,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.cmp-image__image",
+       "text": "amd >< meta",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 254,
+       "h": 153,
+       "absY": 8538,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(40, 153, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:amd >< meta"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.card-heading-link",
+       "text": "meta and amd advancing ai infrastructure through deep engine",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 218,
+       "h": 98,
+       "absY": 8708,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:meta and amd advancing ai infrastructure"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "amd and openal: collaborating across every layer of the stac",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 205,
+       "h": 70,
+       "absY": 8708,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:amd and openal: collaborating across eve"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 99,
+       "y": 437,
+       "w": 9,
+       "h": 14,
+       "absY": 8974,
+       "hidden": true,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": -220,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "eds": {
+       "x": -220,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "hidden": 5,
+      "missing": 2,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.glide__slides > article.glide__slide.glide__slide--active > div.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.card-image-link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "a.story-card__media",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "person using a laptop in a data center with server racks, bl",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 65,
+        "w": 254,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -64,
+       "dw": 0,
+       "dh": 131,
+       "off": true,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:amd and openal: collaborating across eve",
+       "role": "heading",
+       "text": "amd and openal: collaborating across every layer of the stac",
+       "edsText": "at&t achieves outstanding efficiency for ai training with am",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 72
+       },
+       "eds": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 72,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:at advancing al, amd and openai demonstr",
+       "role": "text",
+       "text": "at advancing al, amd and openai demonstrated that their stra",
+       "edsText": "at&t trains telecom ai on amd instinct™ mi355x gpus, running",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 252,
+        "w": 222,
+        "h": 100
+       },
+       "eds": {
+        "x": 17,
+        "y": 252,
+        "w": 222,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.cmp-image__image",
+       "text": "amd >< openai",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 254,
+       "h": 153,
+       "absY": 8538,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(40, 153, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:amd >< openai"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.card-heading-link",
+       "text": "amd and openal: collaborating across every layer of the stac",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 205,
+       "h": 74,
+       "absY": 8708,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:amd and openal: collaborating across eve"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.card-link",
+       "text": "learn more",
+       "boxed": false,
+       "x": 17,
+       "y": 432,
+       "w": 222,
+       "h": 24,
+       "absY": 8969,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:learn more"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "at&t achieves outstanding efficiency for ai training with am",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 213,
+       "h": 70,
+       "absY": 8708,
+       "hidden": false,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:at&t achieves outstanding efficiency for"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.story-card__link",
+       "text": "view case study",
+       "boxed": false,
+       "x": 17,
+       "y": 432,
+       "w": 222,
+       "h": 24,
+       "absY": 8969,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:view case study"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 131,
+       "y": 437,
+       "w": 9,
+       "h": 14,
+       "absY": 8974,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 50,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "eds": {
+       "x": 50,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 3,
+      "off": 1,
+      "hidden": 0,
+      "missing": 3,
+      "extra": 3,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.teaser.teaser-light > div.cmp-teaser.cursor-pointer > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.glide__slides > article.glide__slide > div.story-card"
+     },
+     "rows": [
+      {
+       "key": "link:a.card-image-link#1",
+       "role": "link",
+       "text": "",
+       "edsText": "",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "a.story-card__media",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "image:picture#1",
+       "role": "image",
+       "text": "",
+       "edsText": "healthcare professional shows tablet to elderly woman with c",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 65,
+        "w": 254,
+        "h": 22
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 254,
+        "h": 153,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": -64,
+       "dw": 0,
+       "dh": 131,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:at&t achieves outstanding efficiency for",
+       "role": "heading",
+       "text": "at&t achieves outstanding efficiency for ai training with am",
+       "edsText": "cisco and amd advance ai-driven healthcare",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 72
+       },
+       "eds": {
+        "x": 17,
+        "y": 170,
+        "w": 222,
+        "h": 48,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -24,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:at&t trains telecom ai on amd instinct™ ",
+       "role": "text",
+       "text": "at&t trains telecom ai on amd instinct™ mi355x gpus, running",
+       "edsText": "healthcare systems modernize it infrastructure for ai-ready,",
+       "byPosition": true,
+       "origin": {
+        "x": 17,
+        "y": 252,
+        "w": 222,
+        "h": 170
+       },
+       "eds": {
+        "x": 17,
+        "y": 228,
+        "w": 222,
+        "h": 100,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": -24,
+       "dw": 0,
+       "dh": -70,
+       "off": true,
+       "hidden": true,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:view case study",
+       "role": "link",
+       "text": "view case study",
+       "edsText": "view case study",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 432,
+        "w": 222,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 432,
+        "w": 222,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": true,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img.cmp-image__image",
+       "text": "person using a laptop in a data center with server racks, bl",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 254,
+       "h": 153,
+       "absY": 8538,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "400",
+       "color": "rgb(40, 153, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:person using a laptop in a data center w"
+      },
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a.card-heading-link",
+       "text": "at&t achieves outstanding efficiency for ai training with am",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 213,
+       "h": 74,
+       "absY": 8708,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:at&t achieves outstanding efficiency for"
+      }
+     ],
+     "extra": [
+      {
+       "role": "link",
+       "tag": "a",
+       "sel": "a",
+       "text": "cisco and amd advance ai-driven healthcare",
+       "boxed": false,
+       "x": 17,
+       "y": 171,
+       "w": 209,
+       "h": 46,
+       "absY": 8708,
+       "hidden": true,
+       "fs": 16,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "link:cisco and amd advance ai-driven healthca"
+      },
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 131,
+       "y": 437,
+       "w": 9,
+       "h": 14,
+       "absY": 8974,
+       "hidden": true,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 320,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "eds": {
+       "x": 320,
+       "y": 8537,
+       "w": 256,
+       "h": 483
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 7,
+      "within": 0,
+      "off": 3,
+      "hidden": 5,
+      "missing": 2,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".row-cols-lg-4 article.card=.res-row .res-card",
+   "family": "ai-resource-card",
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.teaser.teaser-light > div#teaser-86f32c8064 > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.res-col > article.story-card.res-card"
+     },
+     "rows": [
+      {
+       "key": "heading:developer central",
+       "role": "heading",
+       "text": "developer central",
+       "edsText": "developer central",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:developer central",
+       "role": "link",
+       "text": "developer central",
+       "edsText": "developer central",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 18,
+        "w": 140,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 18,
+        "w": 140,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:access development platforms, sdks, libr",
+       "role": "text",
+       "text": "access development platforms, sdks, libraries, tools, framew",
+       "edsText": "access development platforms, sdks, libraries, tools, framew",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60
+       },
+       "eds": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:learn more",
+       "role": "link",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 99,
+       "y": 132,
+       "w": 9,
+       "h": 14,
+       "absY": 9634,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 9502,
+       "w": 308,
+       "h": 178
+      },
+      "eds": {
+       "x": 26,
+       "y": 9502,
+       "w": 308,
+       "h": 178
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.teaser.teaser-light > div#teaser-b2a16e3bc0 > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.res-col > article.story-card.res-card"
+     },
+     "rows": [
+      {
+       "key": "heading:ai developer program",
+       "role": "heading",
+       "text": "ai developer program",
+       "edsText": "ai developer program",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:ai developer program",
+       "role": "link",
+       "text": "ai developer program",
+       "edsText": "ai developer program",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 18,
+        "w": 170,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 18,
+        "w": 170,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:access cloud credits, premium training, ",
+       "role": "text",
+       "text": "access cloud credits, premium training, and a community of d",
+       "edsText": "access cloud credits, premium training, and a community of d",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60
+       },
+       "eds": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:learn more",
+       "role": "link",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 99,
+       "y": 132,
+       "w": 9,
+       "h": 14,
+       "absY": 9868,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 9736,
+       "w": 308,
+       "h": 178
+      },
+      "eds": {
+       "x": 26,
+       "y": 9736,
+       "w": 308,
+       "h": 178
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.teaser.teaser-light > div#teaser-9a5776809b > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.res-col > article.story-card.res-card"
+     },
+     "rows": [
+      {
+       "key": "heading:amd silo ai",
+       "role": "heading",
+       "text": "amd silo ai",
+       "edsText": "amd silo ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:amd silo ai",
+       "role": "link",
+       "text": "amd silo ai",
+       "edsText": "amd silo ai",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 18,
+        "w": 88,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 18,
+        "w": 88,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:see how amd helps customers develop and ",
+       "role": "text",
+       "text": "see how amd helps customers develop and deploy advanced ai s",
+       "edsText": "see how amd helps customers develop and deploy advanced ai s",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60
+       },
+       "eds": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 60,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:learn more",
+       "role": "link",
+       "text": "learn more",
+       "edsText": "learn more",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 127,
+        "w": 274,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 99,
+       "y": 132,
+       "w": 9,
+       "h": 14,
+       "absY": 10102,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 9970,
+       "w": 308,
+       "h": 178
+      },
+      "eds": {
+       "x": 26,
+       "y": 9970,
+       "w": 308,
+       "h": 178
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.teaser.teaser-light > div#teaser-ae3553fd85 > article.card.has-link"
+     },
+     "eds": {
+      "path": "div.row.row--center > div.res-col > article.story-card.res-card"
+     },
+     "rows": [
+      {
+       "key": "heading:latest blogs",
+       "role": "heading",
+       "text": "latest blogs",
+       "edsText": "latest blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 17,
+        "w": 274,
+        "h": 24,
+        "sel": "h3.story-card__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "link:latest blogs",
+       "role": "link",
+       "text": "latest blogs",
+       "edsText": "latest blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 18,
+        "w": 93,
+        "h": 26
+       },
+       "eds": {
+        "x": 17,
+        "y": 18,
+        "w": 93,
+        "h": 22,
+        "sel": "a",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": -4,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/600",
+        "eds": "16/24/600"
+       }
+      },
+      {
+       "key": "text:browse the latest in thought leadership ",
+       "role": "text",
+       "text": "browse the latest in thought leadership and technical expert",
+       "edsText": "browse the latest in thought leadership and technical expert",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 40
+       },
+       "eds": {
+        "x": 17,
+        "y": 51,
+        "w": 274,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/20/400",
+        "eds": "14/20/400"
+       }
+      },
+      {
+       "key": "link:view blogs",
+       "role": "link",
+       "text": "view blogs",
+       "edsText": "view blogs",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 107,
+        "w": 274,
+        "h": 24
+       },
+       "eds": {
+        "x": 17,
+        "y": 107,
+        "w": 274,
+        "h": 24,
+        "sel": "a.story-card__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/24/600",
+        "eds": "14/24/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "box",
+       "tag": "span",
+       "sel": "span.icon.icon-angle-right",
+       "text": "",
+       "boxed": true,
+       "x": 93,
+       "y": 112,
+       "w": 9,
+       "h": 14,
+       "absY": 10316,
+       "hidden": false,
+       "fs": 14,
+       "lh": 24,
+       "fw": "600",
+       "color": "rgb(40, 153, 255)",
+       "bg": "rgb(40, 153, 255)",
+       "position": "static",
+       "key": "box:span.icon.icon-angle-right#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 26,
+       "y": 10204,
+       "w": 308,
+       "h": 158
+      },
+      "eds": {
+       "x": 26,
+       "y": 10204,
+       "w": 308,
+       "h": 158
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 18,
+  "within": 80,
+  "off": 7,
+  "hidden": 10,
+  "missing": 7,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

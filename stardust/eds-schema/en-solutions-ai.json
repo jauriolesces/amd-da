@@ -1,0 +1,815 @@
+{
+ "source": "file:///workspace/55a26b6d/stardust/prototypes/en-solutions-ai-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "ai-hero",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "AI Solutions"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "Confidently Build Your AI Business Outcomes"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "AI Solutions Start with AMD"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "AI is reshaping every business function. AMD helps you move from ambition to outcomes with a trusted, open, and flexible compute foundation built for real-world AI."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "LI.breadcrumb__item",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "The Challenge Ahead"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "AI Is Essential."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "The Path Is Complex."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "AI expectations are rising fast \u2013 and the pressure is specific: commit to an AI strategy that is ambitious, credible, and future-ready, while managing unknown costs, governance requirements, sustainability limits, and infrastructure maturity gaps. As AI agents take on more autonomous roles across your business, your infrastructure must handle concurrent, multi-model workloads at speed without spiraling budgets. AMD helps leaders solve the key challenges to AI adoption and optimization."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Will this platform scale as AI evolves?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "How do we avoid lock-in?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Can we manage cost, power, and complexity?"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "How do we move from pilots to production?"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.col",
+     "count": 2,
+     "unit": {
+      "headings": 2,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 8
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Why AMD"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Build AI That Performs at Scale"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "\u2013 Without the Trade-Offs"
+    },
+    {
+     "role": "eyebrow",
+     "order": 3,
+     "text": "Broadest Portfolio \u2013 Agentic AI Ready"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Run Every AI Workload on the Right Engine"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Run AI on the right engine with server CPUs, GPUs, processors, , , , and solutions. AMD is optimized for efficient inference scaling, agentic workflow framing, and real-world deployment \u2013 the workloads enterprises actually run at scale, not just frontier model training."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "AMD EPYC",
+     "href": "/en/products/processors/server/epyc/ai.html"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "AMD Instinct",
+     "href": "/en/products/accelerators/instinct.html"
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "AMD RyzenAI",
+     "href": "/en/products/processors/business-systems/ryzen-ai.html"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "adaptive computing",
+     "href": "/en/products/adaptive-socs-and-fpgas/soc.html"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "networking",
+     "href": "/en/solutions/data-center/networking.html"
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "ROCm software",
+     "href": "/en/developer/resources/rocm-hub.html"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "full-stack",
+     "href": "/en/solutions/ai.html"
+    },
+    {
+     "role": "eyebrow",
+     "order": 13,
+     "text": "No Vendor Lock-In"
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "Open by Design"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Build with more choice through , , leading frameworks, cloud providers, OEMs, , and ecosystem partners. Avoid the cost and complexity of proprietary-only stacks\u2014AMD is built on open standards so your infrastructure stays adaptable as AI evolves. An ecosystem that evolves with you, not around you."
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "open software",
+     "href": "/en/products/software/rocm.html"
+    },
+    {
+     "role": "cta",
+     "order": 17,
+     "text": "standards-based development",
+     "href": "/en/developer.html"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "ISVs",
+     "href": "/en/ecosystem/isv.html"
+    },
+    {
+     "role": "eyebrow",
+     "order": 19,
+     "text": "Leadership Performance and Cost"
+    },
+    {
+     "role": "heading",
+     "order": 20,
+     "text": "More AI for Every Watt \u2013 and Every Dollar"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "AMD Instinct accelerators deliver industry-leading performance-per-watt, giving you more tokens per dollar and a lower TCO across your AI infrastructure. Scale AI without hitting power or budget walls\u2014high performance with low environmental impact."
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 11,
+   "repeats": [
+    {
+     "unitSelector": "DIV.row",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.card-col",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 7,
+      "imgs": 0,
+      "textRuns": 10
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Deployment Options"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Powering AI"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Everywhere"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "From cloud to data center to edge and AI PCs, AMD helps you build AI where it makes the most sense for your business."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 5,
+     "text": "Cloud AI"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Meet Demand, Maximize Resources"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Choose AMD-based virtual machines (VMs) to achieve performance and OPEX advantages in your preferred cloud."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Cloud Computing",
+     "href": "/en/solutions/data-center/cloud-computing.html"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 10,
+     "text": "Data Center AI"
+    },
+    {
+     "role": "heading",
+     "order": 11,
+     "text": "Solve the Biggest Challenges"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Solve for existing tech debt, manage data readiness, security, and compliance, and find the right-sized solution for your specific data center needs."
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Data Center",
+     "href": "/en/solutions/data-center.html"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 15,
+     "text": "Regulated and Sovereign AI"
+    },
+    {
+     "role": "heading",
+     "order": 16,
+     "text": "Build for Resilience"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Build governed AI capabilities to support data control, ecosystem resilience, governance, resilience, and jurisdictional requirements."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "Sovereign AI",
+     "href": "/en/solutions/ai/sovereign-ai.html"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 20,
+     "text": "Hybrid AI"
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "On-Prem+Cloud"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Flexible architectures that help organizations deploy AI across on-premises, cloud, and hybrid environments while preserving portability and control."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 24,
+     "text": "Edge and Embedded AI"
+    },
+    {
+     "role": "heading",
+     "order": 25,
+     "text": "Deliver Performance at the Edge"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Adaptive and embedded compute that brings AI closer to data, decisions, and devices."
+    },
+    {
+     "role": "cta",
+     "order": 27,
+     "text": "AI Edge",
+     "href": "/en/products/adaptive-socs-and-fpgas/versal/ai-edge-series.html"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "abstract image"
+    },
+    {
+     "role": "eyebrow",
+     "order": 29,
+     "text": "AI PCs and Workstations"
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "Agent Computers: Delegate, Don\u2019t Just Operate"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Local AI experiences with responsive performance to support the on-device agentic AI tasks your workforce needs \u2013 without sending sensitive data to the cloud."
+    },
+    {
+     "role": "cta",
+     "order": 32,
+     "text": "Business Systems",
+     "href": "/en/products/processors/business-systems.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 21,
+   "repeats": [
+    {
+     "unitSelector": "DIV.row",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.card-col",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 5
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Get Started"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Stay Ready as"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "AI Evolves"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "AI will keep changing. AMD helps you stay ready with open, flexible, efficient infrastructure designed to evolve with new models, workloads, and business needs."
+    },
+    {
+     "role": "eyebrow",
+     "order": 4,
+     "text": "Free eBook Download"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "A Practical Guide for IT Leaders: Modern Infrastructure for the AI Era"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Modernize AI infrastructure with AMD: build open, scalable, energy-efficient platforms that accelerate business outcomes from data center to edge. Learn more in this eBook for IT leaders."
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Get Guide",
+     "href": "/en/solutions/data-center/insights/practical-guide-for-it-leaders-modern-infrastructure-ai.html"
+    },
+    {
+     "role": "eyebrow",
+     "order": 8,
+     "text": "Free Ebook Download"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "The AI Ready Enterprise"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Learn how enterprises modernize IT infrastructure for AI, overcome adoption obstacles, and build scalable, efficient foundations with AMD."
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Get Guide",
+     "href": "/en/solutions/data-center/insights/amd-building-ai-ready-enterprise-ebook.html"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 9,
+   "repeats": [
+    {
+     "unitSelector": "DIV.row",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.card-col",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 4
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Customer Success Stories"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "You\u2019re Not Advancing"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "AI Alone"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "See How AMD Helps Customers Move Forward"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Meta and AMD Advancing AI Infrastructure Through Deep Engineering Collaboration",
+     "href": "https://newsroom.amd.com/news/meta-ai-infrastructure-update"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "AMD and Meta have built one of the industry's deepest AI infrastructure engineering partnerships, collaborating across silicon, systems, networking, software and open AI infrastructure."
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Learn More",
+     "href": "https://newsroom.amd.com/news/meta-ai-infrastructure-update"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "AMD and OpenAl: Collaborating Across Every Layer of the Stack",
+     "href": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "At Advancing Al, AMD and OpenAI demonstrated that their strategic partnership is advancing from roadmap alignment to technical execution."
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Learn More",
+     "href": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "AT&T Achieves Outstanding Efficiency for AI Training with AMD",
+     "href": "/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "AT&T trains telecom AI on AMD Instinct\u2122 MI355X GPUs, running a full model on a single GPU to power inference for millions of customers."
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "View Case Study",
+     "href": "/en/resources/case-studies/att-achieves-94-efficiency-for-ai-training-with-amd.html"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Cisco and AMD Advance AI-Driven Healthcare",
+     "href": "/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Healthcare systems modernize IT infrastructure for AI-ready, digitally resilient operations with Cisco servers advanced by AMD EPYC\u2122 Server CPUs."
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "View Case Study",
+     "href": "/en/resources/case-studies/cisco-and-amd-advance-ai-driven-healthcare.html"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Hitachi Modernizes Global Employee Computing with AMD PRO",
+     "href": "/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Hitachi projects significant cost savings and scales its global Device-as-a-Service infrastructure using AMD Ryzen\u2122 PRO processors."
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "View Case Study",
+     "href": "/en/resources/case-studies/hitachi-modernizes-global-employee-computing-with-amd-pro.html"
+    },
+    {
+     "role": "cta",
+     "order": 19,
+     "text": "TensorWave: Reliable, Resilient, Cost-Optimized AI Cloud",
+     "href": "/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "TensorWave built an AMD Instinct\u2122 GPU cloud delivering reliable, resilient AI infrastructure with up to 2x performance and 40\u201360% cost savings vs. alternatives."
+    },
+    {
+     "role": "cta",
+     "order": 21,
+     "text": "View Case Study",
+     "href": "/en/resources/case-studies/tensorwave-reliable-resilient-cost-optimized-ai-cloud.html"
+    },
+    {
+     "role": "cta",
+     "order": 22,
+     "text": "See More Stories",
+     "href": "/en/resources/case-studies.html#sortCriteria=%40amd_release_date%20descending"
+    }
+   ],
+   "imgCount": 8,
+   "editableTexts": 15,
+   "repeats": [
+    {
+     "unitSelector": "ARTICLE.glide__slide",
+     "count": 6,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "parallax",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Resources"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Explore AMD Tools and Expertise for"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Your AI Journey"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Developer Central",
+     "href": "/en/developer.html"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Access development platforms, SDKs, libraries, tools, frameworks, technical docs, and more."
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Learn More",
+     "href": "/en/developer.html"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "AI Developer Program",
+     "href": "https://developer.amd.com/ai-developer-program/"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Access cloud credits, premium training, and a community of developers building the future of AI on AMD hardware."
+    },
+    {
+     "role": "cta",
+     "order": 8,
+     "text": "Learn More",
+     "href": "https://developer.amd.com/ai-developer-program/"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "AMD Silo AI",
+     "href": "/en/solutions/ai/silo-ai.html"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "See how AMD helps customers develop and deploy advanced AI solutions for leadership compute platforms."
+    },
+    {
+     "role": "cta",
+     "order": 11,
+     "text": "Learn More",
+     "href": "/en/solutions/ai/silo-ai.html"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Latest Blogs",
+     "href": "/en/search/blogs.html#sortCriteria=%40amd_release_date%20descending"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Browse the latest in thought leadership and technical expertise from AMD."
+    },
+    {
+     "role": "cta",
+     "order": 14,
+     "text": "View Blogs",
+     "href": "/en/search/blogs.html#sortCriteria=%40amd_release_date%20descending"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 10,
+   "repeats": [
+    {
+     "unitSelector": "DIV.row",
+     "count": 2,
+     "unit": {
+      "headings": 2,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.res-col",
+     "count": 4,
+     "unit": {
+      "headings": 1,
+      "ctas": 2,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ],
+ "note": "footer menu sections (chrome, delivered by the frozen footer block) dropped from the page schema"
+}

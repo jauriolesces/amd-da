@@ -1,0 +1,1404 @@
+{
+ "url": "http://localhost:8791/en-html-proposed.html",
+ "at": "2026-11-16T23:31:43.702Z",
+ "width": 1440,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 5327,
+ "pageW": 1440,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 10,
+  "offPage": 18,
+  "textNodes": 123,
+  "controls": 110,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 32,
+   "path": "article.port-card > div.port-card__body > div > h3.port-card__title",
+   "text": "amd silo ai",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 1384,
+    "t": 3156,
+    "r": 1472,
+    "b": 3178,
+    "w": 88,
+    "h": 22
+   },
+   "clip": {
+    "l": 1368,
+    "t": 2970,
+    "r": 1670,
+    "b": 3432,
+    "w": 302,
+    "h": 462
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 202,
+   "path": "article.port-card > div.port-card__body > div > p.port-card__text",
+   "text": "transform ai potential into real-world business results with",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 1384,
+    "t": 3189,
+    "r": 1630,
+    "b": 3208,
+    "w": 246,
+    "h": 19
+   },
+   "clip": {
+    "l": 1368,
+    "t": 2970,
+    "r": 1670,
+    "b": 3432,
+    "w": 302,
+    "h": 462
+   },
+   "lines": 4
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "silo ai",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 1384,
+    "t": 3381,
+    "r": 1654,
+    "b": 3405,
+    "w": 270,
+    "h": 24
+   },
+   "clip": {
+    "l": 1368,
+    "t": 2970,
+    "r": 1670,
+    "b": 3432,
+    "w": 302,
+    "h": 462
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "silo ai",
+   "clipper": "article.port-card",
+   "rect": {
+    "l": 1384,
+    "t": 3383,
+    "r": 1425,
+    "b": 3402,
+    "w": 41,
+    "h": 19
+   },
+   "clip": {
+    "l": 1368,
+    "t": 2970,
+    "r": 1670,
+    "b": 3432,
+    "w": 302,
+    "h": 462
+   },
+   "lines": 1
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "ul.glide__slides > li.news-slide > article.news-card > a.news-card__stretch",
+   "text": "amd advances the instinct mi400 series for ai",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "li.news-slide > article.news-card > div.news-card__media > a",
+   "text": "amd advances the instinct mi400 series for ai - opens in a n",
+   "clipper": "div.news-card__media",
+   "rect": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4329,
+    "w": 306,
+    "h": 172
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4329,
+    "w": 306,
+    "h": 172
+   }
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 1377,
+    "t": 4346,
+    "r": 1635,
+    "b": 4392,
+    "w": 258,
+    "h": 46
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 195,
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 1377,
+    "t": 4346,
+    "r": 1635,
+    "b": 4368,
+    "w": 258,
+    "h": 22
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 207,
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__text",
+   "text": "amd shares leadership measured inference performance for mi4",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 1377,
+    "t": 4403,
+    "r": 1598,
+    "b": 4422,
+    "w": 221,
+    "h": 19
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   },
+   "lines": 4
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 65,
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__date",
+   "text": "november 12, 2026",
+   "clipper": "article.news-card",
+   "rect": {
+    "l": 1377,
+    "t": 4493,
+    "r": 1505,
+    "b": 4512,
+    "w": 128,
+    "h": 19
+   },
+   "clip": {
+    "l": 1361,
+    "t": 4157,
+    "r": 1667,
+    "b": 4539,
+    "w": 306,
+    "h": 382
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 228,
+   "y": 29,
+   "w": 66,
+   "h": 22
+  },
+  {
+   "x": 351,
+   "y": 29,
+   "w": 69,
+   "h": 22
+  },
+  {
+   "x": 476,
+   "y": 29,
+   "w": 157,
+   "h": 22
+  },
+  {
+   "x": 688,
+   "y": 29,
+   "w": 38,
+   "h": 22
+  },
+  {
+   "x": 1229,
+   "y": 23,
+   "w": 16,
+   "h": 17
+  },
+  {
+   "x": 90,
+   "y": 190,
+   "w": 571,
+   "h": 68
+  },
+  {
+   "x": 90,
+   "y": 246,
+   "w": 311,
+   "h": 68
+  },
+  {
+   "x": 90,
+   "y": 326,
+   "w": 418,
+   "h": 27
+  },
+  {
+   "x": 125,
+   "y": 399,
+   "w": 163,
+   "h": 22
+  },
+  {
+   "x": 107,
+   "y": 804,
+   "w": 349,
+   "h": 23
+  },
+  {
+   "x": 107,
+   "y": 846,
+   "w": 324,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 866,
+   "w": 336,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 886,
+   "w": 371,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 906,
+   "w": 156,
+   "h": 19
+  },
+  {
+   "x": 108,
+   "y": 950,
+   "w": 149,
+   "h": 22
+  },
+  {
+   "x": 530,
+   "y": 804,
+   "w": 295,
+   "h": 23
+  },
+  {
+   "x": 530,
+   "y": 828,
+   "w": 90,
+   "h": 23
+  },
+  {
+   "x": 530,
+   "y": 870,
+   "w": 364,
+   "h": 19
+  },
+  {
+   "x": 530,
+   "y": 890,
+   "w": 348,
+   "h": 19
+  },
+  {
+   "x": 530,
+   "y": 910,
+   "w": 136,
+   "h": 19
+  },
+  {
+   "x": 531,
+   "y": 950,
+   "w": 149,
+   "h": 22
+  },
+  {
+   "x": 954,
+   "y": 804,
+   "w": 336,
+   "h": 23
+  },
+  {
+   "x": 954,
+   "y": 828,
+   "w": 138,
+   "h": 23
+  },
+  {
+   "x": 954,
+   "y": 870,
+   "w": 375,
+   "h": 19
+  },
+  {
+   "x": 954,
+   "y": 890,
+   "w": 340,
+   "h": 19
+  },
+  {
+   "x": 954,
+   "y": 910,
+   "w": 132,
+   "h": 19
+  },
+  {
+   "x": 955,
+   "y": 950,
+   "w": 149,
+   "h": 22
+  },
+  {
+   "x": 672,
+   "y": 1221,
+   "w": 96,
+   "h": 17
+  },
+  {
+   "x": 613,
+   "y": 1252,
+   "w": 214,
+   "h": 60
+  },
+  {
+   "x": 363,
+   "y": 1327,
+   "w": 714,
+   "h": 27
+  },
+  {
+   "x": 402,
+   "y": 1358,
+   "w": 636,
+   "h": 27
+  },
+  {
+   "x": 124,
+   "y": 1460,
+   "w": 197,
+   "h": 32
+  },
+  {
+   "x": 124,
+   "y": 1493,
+   "w": 157,
+   "h": 32
+  },
+  {
+   "x": 124,
+   "y": 1543,
+   "w": 298,
+   "h": 22
+  },
+  {
+   "x": 124,
+   "y": 1567,
+   "w": 298,
+   "h": 22
+  },
+  {
+   "x": 124,
+   "y": 1591,
+   "w": 324,
+   "h": 22
+  },
+  {
+   "x": 124,
+   "y": 1615,
+   "w": 107,
+   "h": 22
+  },
+  {
+   "x": 555,
+   "y": 1460,
+   "w": 288,
+   "h": 32
+  },
+  {
+   "x": 555,
+   "y": 1510,
+   "w": 310,
+   "h": 22
+  },
+  {
+   "x": 555,
+   "y": 1534,
+   "w": 326,
+   "h": 22
+  },
+  {
+   "x": 555,
+   "y": 1558,
+   "w": 295,
+   "h": 22
+  },
+  {
+   "x": 555,
+   "y": 1582,
+   "w": 160,
+   "h": 22
+  },
+  {
+   "x": 987,
+   "y": 1460,
+   "w": 200,
+   "h": 32
+  },
+  {
+   "x": 987,
+   "y": 1493,
+   "w": 141,
+   "h": 32
+  },
+  {
+   "x": 987,
+   "y": 1543,
+   "w": 263,
+   "h": 22
+  },
+  {
+   "x": 987,
+   "y": 1567,
+   "w": 293,
+   "h": 22
+  },
+  {
+   "x": 987,
+   "y": 1591,
+   "w": 257,
+   "h": 22
+  },
+  {
+   "x": 987,
+   "y": 1615,
+   "w": 274,
+   "h": 22
+  },
+  {
+   "x": 987,
+   "y": 1639,
+   "w": 203,
+   "h": 22
+  },
+  {
+   "x": 633,
+   "y": 1785,
+   "w": 154,
+   "h": 22
+  },
+  {
+   "x": 566,
+   "y": 1997,
+   "w": 307,
+   "h": 17
+  },
+  {
+   "x": 409,
+   "y": 2028,
+   "w": 621,
+   "h": 60
+  },
+  {
+   "x": 448,
+   "y": 2105,
+   "w": 544,
+   "h": 27
+  },
+  {
+   "x": 420,
+   "y": 2136,
+   "w": 599,
+   "h": 27
+  },
+  {
+   "x": 687,
+   "y": 2549,
+   "w": 66,
+   "h": 22
+  },
+  {
+   "x": 674,
+   "y": 2762,
+   "w": 93,
+   "h": 17
+  },
+  {
+   "x": 504,
+   "y": 2798,
+   "w": 432,
+   "h": 44
+  },
+  {
+   "x": 402,
+   "y": 2862,
+   "w": 636,
+   "h": 27
+  },
+  {
+   "x": 114,
+   "y": 3156,
+   "w": 112,
+   "h": 22
+  },
+  {
+   "x": 114,
+   "y": 3189,
+   "w": 255,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3209,
+   "w": 256,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3229,
+   "w": 242,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3249,
+   "w": 167,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3281,
+   "w": 101,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3315,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3349,
+   "w": 166,
+   "h": 19
+  },
+  {
+   "x": 114,
+   "y": 3383,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3156,
+   "w": 57,
+   "h": 22
+  },
+  {
+   "x": 432,
+   "y": 3189,
+   "w": 262,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3209,
+   "w": 238,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3229,
+   "w": 252,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3249,
+   "w": 201,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3349,
+   "w": 165,
+   "h": 19
+  },
+  {
+   "x": 432,
+   "y": 3383,
+   "w": 141,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3156,
+   "w": 47,
+   "h": 22
+  },
+  {
+   "x": 749,
+   "y": 3189,
+   "w": 243,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3209,
+   "w": 236,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3229,
+   "w": 239,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3249,
+   "w": 269,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3349,
+   "w": 96,
+   "h": 19
+  },
+  {
+   "x": 749,
+   "y": 3383,
+   "w": 134,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3156,
+   "w": 175,
+   "h": 22
+  },
+  {
+   "x": 1067,
+   "y": 3189,
+   "w": 223,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3209,
+   "w": 258,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3229,
+   "w": 257,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3249,
+   "w": 106,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3349,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 1067,
+   "y": 3383,
+   "w": 164,
+   "h": 19
+  },
+  {
+   "x": 1384,
+   "y": 3156,
+   "w": 88,
+   "h": 22
+  },
+  {
+   "x": 1384,
+   "y": 3189,
+   "w": 246,
+   "h": 19
+  },
+  {
+   "x": 1384,
+   "y": 3209,
+   "w": 247,
+   "h": 19
+  },
+  {
+   "x": 1384,
+   "y": 3229,
+   "w": 258,
+   "h": 19
+  },
+  {
+   "x": 1384,
+   "y": 3249,
+   "w": 104,
+   "h": 19
+  },
+  {
+   "x": 1384,
+   "y": 3383,
+   "w": 41,
+   "h": 19
+  },
+  {
+   "x": 737,
+   "y": 3652,
+   "w": 229,
+   "h": 17
+  },
+  {
+   "x": 737,
+   "y": 3688,
+   "w": 262,
+   "h": 44
+  },
+  {
+   "x": 737,
+   "y": 3752,
+   "w": 463,
+   "h": 27
+  },
+  {
+   "x": 737,
+   "y": 3783,
+   "w": 505,
+   "h": 27
+  },
+  {
+   "x": 737,
+   "y": 3814,
+   "w": 239,
+   "h": 27
+  },
+  {
+   "x": 773,
+   "y": 3888,
+   "w": 202,
+   "h": 22
+  },
+  {
+   "x": 90,
+   "y": 4093,
+   "w": 171,
+   "h": 38
+  },
+  {
+   "x": 1245,
+   "y": 4096,
+   "w": 84,
+   "h": 22
+  },
+  {
+   "x": 107,
+   "y": 4346,
+   "w": 266,
+   "h": 22
+  },
+  {
+   "x": 107,
+   "y": 4370,
+   "w": 146,
+   "h": 22
+  },
+  {
+   "x": 107,
+   "y": 4403,
+   "w": 213,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 4423,
+   "w": 262,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 4443,
+   "w": 265,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 4463,
+   "w": 139,
+   "h": 19
+  },
+  {
+   "x": 107,
+   "y": 4493,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 425,
+   "y": 4346,
+   "w": 227,
+   "h": 22
+  },
+  {
+   "x": 425,
+   "y": 4370,
+   "w": 219,
+   "h": 22
+  },
+  {
+   "x": 425,
+   "y": 4403,
+   "w": 268,
+   "h": 19
+  },
+  {
+   "x": 425,
+   "y": 4423,
+   "w": 230,
+   "h": 19
+  },
+  {
+   "x": 425,
+   "y": 4443,
+   "w": 268,
+   "h": 19
+  },
+  {
+   "x": 425,
+   "y": 4463,
+   "w": 109,
+   "h": 19
+  },
+  {
+   "x": 425,
+   "y": 4493,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 742,
+   "y": 4346,
+   "w": 233,
+   "h": 22
+  },
+  {
+   "x": 742,
+   "y": 4370,
+   "w": 86,
+   "h": 22
+  },
+  {
+   "x": 742,
+   "y": 4403,
+   "w": 251,
+   "h": 19
+  },
+  {
+   "x": 742,
+   "y": 4423,
+   "w": 268,
+   "h": 19
+  },
+  {
+   "x": 742,
+   "y": 4443,
+   "w": 258,
+   "h": 19
+  },
+  {
+   "x": 742,
+   "y": 4463,
+   "w": 110,
+   "h": 19
+  },
+  {
+   "x": 742,
+   "y": 4493,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 4346,
+   "w": 252,
+   "h": 22
+  },
+  {
+   "x": 1060,
+   "y": 4370,
+   "w": 166,
+   "h": 22
+  },
+  {
+   "x": 1060,
+   "y": 4413,
+   "w": 240,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 4433,
+   "w": 252,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 4453,
+   "w": 262,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 4493,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 1377,
+   "y": 4346,
+   "w": 258,
+   "h": 22
+  },
+  {
+   "x": 1377,
+   "y": 4370,
+   "w": 93,
+   "h": 22
+  },
+  {
+   "x": 1377,
+   "y": 4403,
+   "w": 221,
+   "h": 19
+  },
+  {
+   "x": 1377,
+   "y": 4423,
+   "w": 270,
+   "h": 19
+  },
+  {
+   "x": 1377,
+   "y": 4443,
+   "w": 224,
+   "h": 19
+  },
+  {
+   "x": 1377,
+   "y": 4463,
+   "w": 225,
+   "h": 19
+  },
+  {
+   "x": 1377,
+   "y": 4493,
+   "w": 128,
+   "h": 19
+  },
+  {
+   "x": 138,
+   "y": 4815,
+   "w": 300,
+   "h": 22
+  },
+  {
+   "x": 198,
+   "y": 4934,
+   "w": 84,
+   "h": 24
+  },
+  {
+   "x": 198,
+   "y": 4975,
+   "w": 75,
+   "h": 19
+  },
+  {
+   "x": 198,
+   "y": 5004,
+   "w": 127,
+   "h": 19
+  },
+  {
+   "x": 198,
+   "y": 5034,
+   "w": 160,
+   "h": 19
+  },
+  {
+   "x": 198,
+   "y": 5063,
+   "w": 50,
+   "h": 19
+  },
+  {
+   "x": 198,
+   "y": 5093,
+   "w": 71,
+   "h": 19
+  },
+  {
+   "x": 413,
+   "y": 4934,
+   "w": 130,
+   "h": 24
+  },
+  {
+   "x": 413,
+   "y": 4975,
+   "w": 71,
+   "h": 19
+  },
+  {
+   "x": 413,
+   "y": 5004,
+   "w": 43,
+   "h": 19
+  },
+  {
+   "x": 413,
+   "y": 5034,
+   "w": 90,
+   "h": 19
+  },
+  {
+   "x": 629,
+   "y": 4934,
+   "w": 90,
+   "h": 24
+  },
+  {
+   "x": 629,
+   "y": 4975,
+   "w": 118,
+   "h": 19
+  },
+  {
+   "x": 629,
+   "y": 5004,
+   "w": 35,
+   "h": 19
+  },
+  {
+   "x": 629,
+   "y": 5034,
+   "w": 83,
+   "h": 19
+  },
+  {
+   "x": 629,
+   "y": 5063,
+   "w": 62,
+   "h": 19
+  },
+  {
+   "x": 629,
+   "y": 5093,
+   "w": 120,
+   "h": 19
+  },
+  {
+   "x": 845,
+   "y": 4934,
+   "w": 77,
+   "h": 24
+  },
+  {
+   "x": 845,
+   "y": 4975,
+   "w": 115,
+   "h": 19
+  },
+  {
+   "x": 845,
+   "y": 5004,
+   "w": 153,
+   "h": 19
+  },
+  {
+   "x": 845,
+   "y": 5034,
+   "w": 161,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 4934,
+   "w": 83,
+   "h": 24
+  },
+  {
+   "x": 1060,
+   "y": 4975,
+   "w": 117,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 5004,
+   "w": 139,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 5034,
+   "w": 120,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 5063,
+   "w": 157,
+   "h": 19
+  },
+  {
+   "x": 1060,
+   "y": 5093,
+   "w": 69,
+   "h": 19
+  },
+  {
+   "x": 191,
+   "y": 5204,
+   "w": 143,
+   "h": 19
+  },
+  {
+   "x": 352,
+   "y": 5204,
+   "w": 46,
+   "h": 19
+  },
+  {
+   "x": 416,
+   "y": 5204,
+   "w": 78,
+   "h": 19
+  },
+  {
+   "x": 512,
+   "y": 5204,
+   "w": 177,
+   "h": 19
+  },
+  {
+   "x": 707,
+   "y": 5204,
+   "w": 162,
+   "h": 19
+  },
+  {
+   "x": 887,
+   "y": 5204,
+   "w": 103,
+   "h": 19
+  },
+  {
+   "x": 1008,
+   "y": 5204,
+   "w": 92,
+   "h": 19
+  },
+  {
+   "x": 1118,
+   "y": 5204,
+   "w": 131,
+   "h": 19
+  },
+  {
+   "x": 618,
+   "y": 5256,
+   "w": 205,
+   "h": 17
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div > h3.port-card__title",
+   "text": "amd silo ai",
+   "cutMin": 32,
+   "cutMax": 32
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div > p.port-card__text",
+   "text": "transform ai potential into real-world business results with",
+   "cutMin": 202,
+   "cutMax": 202
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "silo ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "article.port-card > div.port-card__body > div.port-card__links > a.port-card__link",
+   "text": "silo ai",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "ul.glide__slides > li.news-slide > article.news-card > a.news-card__stretch",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.news-card__media",
+   "path": "li.news-slide > article.news-card > div.news-card__media > a",
+   "text": "amd advances the instinct mi400 series for ai - opens in a n",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card__body > h5.news-card__title > a",
+   "text": "amd advances the instinct mi400 series for ai",
+   "cutMin": 195,
+   "cutMax": 195
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__text",
+   "text": "amd shares leadership measured inference performance for mi4",
+   "cutMin": 207,
+   "cutMax": 207
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "li.news-slide > article.news-card > div.news-card__body > p.news-card__date",
+   "text": "november 12, 2026",
+   "cutMin": 65,
+   "cutMax": 65
+  }
+ ],
+ "tier": "chrome"
+}

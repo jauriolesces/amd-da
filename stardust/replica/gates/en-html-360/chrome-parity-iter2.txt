@@ -1,0 +1,12 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.amd.com/en.html (live side from cache stardust/replica/gates/en-html-360/chrome-live.json, probed 2026-11-16T23:21:21.929Z — delete the file to re-probe)
+  build: http://localhost:8791/en-html-proposed.html
+
+■ header: 1 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  PAIR         "EN"  Δw -2px (28→26); <a> box 42×42 → 17×17; <a> paddingTop 10px → 0px
+
+■ footer: 1 delta(s) — 40 paired of 40/40 texts, 0/0 icons
+  OFFSET       the region and its 39 paired text(s) sit Δy -173px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+  PAIR         "Subscribe to the latest news from AMD"  Δx -18px (85→67); Δy -173px (5749→5576); Δw +37px (190→227)
+
+✗ 2 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

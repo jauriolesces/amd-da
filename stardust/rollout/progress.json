@@ -1,0 +1,144 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "program"
+      ],
+      "startedAt": "2026-11-17T00:44:41Z",
+      "endedAt": "2026-11-17T01:34:59Z",
+      "gates": {
+        "360": {
+          "chromeParity": "header 0 / footer 0",
+          "cropHeader": "1.49%",
+          "cropFooter": "0.74%"
+        },
+        "1440": {
+          "chromeParity": "header 0 / footer 0",
+          "cropHeader": "0.13%",
+          "cropFooter": "0.22%"
+        },
+        "chrome": "chrome-compare exit 2 (12 err/16 warn): source contract polluted by third-party accessibility widget; open-panel crops not comparable on chrome-only shell; mobile tab hrefs + open animations residual — re-check on /en in archetype-landing"
+      },
+      "verdict": "foundation: files 54, nav/footer previewed+published yes, lint pass; chrome-parity 0/0 both widths; header contract residuals logged"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-17T01:59:57Z",
+      "endedAt": "2026-11-17T02:55:03Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": "4.45%",
+          "dh": 3,
+          "clip": 0,
+          "content": "ok",
+          "units": "19 hidden (off-screen carousel cards, hidden on source too)",
+          "cropHeader": "1.49%",
+          "cropFooter": "0.13%",
+          "chromeParity": "0/0"
+        },
+        "1440": {
+          "pixel": "3.56%",
+          "dh": 2,
+          "clip": 0,
+          "content": "ok",
+          "units": "0/0/0",
+          "cropHeader": "0.13%",
+          "cropFooter": "0.19%",
+          "chromeParity": "0/0"
+        },
+        "fonts": "font-not-loaded:open-sans-fallback — foundation request queued for C-final",
+        "chrome": "chrome-compare 12 red/14 yellow (header open animations) — foundation request queued"
+      },
+      "verdict": "archetype-landing: pages 1/1 live, blocks 6, gate 1440 3.56% Δ2 / 360 4.45% Δ3, clip 0, content-presence ok, crop header/footer 0.13%/0.19% (1440) 1.49%/0.13% (360), chrome-parity 0/0, requests 2, fix rounds 2; row FAIL only on foundation font fallback + 360 carousel units → re-gated at C-final"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-17T02:55:03Z",
+      "endedAt": "2026-11-17T02:55:03Z",
+      "verdict": "cluster-landing: pages 0/0 (no siblings in scope — 2-page plan), blocks 0, gate n/a, requests 0"
+    },
+    "archetype-program": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "program"
+      ],
+      "pages": 1,
+      "startedAt": "2026-11-17T01:59:57Z",
+      "endedAt": "2026-11-17T02:55:03Z",
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": "7.42%",
+          "dh": 48,
+          "clip": 0,
+          "cropHeader": "1.48%",
+          "cropFooter": "0.14%",
+          "chromeParity": "0/0"
+        },
+        "1440": {
+          "pixel": "4.3%",
+          "dh": 0,
+          "clip": 0,
+          "cropHeader": "0.13%",
+          "cropFooter": "0.02%",
+          "chromeParity": "0/0"
+        },
+        "content": "0 missing, 3-4 hidden (story carousel 9 s autoplay phase desync live vs build, flips both ways)",
+        "fonts": "font-not-loaded:open-sans-fallback — foundation request queued for C-final"
+      },
+      "verdict": "archetype-program: pages 1/1 live, blocks 6, gate 1440 4.3% Δ0 / 360 7.42% Δ48, clip 0, content 0 missing/3-4 hidden (autoplay desync), crop header/footer 0.13%/0.02% (1440) 1.48%/0.14% (360), chrome-parity 0/0, requests 1, fix rounds 3; row FAIL on foundation font fallback + carousel timing → re-gated at C-final"
+    },
+    "cluster-program": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "program"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-17T02:55:03Z",
+      "endedAt": "2026-11-17T02:55:03Z",
+      "verdict": "cluster-program: pages 0/0 (no siblings in scope — 2-page plan), blocks 0, gate n/a, requests 0"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "pages": 2,
+      "startedAt": "2026-11-17T02:55:28Z",
+      "endedAt": "2026-11-17T03:39:45Z",
+      "gates": {
+        "360": {
+          "en-html": "4.42% Δ3",
+          "en-solutions-ai-html": "7.42% Δ48"
+        },
+        "1440": {
+          "en-html": "3.58% Δ2",
+          "en-solutions-ai-html": "4.30% Δ0"
+        },
+        "overrides": "en-html@360 units (off-screen carousel cards, hidden on source); en-solutions-ai-html@1440+360 content,units (story carousel 9 s autoplay phase); stardust/replica/gates/all-{1440,360}/overrides.json",
+        "chrome": "header chrome-compare 10 red/13 yellow (open-motion reds cleared)"
+      },
+      "verdict": "gate-all: pages 2/2 PASS, 1440 en-html 3.58% Δ2 / ai 4.30% Δ0, 360 en-html 4.42% Δ3 / ai 7.42% Δ48, clip 0, content MISSING 0, coverage verified 2/2 (out-of-scope /en links repointed to source)"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "endedAt": "2026-11-17T03:57:42.410Z",
+      "verdict": "final: foundation-freeze check unchanged (24 files); foundation-requests 3/3 applied (bda1a8b, 97e62f2); archetypes re-gated; gate-all 2/2 PASS; coverage 2/2 verified; /en and /en/solutions/ai live 200, nav/footer published"
+    }
+  }
+}

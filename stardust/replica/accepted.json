@@ -1,0 +1,406 @@
+{
+ "accepted": [
+  {
+   "kind": "MISSING HEADING",
+   "text": "Data Center AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING HEADING",
+   "text": "Edge AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING HEADING",
+   "text": "AI PCs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING HEADING",
+   "text": "AMD ROCm™ Software",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING HEADING",
+   "text": "AMD Silo AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Accelerate AI deployment on-prem and in ",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Integrate and accelerate a wide range of",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Enhance productivity and unlock new leve",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Rapidly develop, deploy, and scale cutti",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Transform AI potential into real-world b",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "EPYC™ CPUs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "epyc™ cpus",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Instinct™ GPUs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "instinct™ gpus",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Pensando™ DPUs & NICs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "pensando™ dpus & nics",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "ROCm AI Developer Hub",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "rocm ai developer hub",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "ROCm for AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "rocm for ai",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Ryzen AI Processors",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "ryzen ai processors",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Ryzen™ AI PCs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "ryzen™ ai pcs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Ryzen™ Embedded APUs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "ryzen™ embedded apus",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Silo AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "silo ai",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Versal™ AI Core SOCs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "versal™ ai core socs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Versal™ AI Edge SoCs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "versal™ ai edge socs",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (icon = the link's angle-right glyph on the clone)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 1 of 5",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (clone slides repeat the original slide labels)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 2 of 5",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (clone slides repeat the original slide labels)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 3 of 5",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (clone slides repeat the original slide labels)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 4 of 5",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (clone slides repeat the original slide labels)"
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 5 of 5",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones: the live AI Portfolio track renders 2x perView cloned slides (15 slides for 5 cards) whose text duplicates the 5 originals; the replica keeps the 5 originals (present, verbatim) and renders clones as presentational only, per replica recreation-procedure § Carousels (loop clones carry no text nodes). Duplicate-count finding, nothing lost. (clone slides repeat the original slide labels)"
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "linkedin",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects '<link text> - opens in a new tab' aria-labels on target=_blank links at runtime, nondeterministically per capture (present in the 360 run, absent in the 1440 run). The replica carries those labels statically; when a live capture lacks them the icon's anchor reads differently on the two sides. Same icon (FA glyph -> SVG equivalent, per brief), same link, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "instagram",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects '<link text> - opens in a new tab' aria-labels on target=_blank links at runtime, nondeterministically per capture (present in the 360 run, absent in the 1440 run). The replica carries those labels statically; when a live capture lacks them the icon's anchor reads differently on the two sides. Same icon (FA glyph -> SVG equivalent, per brief), same link, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "facebook",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects '<link text> - opens in a new tab' aria-labels on target=_blank links at runtime, nondeterministically per capture (present in the 360 run, absent in the 1440 run). The replica carries those labels statically; when a live capture lacks them the icon's anchor reads differently on the two sides. Same icon (FA glyph -> SVG equivalent, per brief), same link, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "newsroom",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects '<link text> - opens in a new tab' aria-labels on target=_blank links at runtime, nondeterministically per capture (present in the 360 run, absent in the 1440 run). The replica carries those labels statically; when a live capture lacks them the icon's anchor reads differently on the two sides. Same icon (FA glyph -> SVG equivalent, per brief), same link, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "subscriptions",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects '<link text> - opens in a new tab' aria-labels on target=_blank links at runtime, nondeterministically per capture (present in the 360 run, absent in the 1440 run). The replica carries those labels statically; when a live capture lacks them the icon's anchor reads differently on the two sides. Same icon (FA glyph -> SVG equivalent, per brief), same link, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "AMD EPYC Expands Its Leadership at the Foundatio",
+   "reason": "Hero glide below 1200px runs in carousel mode and clones the last slide (group labelled with its title) ahead of slide 1 off-screen; the replica keeps the 3 original cards, each labelled, and renders no loop clone (recreation-procedure § Carousels: clones are presentational). Duplicate label, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "button#1",
+   "root": "header",
+   "reason": "Cart drawer close button (closed, 0x0): the live button's accessible name 'xmark' is injected by the UserWay overlay nondeterministically, so its icon anchors as 'button#1' on runs where UserWay has not labelled it; the replica carries the label statically and the same close glyph (FA Sharp xmark -> SVG equivalent, per brief). Nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Meta and AMD Advancing AI Infrastructure",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "AMD and OpenAl: Collaborating",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "AT&T Achieves Outstanding Efficiency",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Cisco and AMD Advance AI-Driven Healthcare",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Hitachi Modernizes Global Employee",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "TensorWave: Reliable, Resilient",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "View Case Study",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING CTA",
+   "text": "Learn More",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "view case study",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "learn more",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "AMD and Meta have built one",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "At Advancing Al, AMD and OpenAI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "AT&T trains telecom AI",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Healthcare systems modernize IT",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "Hitachi projects significant",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING BODY",
+   "text": "TensorWave built an AMD Instinct",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 1 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 2 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 3 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 4 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 5 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING ARIA-LABEL",
+   "text": "Slide 6 of 6",
+   "root": ".content-wrapper",
+   "reason": "Glide loop clones (en-solutions-ai-html, Customer Success Stories carousel): the live track renders 2x perView cloned slides (18 articles for 6 stories) whose title/body/CTA/icon/aria-label text duplicates the 6 originals; the replica keeps the 6 originals verbatim (title link, body, CTA, icon, \"Slide n of 6\") and renders its one visible clone as presentational only (image, no text), per replica recreation-procedure § Carousels. Duplicate-count finding, nothing lost."
+  },
+  {
+   "kind": "MISSING SR-ONLY TEXT",
+   "text": "Empty heading",
+   "root": ".content-wrapper",
+   "reason": "UserWay (third-party accessibility overlay on the live site) injects a visually hidden \"Empty heading\" label into the teaser cards at runtime (absent from the captured DOM, varies per capture: 22 at 1440, 16 at 360). Not authored content; the replica carries the authored headings verbatim. Nothing lost."
+  },
+  {
+   "kind": "MISSING ICON",
+   "text": "button#1",
+   "root": ".root-flex-wrapper>.cmp-container>.cmp-container__content>.aem-Grid>.container-parsys:not(.content-wrapper)",
+   "reason": "Hero background-video pause control: the live <button class=\"video_pause\"> has no accessible name, so its pause glyph anchors at \"button#1\"; the replica gives the same button (same pause glyph as an SVG mask, same position and toggle) aria-label=\"Pause background video\", so the glyph anchors at that label. Role parity (semantics may improve) — same icon, same control, nothing lost."
+  }
+ ]
+}

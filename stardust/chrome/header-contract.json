@@ -1,0 +1,1594 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://www.amd.com/en.html",
+ "at": "2026-11-16T22:16:19.464Z",
+ "shots": "stardust/.work/chrome/header-contract",
+ "widths": {
+  "360": {
+   "root": "#container-1f1ab115c3>div>div>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "Toggle navigation",
+     "key": "toggle navigation",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#nav-icon",
+     "expanded": "false",
+     "rect": [
+      20,
+      20,
+      22,
+      16
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [
+         {
+          "text": "Products",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Solutions",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Resources & Support",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Shop",
+          "href": "https://www.amd.com/en.html#"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu",
+         "Products",
+         "Solutions",
+         "Resources & Support",
+         "Shop"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         56,
+         360,
+         788
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.navbar-toggler"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform-origin",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 350,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.navbar-nav-container"
+        }
+       ],
+       "shot": "360-001-Toggle-navigation-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 2,
+       "panel": {
+        "links": [
+         {
+          "text": "Products",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Solutions",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Resources & Support",
+          "href": "https://www.amd.com/en.html#"
+         },
+         {
+          "text": "Shop",
+          "href": "https://www.amd.com/en.html#"
+         }
+        ],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Products",
+         "Solutions",
+         "Resources & Support",
+         "Shop"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         56,
+         360,
+         788
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": 500,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "button.navbar-toggler"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform-origin",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "top",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "opacity",
+         "ms": 250,
+         "delay": 0,
+         "easing": "ease-in-out",
+         "target": "span"
+        },
+        {
+         "kind": "transition",
+         "prop": "height",
+         "ms": 350,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.navbar-nav-container"
+        }
+       ],
+       "shot": "360-002-Toggle-navigation-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Accessibility Menu",
+       "key": "accessibility menu",
+       "role": "toggle",
+       "kind": "drawer",
+       "sel": "#userwayAccessibilityIcon",
+       "expanded": null,
+       "rect": [
+        287,
+        768,
+        44,
+        44
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 5,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 2,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           248,
+           756,
+           113,
+           88
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.navbar-toggler"
+          },
+          {
+           "kind": "transition",
+           "prop": "height",
+           "ms": 350,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.navbar-nav-container"
+          },
+          {
+           "kind": "transition",
+           "prop": "width",
+           "ms": 250,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "span"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform-origin",
+           "ms": 250,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "span"
+          },
+          {
+           "kind": "transition",
+           "prop": "opacity",
+           "ms": 250,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "span"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 250,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "span"
+          },
+          {
+           "kind": "transition",
+           "prop": "top",
+           "ms": 250,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "span"
+          },
+          {
+           "kind": "animation",
+           "prop": "uw_standard",
+           "ms": 750,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.ups"
+          }
+         ],
+         "shot": "360-003-Accessibility-Menu-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           246,
+           3098,
+           114,
+           -2254
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.navbar-toggler"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "animation",
+           "prop": "uw_standard",
+           "ms": 750,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.ups"
+          }
+         ],
+         "shot": null,
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": true,
+        "focusReturn": true,
+        "outside": false,
+        "toggle": false
+       },
+       "children": []
+      },
+      {
+       "name": "Products",
+       "key": "products",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#topNav-tab-products",
+       "expanded": "false",
+       "rect": [
+        0,
+        56,
+        360,
+        57
+       ],
+       "actions": {
+        "click": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [
+           {
+            "text": "Processors",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-7fd7783542-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-9a5ba2c03f-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-a162ccaef2-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-89a4ef27bd-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-bdabeadece-collapse"
+           }
+          ],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           113,
+           360,
+           731
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.navbar-toggler"
+          }
+         ],
+         "shot": "360-004-Products-click.png"
+        },
+        "key": {
+         "opened": true,
+         "hidden": 0,
+         "panel": {
+          "links": [
+           {
+            "text": "Processors",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-7fd7783542-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-9a5ba2c03f-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-a162ccaef2-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-89a4ef27bd-collapse"
+           },
+           {
+            "text": "",
+            "href": "https://www.amd.com/en.html#headerMenu-386f954cff-item-bdabeadece-collapse"
+           }
+          ],
+          "headings": [],
+          "images": 0,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           0,
+           113,
+           360,
+           285
+          ]
+         },
+         "expanded": "true",
+         "focus": "trigger",
+         "scrollLock": true,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 500,
+           "delay": 0,
+           "easing": "ease-in-out",
+           "target": "button.navbar-toggler"
+          }
+         ],
+         "shot": "360-005-Products-key.png",
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": null,
+        "toggle": false
+       },
+       "children": [
+        {
+         "name": "Processors",
+         "key": "processors",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#headerMenu-386f954cff-item-7fd7783542-heading",
+         "expanded": null,
+         "rect": [
+          0,
+          113,
+          360,
+          57
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "EPYC CPU Portfolio",
+              "href": "https://www.amd.com/en/products/processors/server/epyc.html"
+             },
+             {
+              "text": "Data Center, Cloud & AI",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html"
+             },
+             {
+              "text": "Network & Edge",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/network-edge.html"
+             },
+             {
+              "text": "Small Business & Hosting",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/small-business.html"
+             },
+             {
+              "text": "Server CPU Specifications",
+              "href": "https://www.amd.com/en/products/specifications/server-processor.html"
+             },
+             {
+              "text": "Ryzen PRO Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html"
+             },
+             {
+              "text": "Ryzen PRO Desktops",
+              "href": "https://www.amd.com/en/products/processors/ryzen-for-professionals.html"
+             },
+             {
+              "text": "Workstations",
+              "href": "https://www.amd.com/en/products/workstations.html"
+             },
+             {
+              "text": "PRO Technologies",
+              "href": "https://www.amd.com/en/products/processors/technologies/pro-technologies.html"
+             },
+             {
+              "text": "Ryzen AI for Business",
+              "href": "https://www.amd.com/en/products/processors/business-systems/ryzen-ai.html"
+             },
+             {
+              "text": "Ryzen Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen.html"
+             },
+             {
+              "text": "Ryzen Desktops",
+              "href": "https://www.amd.com/en/products/processors/desktops/ryzen.html"
+             },
+             {
+              "text": "Advantage Gaming Laptops",
+              "href": "https://www.amd.com/en/gaming/laptops/advantage-premium.html"
+             },
+             {
+              "text": "Advantage Gaming Desktops",
+              "href": "https://www.amd.com/en/gaming/desktops/advantage-premium.html"
+             },
+             {
+              "text": "Ryzen Z Series Handhelds",
+              "href": "https://www.amd.com/en/products/processors/handhelds/ryzen-z-series.html"
+             },
+             {
+              "text": "Ryzen AI for Consumer",
+              "href": "https://www.amd.com/en/products/processors/consumer/ryzen-ai.html"
+             }
+            ],
+            "headings": [
+             "Server CPUs",
+             "Business Systems",
+             "Personal & Gaming",
+             "Embedded"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             26,
+             186,
+             308,
+             658
+            ]
+           },
+           "expanded": null,
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "height",
+             "ms": 350,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.cmp-headermenu__accordionbody"
+            }
+           ],
+           "shot": "360-006-Processors-click.png"
+          },
+          "key": null
+         },
+         "close": {
+          "escape": false,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        },
+        {
+         "name": "Processors",
+         "key": "processors",
+         "role": "toggle",
+         "kind": "menu",
+         "sel": "#headerMenu-386f954cff-item-7fd7783542-heading>a",
+         "expanded": "false",
+         "rect": [
+          0,
+          113,
+          360,
+          57
+         ],
+         "actions": {
+          "click": {
+           "opened": true,
+           "hidden": 12,
+           "panel": {
+            "links": [
+             {
+              "text": "EPYC CPU Portfolio",
+              "href": "https://www.amd.com/en/products/processors/server/epyc.html"
+             },
+             {
+              "text": "Data Center, Cloud & AI",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html"
+             },
+             {
+              "text": "Network & Edge",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/network-edge.html"
+             },
+             {
+              "text": "Small Business & Hosting",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/small-business.html"
+             },
+             {
+              "text": "Server CPU Specifications",
+              "href": "https://www.amd.com/en/products/specifications/server-processor.html"
+             },
+             {
+              "text": "Ryzen PRO Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html"
+             },
+             {
+              "text": "Ryzen PRO Desktops",
+              "href": "https://www.amd.com/en/products/processors/ryzen-for-professionals.html"
+             },
+             {
+              "text": "Workstations",
+              "href": "https://www.amd.com/en/products/workstations.html"
+             },
+             {
+              "text": "PRO Technologies",
+              "href": "https://www.amd.com/en/products/processors/technologies/pro-technologies.html"
+             },
+             {
+              "text": "Ryzen AI for Business",
+              "href": "https://www.amd.com/en/products/processors/business-systems/ryzen-ai.html"
+             },
+             {
+              "text": "Ryzen Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen.html"
+             },
+             {
+              "text": "Ryzen Desktops",
+              "href": "https://www.amd.com/en/products/processors/desktops/ryzen.html"
+             },
+             {
+              "text": "Advantage Gaming Laptops",
+              "href": "https://www.amd.com/en/gaming/laptops/advantage-premium.html"
+             },
+             {
+              "text": "Advantage Gaming Desktops",
+              "href": "https://www.amd.com/en/gaming/desktops/advantage-premium.html"
+             },
+             {
+              "text": "Ryzen Z Series Handhelds",
+              "href": "https://www.amd.com/en/products/processors/handhelds/ryzen-z-series.html"
+             },
+             {
+              "text": "Ryzen AI for Consumer",
+              "href": "https://www.amd.com/en/products/processors/consumer/ryzen-ai.html"
+             }
+            ],
+            "headings": [
+             "Server CPUs",
+             "Business Systems",
+             "Personal & Gaming",
+             "Embedded"
+            ],
+            "images": 1,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             0,
+             186,
+             334,
+             658
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "height",
+             "ms": 350,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.cmp-headermenu__accordionbody"
+            }
+           ],
+           "shot": "360-007-Processors-click.png"
+          },
+          "key": {
+           "opened": true,
+           "hidden": 11,
+           "panel": {
+            "links": [
+             {
+              "text": "EPYC CPU Portfolio",
+              "href": "https://www.amd.com/en/products/processors/server/epyc.html"
+             },
+             {
+              "text": "Data Center, Cloud & AI",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/data-center-cloud-ai.html"
+             },
+             {
+              "text": "Network & Edge",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/network-edge.html"
+             },
+             {
+              "text": "Small Business & Hosting",
+              "href": "https://www.amd.com/en/products/processors/server/epyc/small-business.html"
+             },
+             {
+              "text": "Server CPU Specifications",
+              "href": "https://www.amd.com/en/products/specifications/server-processor.html"
+             },
+             {
+              "text": "Ryzen PRO Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen-for-business.html"
+             },
+             {
+              "text": "Ryzen PRO Desktops",
+              "href": "https://www.amd.com/en/products/processors/ryzen-for-professionals.html"
+             },
+             {
+              "text": "Workstations",
+              "href": "https://www.amd.com/en/products/workstations.html"
+             },
+             {
+              "text": "PRO Technologies",
+              "href": "https://www.amd.com/en/products/processors/technologies/pro-technologies.html"
+             },
+             {
+              "text": "Ryzen AI for Business",
+              "href": "https://www.amd.com/en/products/processors/business-systems/ryzen-ai.html"
+             },
+             {
+              "text": "Ryzen Laptops",
+              "href": "https://www.amd.com/en/products/processors/laptop/ryzen.html"
+             },
+             {
+              "text": "Ryzen Desktops",
+              "href": "https://www.amd.com/en/products/processors/desktops/ryzen.html"
+             },
+             {
+              "text": "Advantage Gaming Laptops",
+              "href": "https://www.amd.com/en/gaming/laptops/advantage-premium.html"
+             },
+             {
+              "text": "Advantage Gaming Desktops",
+              "href": "https://www.amd.com/en/gaming/desktops/advantage-premium.html"
+             },
+             {
+              "text": "Ryzen Z Series Handhelds",
+              "href": "https://www.amd.com/en/products/processors/handhelds/ryzen-z-series.html"
+             },
+             {
+              "text": "Ryzen AI for Consumer",
+              "href": "https://www.amd.com/en/products/processors/consumer/ryzen-ai.html"
+             }
+            ],
+            "headings": [
+             "Server CPUs",
+             "Business Systems",
+             "Personal & Gaming",
+             "Embedded"
+            ],
+            "images": 0,
+            "inputs": [],
+            "buttons": [],
+            "options": 0,
+            "rect": [
+             26,
+             186,
+             308,
+             658
+            ]
+           },
+           "expanded": "true",
+           "focus": "trigger",
+           "scrollLock": true,
+           "motion": [
+            {
+             "kind": "transition",
+             "prop": "height",
+             "ms": 350,
+             "delay": 0,
+             "easing": "ease",
+             "target": "div.cmp-headermenu__accordionbody"
+            }
+           ],
+           "shot": "360-008-Processors-key.png",
+           "tabReachesPanel": true
+          }
+         },
+         "close": {
+          "escape": true,
+          "focusReturn": false,
+          "outside": null,
+          "toggle": false
+         },
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 56,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 56,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 56,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 56,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 9,
+   "truncated": "request-budget",
+   "loads": 32,
+   "requests": 2661,
+   "maxRequests": 2500,
+   "inputsSkipped": 0
+  },
+  "1440": {
+   "root": "#container-1f1ab115c3>div>div>div:nth-of-type(2)",
+   "controls": [
+    {
+     "name": "",
+     "key": "",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header-909787930b>nav>div>div:nth-of-type(1)>a",
+     "href": "https://www.amd.com/en.html",
+     "expanded": null,
+     "rect": [
+      62,
+      26,
+      110,
+      27
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Products",
+     "key": "products",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#topNav-tab-products",
+     "expanded": "false",
+     "rect": [
+      228,
+      28,
+      66,
+      30
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Solutions",
+     "key": "solutions",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#topNav-tab-solutions",
+     "expanded": "false",
+     "rect": [
+      351,
+      28,
+      69,
+      30
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1411,
+         868
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "div.uai"
+        }
+       ],
+       "shot": "1440-001-Solutions-click.png"
+      },
+      "key": null
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Accessibility Menu",
+       "key": "accessibility menu",
+       "role": "toggle",
+       "kind": "drawer",
+       "sel": "#userwayAccessibilityIcon",
+       "expanded": null,
+       "rect": [
+        1367,
+        824,
+        44,
+        44
+       ],
+       "actions": {
+        "hover": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           1261,
+           2389,
+           150,
+           -1489
+          ]
+         },
+         "expanded": null,
+         "focus": "elsewhere",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "border-top-color",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-bottom-color",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-left-color",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "border-right-color",
+           "ms": 150,
+           "delay": 0,
+           "easing": "ease-out",
+           "target": "div.card"
+          },
+          {
+           "kind": "transition",
+           "prop": "transform",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          }
+         ],
+         "shot": null
+        },
+        "click": null,
+        "key": {
+         "opened": true,
+         "hidden": 1,
+         "panel": {
+          "links": [],
+          "headings": [],
+          "images": 1,
+          "inputs": [],
+          "buttons": [],
+          "options": 0,
+          "rect": [
+           1269,
+           2389,
+           150,
+           -1489
+          ]
+         },
+         "expanded": null,
+         "focus": "trigger",
+         "scrollLock": false,
+         "motion": [
+          {
+           "kind": "transition",
+           "prop": "outline-color",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-offset",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "outline-width",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "transition",
+           "prop": "box-shadow",
+           "ms": 100,
+           "delay": 0,
+           "easing": "ease",
+           "target": "div.uai"
+          },
+          {
+           "kind": "animation",
+           "prop": "uw_standard",
+           "ms": 750,
+           "delay": 0,
+           "easing": "linear",
+           "target": "div.ups"
+          }
+         ],
+         "shot": null,
+         "tabReachesPanel": false
+        }
+       },
+       "close": {
+        "escape": false,
+        "focusReturn": false,
+        "outside": false,
+        "leave": false
+       },
+       "children": []
+      }
+     ]
+    },
+    {
+     "name": "Resources & Support",
+     "key": "resources support",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#topNav-tab-downloads-support",
+     "expanded": "false",
+     "rect": [
+      476,
+      28,
+      157,
+      30
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1411,
+         868
+        ]
+       },
+       "expanded": "false",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "border-top-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-bottom-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-left-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "box-shadow",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "border-right-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease-out",
+         "target": "div.card"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.uai"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.nav-link"
+        }
+       ],
+       "shot": "1440-002-Resources-Support-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1411,
+         868
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.uai"
+        }
+       ],
+       "shot": "1440-003-Resources-Support-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 1,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1411,
+         868
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.uai"
+        }
+       ],
+       "shot": "1440-004-Resources-Support-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": [
+      {
+       "name": "Accessibility Menu",
+       "key": "accessibility menu",
+       "role": "toggle",
+       "kind": "drawer",
+       "sel": "#userwayAccessibilityIcon",
+       "expanded": null,
+       "rect": [
+        1367,
+        824,
+        44,
+        44
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Shop",
+     "key": "shop",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#topNav-tab-shop-static",
+     "expanded": "false",
+     "rect": [
+      688,
+      28,
+      38,
+      30
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 1,
+        "inputs": [],
+        "buttons": [
+         "Accessibility Menu"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         0,
+         1411,
+         868
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "visibility",
+         "ms": 100,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.uai"
+        }
+       ],
+       "shot": "1440-005-Shop-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false
+     }
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 86,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 86,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 86,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 86,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 7,
+   "truncated": "request-budget",
+   "loads": 32,
+   "requests": 2644,
+   "maxRequests": 2500,
+   "inputsSkipped": 0
+  }
+ },
+ "probe": null
+}

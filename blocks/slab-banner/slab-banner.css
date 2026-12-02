@@ -1,0 +1,96 @@
+/* slab-banner — "Developer Central" (container-parsys slab-middle) */
+.slab-banner {
+  position: relative;
+}
+
+.slab-banner .slab-bg {
+  position: relative;
+  display: block;
+  height: auto;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.slab-banner .slab-bg picture {
+  display: block;
+}
+
+.slab-banner .slab-bg img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.slab-banner .slab-inner {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.slab-banner .slab-row {
+  align-items: center;
+}
+
+.slab-banner .slab-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.slab-banner .slab-spacer {
+  display: none;
+}
+
+.slab-banner .text p {
+  text-align: left;
+}
+
+.slab-banner .head-eyebrow p {
+  display: block;
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.slab-banner .btn-row {
+  margin-bottom: 26px;
+  border: 1px solid transparent;
+}
+
+@media (width >= 1200px) {
+  .slab-banner .slab-inner {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    transform: translateY(-50%);
+  }
+
+  .slab-banner .slab-spacer {
+    display: block;
+    width: 50%;
+  }
+
+  .slab-banner .slab-col {
+    width: 41.6667%;
+  }
+}
+
+/* the source's trailing angle-right icon on this CTA (decorative: CSS only) */
+.slab-banner .btn-row a:any-link::after {
+  content: "";
+  display: inline-block;
+  box-sizing: content-box;
+  width: 10px;
+  height: 16px;
+  padding-left: clamp(0rem, -0.446rem + 1.19vw, 0.625rem);
+  vertical-align: -2px;
+  background-color: currentcolor;
+  mask: url("/icons/angle-right.svg") center / contain no-repeat;
+}

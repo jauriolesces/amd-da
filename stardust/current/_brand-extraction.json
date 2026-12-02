@@ -1,0 +1,1331 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-16T22:18:47.276Z",
+    "readArtifacts": [
+      "https://www.amd.com/en.html",
+      "https://www.amd.com/en/solutions/ai.html",
+      "stardust/current/pages/en-html.json",
+      "stardust/current/pages/en-solutions-ai-html.json",
+      "stardust/current/_computed-styles.json",
+      "https://www.amd.com/etc.clientlibs/common-ui/clientlibs/clientlib-webpack.min.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.39.4"
+  },
+  "site": {
+    "name": "AMD",
+    "tagline": "AMD delivers leadership high-performance and adaptive computing solutions to advance data center AI, AI PCs, intelligent edge devices, gaming, & beyond.",
+    "originUrl": "https://www.amd.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.amd.com",
+      "role": "primary",
+      "pages": 2
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "url": "https://www.amd.com/content/dam/code/images/header/amd-header-logo.svg",
+    "sourceSelector": "header.common-header nav > div > div:nth-of-type(1) > a > img",
+    "alt": "AMD Logo",
+    "file": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "variants": [
+      "white-on-black header"
+    ]
+  },
+  "favicon": {
+    "url": "https://www.amd.com/content/dam/code/images/favicon/favicon.ico",
+    "file": "stardust/current/assets/favicon.ico",
+    "note": "crawl.mjs favicon probe missed it (reported no link[rel~=icon]); fetched from the <link rel=icon> in the rendered DOM"
+  },
+  "palette": [
+    {
+      "value": "#ffffff",
+      "role": "text-primary",
+      "occurrences": 539,
+      "usedAs": [
+        "text",
+        "link",
+        "button-text",
+        "background",
+        "heading"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#topNav-tab-products",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#topNav-tab-products",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div > div > div > div:nth-of-type(2) > div > div > div > p:nth-of-type(1)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#9d9fa2",
+      "role": "text-secondary",
+      "occurrences": 252,
+      "usedAs": [
+        "text",
+        "link"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > div > div:nth-of-type(2) > p:nth-of-type(2)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div > div > div > div:nth-of-type(2) > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > div > div:nth-of-type(2) > div > ul > li:nth-of-type(1) > a",
+          "prop": "link"
+        }
+      ]
+    },
+    {
+      "value": "#00c2de",
+      "role": "accent",
+      "occurrences": 122,
+      "usedAs": [
+        "text",
+        "border",
+        "button-border",
+        "link",
+        "heading"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div > div:nth-of-type(1) > div > div > div > div > div:nth-of-type(1) > p",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div:nth-of-type(1) > div > div > div > div > div > div:nth-of-type(3) > a",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div:nth-of-type(1) > div > div > div > div > div > div:nth-of-type(3) > a",
+          "prop": "button-border"
+        }
+      ]
+    },
+    {
+      "value": "#000000",
+      "role": "background",
+      "occurrences": 50,
+      "usedAs": [
+        "background",
+        "text",
+        "button-background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#userwayAccessibilityIcon",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#userwayAccessibilityIcon",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#uw-skip-to-main > span:nth-of-type(1) > span:nth-of-type(2)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#2222224d",
+      "role": "neutral",
+      "occurrences": 12,
+      "usedAs": [
+        "background",
+        "button-background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(19) > div > div:nth-of-type(3) > button:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(19) > div > div:nth-of-type(3) > button:nth-of-type(1)",
+          "prop": "button-background"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#carousel-01a2c35eb2 > div:nth-of-type(3) > button:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#2899ff",
+      "role": "link",
+      "occurrences": 204,
+      "usedAs": [
+        "link",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > article > div > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > article > div > div:nth-of-type(2) > div > div:nth-of-type(2) > a:nth-of-type(1)",
+          "prop": "text"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#text-56a83a14e4 > p > a:nth-of-type(1)",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#1a1a1bcc",
+      "role": "surface",
+      "occurrences": 74,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div:nth-of-type(19) > div > div:nth-of-type(1) > div > article:nth-of-type(1) > div > div > article",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "article:nth-of-type(1) > div > div > div > div > div > div > article",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#teaser-ca81b7ecee > article",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#adb5bd",
+      "role": "neutral",
+      "occurrences": 33,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(19) > div > div:nth-of-type(2) > button:nth-of-type(2)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#carousel-01a2c35eb2 > div:nth-of-type(2) > button:nth-of-type(2)",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#111112",
+      "role": "surface-alt",
+      "occurrences": 28,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div > div > div > div:nth-of-type(3) > div > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div:nth-of-type(2) > div > div > div:nth-of-type(5) > div > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#00000020",
+      "role": "neutral",
+      "occurrences": 16,
+      "usedAs": [
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > div:nth-of-type(2) > div > div:nth-of-type(2) > ul > li:nth-of-type(1) > div",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#27282b",
+      "role": "border",
+      "occurrences": 9,
+      "usedAs": [
+        "border",
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#langDropdown > span",
+          "prop": "border"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "div:nth-of-type(1) > div > div > div > div:nth-of-type(7) > div > div > button:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#langDropdown > span",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#0051c6",
+      "role": "link-on-light",
+      "occurrences": 8,
+      "usedAs": [
+        "link",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#experiencefragment-e37e0abf67 > div > div > div > div:nth-of-type(1) > div > div > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#experiencefragment-e37e0abf67 > div > div > div > div:nth-of-type(1) > div > div > a",
+          "prop": "link"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "#experiencefragment-e37e0abf67 > div > div > div > div:nth-of-type(1) > div > div > a",
+          "prop": "text"
+        }
+      ]
+    },
+    {
+      "value": "#6c757d",
+      "role": "neutral",
+      "occurrences": 7,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(19) > div > div:nth-of-type(2) > button:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div > div:nth-of-type(3) > button:nth-of-type(1)",
+          "prop": "background"
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#carousel-01a2c35eb2-item-7fbbff26e7-tab",
+          "prop": "background"
+        }
+      ]
+    },
+    {
+      "value": "#ffffff2e",
+      "role": "neutral",
+      "occurrences": 6,
+      "usedAs": [
+        "border"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > ul > li:nth-of-type(1) > div",
+          "prop": "border"
+        }
+      ]
+    },
+    {
+      "value": "#008094",
+      "role": "accent-deep",
+      "occurrences": 1,
+      "usedAs": [
+        "background"
+      ],
+      "sources": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "selector": "div > div > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > button:nth-of-type(1)",
+          "prop": "background"
+        }
+      ]
+    }
+  ],
+  "type": {
+    "headingFamily": "Open Sans (section headings); Klavika (hero/H1 display)",
+    "bodyFamily": "Open Sans",
+    "families": [
+      {
+        "family": "Open Sans",
+        "count": 178,
+        "headings": 114,
+        "text": 38,
+        "buttons": 26
+      },
+      {
+        "family": "system-ui",
+        "count": 12,
+        "headings": 2,
+        "text": 10,
+        "buttons": 0
+      },
+      {
+        "family": "Font Awesome 6 Sharp",
+        "count": 6,
+        "headings": 0,
+        "text": 0,
+        "buttons": 6
+      },
+      {
+        "family": "Klavika",
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      }
+    ],
+    "weights": [
+      {
+        "weight": "600",
+        "count": 82,
+        "headings": 46,
+        "text": 10,
+        "buttons": 26
+      },
+      {
+        "weight": "700",
+        "count": 72,
+        "headings": 72,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "weight": "400",
+        "count": 36,
+        "headings": 0,
+        "text": 36,
+        "buttons": 0
+      },
+      {
+        "weight": "900",
+        "count": 6,
+        "headings": 0,
+        "text": 0,
+        "buttons": 6
+      },
+      {
+        "weight": "500",
+        "count": 4,
+        "headings": 2,
+        "text": 2,
+        "buttons": 0
+      }
+    ],
+    "levels": {
+      "h1": {
+        "fontSize": 41.6,
+        "fontWeight": "500",
+        "count": 1,
+        "score": 52
+      },
+      "h2": {
+        "fontSize": 27.8,
+        "fontWeight": "700",
+        "count": 11,
+        "score": 161.35
+      },
+      "h3": {
+        "fontSize": 16,
+        "fontWeight": "600",
+        "count": 20,
+        "score": 107.33
+      },
+      "h4": {
+        "fontSize": 22.15,
+        "fontWeight": "700",
+        "count": 11,
+        "score": 128.56
+      },
+      "h5": {
+        "fontSize": 16,
+        "fontWeight": "600",
+        "count": 16,
+        "score": 96
+      },
+      "h6": {
+        "fontSize": 17.78,
+        "fontWeight": "700",
+        "count": 10,
+        "score": 98.39
+      }
+    },
+    "sizes": [
+      {
+        "px": 54.4,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 41.6,
+        "count": 1,
+        "headings": 1,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 32,
+        "count": 8,
+        "headings": 2,
+        "text": 0,
+        "buttons": 6
+      },
+      {
+        "px": 27.8,
+        "count": 11,
+        "headings": 11,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 24.73,
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 22.4,
+        "count": 11,
+        "headings": 11,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 22.15,
+        "count": 11,
+        "headings": 11,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 20.32,
+        "count": 2,
+        "headings": 0,
+        "text": 2,
+        "buttons": 0
+      },
+      {
+        "px": 20,
+        "count": 4,
+        "headings": 4,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 19.04,
+        "count": 11,
+        "headings": 11,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 17.78,
+        "count": 10,
+        "headings": 10,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 17.28,
+        "count": 3,
+        "headings": 3,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 16.8,
+        "count": 10,
+        "headings": 10,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 16,
+        "count": 74,
+        "headings": 36,
+        "text": 26,
+        "buttons": 12
+      },
+      {
+        "px": 15.68,
+        "count": 3,
+        "headings": 3,
+        "text": 0,
+        "buttons": 0
+      },
+      {
+        "px": 14,
+        "count": 36,
+        "headings": 2,
+        "text": 20,
+        "buttons": 14
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "sizes": [
+        54.4,
+        41.6,
+        27.8,
+        22.15,
+        17.78,
+        16
+      ],
+      "note": "no consistent ratio (1.31, 1.50, 1.26, 1.25, 1.11)"
+    },
+    "files": [
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-regular.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-ext-regular.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-500.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-ext-500.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-600.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-ext-600.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-700.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Open Sans",
+        "file": "stardust/current/assets/fonts/open-sans-v34-latin-ext-700.woff2",
+        "licensed": false,
+        "license": "SIL OFL 1.1"
+      },
+      {
+        "family": "Klavika",
+        "file": "stardust/current/assets/fonts/Klavika-Medium.woff",
+        "licensed": true,
+        "license": "commercial (Process Type Foundry)"
+      },
+      {
+        "family": "Klavika",
+        "file": "stardust/current/assets/fonts/Klavika-Bold.woff",
+        "licensed": true,
+        "license": "commercial (Process Type Foundry)"
+      },
+      {
+        "family": "Klavika",
+        "file": "stardust/current/assets/fonts/Klavika-BoldItalic.woff",
+        "licensed": true,
+        "license": "commercial (Process Type Foundry)"
+      },
+      {
+        "family": "Font Awesome 6 Sharp",
+        "file": "stardust/current/assets/fonts/fa-sharp-solid-900.woff2",
+        "licensed": true,
+        "license": "Font Awesome Pro (commercial)"
+      },
+      {
+        "family": "Font Awesome 6 Brands",
+        "file": "stardust/current/assets/fonts/fa-brands-400.woff2",
+        "licensed": false,
+        "license": "Font Awesome Free"
+      }
+    ],
+    "loadedFaces": [
+      "Open Sans 400/500/600/700",
+      "Klavika 500/700/700i",
+      "Font Awesome 6 Sharp 900",
+      "Font Awesome 6 Brands 400"
+    ]
+  },
+  "spacing": {
+    "baseUnit": "8px (inferred)",
+    "observed": [
+      "16px 34px (button)",
+      "26px 36.24px (nav)"
+    ],
+    "containerMaxWidth": "1600px (cap-probe)"
+  },
+  "motifs": {
+    "borderRadius": {
+      "mode": "12px",
+      "occurrences": [
+        {
+          "value": "12px",
+          "count": 64
+        },
+        {
+          "value": "2px",
+          "count": 38
+        },
+        {
+          "value": "4px",
+          "count": 38
+        },
+        {
+          "value": "3px 3px 0px 0px",
+          "count": 36
+        },
+        {
+          "value": "100%",
+          "count": 35
+        },
+        {
+          "value": "5px",
+          "count": 16
+        },
+        {
+          "value": "50%",
+          "count": 10
+        },
+        {
+          "value": "12px 12px 0px 0px",
+          "count": 6
+        },
+        {
+          "value": "10px",
+          "count": 4
+        },
+        {
+          "value": "999px",
+          "count": 4
+        }
+      ]
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.24) 0px 2px 6px 0px",
+        "count": 78
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.1) 0px 8px 16px 0px",
+        "count": 6
+      },
+      {
+        "value": "rgb(0, 0, 0) -1px 1px 0px 0px, rgba(133, 133, 133, 0.62) -1px 1px 0px 0px inset",
+        "count": 4
+      }
+    ],
+    "gradients": [
+      "linear-gradient(135deg, rgb(0, 128, 148) 0px, rgb(0, 128, 148) 100%)",
+      "linear-gradient(79.54deg, rgba(73, 73, 73, 0.4) 16.78%, rgba(77, 77, 77, 0.5) 46.33%, rgba(102, 102, 102, 0.5) 73.76%, rgba(128, 128, 128, 0.5) 94.21%)",
+      "linear-gradient(90deg, rgb(17, 17, 18), rgb(26, 26, 27), rgb(17, 17, 18))",
+      "linear-gradient(90deg, rgba(0, 0, 0, 0.9) 2%, rgba(0, 0, 0, 0) 54%, rgba(0, 0, 0, 0))",
+      "linear-gradient(rgba(0, 0, 0, 0.75) 0px, rgba(0, 0, 0, 0))"
+    ],
+    "patterns": [
+      "eyebrow + centered heading",
+      "dark translucent card",
+      "teal outline CTA",
+      "teaser carousel w/ dots",
+      "abstract teal light-wave backgrounds"
+    ]
+  },
+  "componentStyle": {
+    "button": {
+      "background": "transparent",
+      "color": "#ffffff",
+      "border": "1px solid #00c2de",
+      "borderRadius": "2px",
+      "padding": "16px 34px",
+      "font": "600 16px Open Sans",
+      "source": {
+        "url": "https://www.amd.com/en.html",
+        "label": "Explore AI Solutions"
+      }
+    },
+    "carouselArrow": {
+      "background": "rgba(34,34,34,.3)",
+      "hover": "rgba(102,102,102,.3)"
+    }
+  },
+  "systemComponents": [
+    {
+      "kind": "header",
+      "selector": "header.common-header",
+      "pages": 2,
+      "ctaLabels": [
+        "Products",
+        "Solutions",
+        "Resources & Support",
+        "Shop",
+        "EN"
+      ]
+    },
+    {
+      "kind": "footer",
+      "selector": "footer",
+      "pages": 2,
+      "headingSequence": [
+        "Company",
+        "News & Events",
+        "Resources",
+        "Partners",
+        "Investors"
+      ],
+      "ctaLabels": [
+        "Subscribe to the latest news from AMD"
+      ]
+    },
+    {
+      "kind": "floating-widget",
+      "selector": ".chatbot-container",
+      "pages": 2,
+      "ctaLabels": [
+        "Ask AMD"
+      ]
+    }
+  ],
+  "iconFont": {
+    "families": [
+      "Font Awesome 6 Brands",
+      "Font Awesome 6 Sharp"
+    ],
+    "file": "stardust/current/assets/fonts/fa-sharp-solid-900.woff2",
+    "glyphs": [
+      {
+        "class": "chevron-right-icon",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-angle-right",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-cart-shopping",
+        "pseudo": "::before",
+        "codepoint": "U+F07A",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-globe",
+        "pseudo": "::before",
+        "codepoint": "U+F0AC",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-magnifying-glass",
+        "pseudo": "::before",
+        "codepoint": "U+F002",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-user",
+        "pseudo": "::before",
+        "codepoint": "U+F007",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-xmark",
+        "pseudo": "::before",
+        "codepoint": "U+F00D",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 4,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-angle-left slider__arrow slider__arrow--prev glide__arrow glide__arrow-…",
+        "pseudo": "::before",
+        "codepoint": "U+F104",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 3,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "chevron-up-down-icon",
+        "pseudo": "::before",
+        "codepoint": "U+F078",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-breadcrumb__item cmp-breadcrumb__item--active",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-regular fa-earth-europe",
+        "pseudo": "::before",
+        "codepoint": "U+F7A2",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-regular fa-server",
+        "pseudo": "::before",
+        "codepoint": "U+F233",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-solid fa-cloud",
+        "pseudo": "::before",
+        "codepoint": "U+F0C2",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-solid fa-cloud-plus",
+        "pseudo": "::before",
+        "codepoint": "U+E35E",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-solid fa-laptop",
+        "pseudo": "::before",
+        "codepoint": "U+F109",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "cmp-image__icon fa-sharp fa-solid fa-user-robot",
+        "pseudo": "::before",
+        "codepoint": "U+E04B",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "d-none d-xl-block fass fa-angle-left slider__arrow slider__arrow--prev glide__a…",
+        "pseudo": "::before",
+        "codepoint": "U+F104",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "d-none d-xl-block fass fa-angle-right slider__arrow slider__arrow--next glide__…",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "discord icon",
+        "pseudo": "::before",
+        "codepoint": "U+F392",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "facebook icon",
+        "pseudo": "::before",
+        "codepoint": "U+F39E",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "fass fa-angle-right slider__arrow slider__arrow--next glide__arrow glide__arrow…",
+        "pseudo": "::before",
+        "codepoint": "U+F105",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "fass fa-chevron-down anchor-bar-more-chevron",
+        "pseudo": "::before",
+        "codepoint": "U+F078",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-chevron-down open-menu",
+        "pseudo": "::before",
+        "codepoint": "U+F078",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-chevron-up close-menu",
+        "pseudo": "::before",
+        "codepoint": "U+F077",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "fass fa-house",
+        "pseudo": "::before",
+        "codepoint": "U+F015",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "instagram icon",
+        "pseudo": "::before",
+        "codepoint": "U+F16D",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "linkedin icon",
+        "pseudo": "::before",
+        "codepoint": "U+F0E1",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "newsletter icon",
+        "pseudo": "::before",
+        "codepoint": "U+F0E0",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "video_pause fass fa-pause",
+        "pseudo": "::before",
+        "codepoint": "U+F04C",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en/solutions/ai.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      },
+      {
+        "class": "xtwitter icon",
+        "pseudo": "::before",
+        "codepoint": "U+E61B",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "youtube icon",
+        "pseudo": "::before",
+        "codepoint": "U+F167",
+        "fontFamily": "\"Font Awesome 6 Brands\"",
+        "count": 2,
+        "sources": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "cmp-title__link",
+        "pseudo": "::after",
+        "codepoint": "U+F078",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 1,
+        "sources": [
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "fass fa-messages",
+        "pseudo": "::before",
+        "codepoint": "U+F4B6",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 1,
+        "sources": [
+          "https://www.amd.com/en.html"
+        ]
+      },
+      {
+        "class": "fass fa-paper-plane",
+        "pseudo": "::before",
+        "codepoint": "U+F1D8",
+        "fontFamily": "\"Font Awesome 6 Sharp\"",
+        "count": 1,
+        "sources": [
+          "https://www.amd.com/en.html"
+        ]
+      }
+    ]
+  },
+  "voice": {
+    "heroHeadline": "Your Trusted Partner for Advancing AI",
+    "tagline": "AMD delivers leadership high-performance and adaptive computing solutions to advance data center AI, AI PCs, intelligent edge devices, gaming, & beyond.",
+    "firstParagraph": "AI is reshaping every business function. AMD helps you move from ambition to outcomes with a trusted, open, and flexible compute foundation.",
+    "ctaSamples": [
+      "Explore AI Solutions",
+      "Learn More",
+      "View Case Study"
+    ],
+    "heroImage": {
+      "url": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4607950-aai-homepage-hero.jpg",
+      "w": 2898,
+      "h": 1206,
+      "page": "https://www.amd.com/en.html"
+    },
+    "heroMedium": {
+      "page": "https://www.amd.com/en/solutions/ai.html",
+      "kind": "video",
+      "poster": "https://www.amd.com/content/dam/amd/en/images/backgrounds/abstract/4997850-aai-hero-banner-2026.jpg",
+      "loop": true,
+      "muted": true,
+      "autoplay": false,
+      "note": "background video in /solutions/ai hero (src resolved at runtime)"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "View Case Study",
+        "count": 12
+      },
+      {
+        "label": "Learn More",
+        "count": 9
+      },
+      {
+        "label": "Read News Release",
+        "count": 3
+      },
+      {
+        "label": "Newsroom",
+        "count": 3
+      },
+      {
+        "label": "AMD Website Accessibility Statement",
+        "count": 2
+      },
+      {
+        "label": "Products",
+        "count": 2
+      },
+      {
+        "label": "Solutions",
+        "count": 2
+      },
+      {
+        "label": "Resources & Support",
+        "count": 2
+      },
+      {
+        "label": "Shop",
+        "count": 2
+      },
+      {
+        "label": "EN",
+        "count": 2
+      },
+      {
+        "label": "Explore AI Solutions",
+        "count": 2
+      },
+      {
+        "label": "Subscribe to the latest news from AMD",
+        "count": 2
+      }
+    ],
+    "headingFrequency": []
+  },
+  "crossPromo": {
+    "detected": false
+  },
+  "register": "brand"
+}

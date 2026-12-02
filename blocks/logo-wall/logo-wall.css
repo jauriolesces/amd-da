@@ -1,0 +1,77 @@
+/* logo-wall — "Leading Businesses Trust AMD" (amd-site animatedImages marquee) */
+.logo-wall .logo-wall-inner {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.logo-wall .head-eyebrow p {
+  display: block;
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.logo-wall .row-center {
+  justify-content: center;
+}
+
+.logo-wall .btn-row {
+  margin-bottom: 26px;
+  border: 1px solid transparent;
+}
+
+.logo-wall .logo-wall-row {
+  position: relative;
+  overflow: hidden;
+}
+
+.logo-wall .logo-wall-outer {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent);
+}
+
+.logo-wall .logo-wall-stage {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  will-change: transform;
+}
+
+.logo-wall .logo-wall-item {
+  flex: 0 0 auto;
+}
+
+.logo-wall .logo-wall-item picture {
+  display: block;
+}
+
+.logo-wall .logo-wall-item img {
+  display: block;
+  width: 150px;
+  height: auto;
+  min-height: 40px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+@media (width >= 769px) {
+  .logo-wall .logo-wall-stage {
+    gap: 60px;
+  }
+}
+
+@media (width >= 1200px) {
+  .logo-wall .col-xl-6 {
+    width: 50%;
+  }
+}

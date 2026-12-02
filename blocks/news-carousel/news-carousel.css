@@ -1,0 +1,258 @@
+/* news-carousel — "Latest News" (relatedContentCoveo) + the bg-bottom section art */
+.news-carousel {
+  position: relative;
+}
+
+.news-carousel .news-bg {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.news-carousel .news-bg picture {
+  display: block;
+  width: 100%;
+}
+
+.news-carousel .news-bg img {
+  width: 100%;
+  height: auto;
+  object-position: 50% 100%;
+}
+
+.news-carousel .news-inner {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.news-carousel .news-head {
+  align-items: center;
+}
+
+.news-carousel .col-title,
+.news-carousel .col-btn {
+  width: 50%;
+}
+
+.news-carousel .news-head h2 {
+  margin-bottom: 16px;
+  color: var(--c-light);
+}
+
+.news-carousel .btn-row {
+  justify-content: flex-end;
+  margin-bottom: 26px;
+  border: 1px solid transparent;
+}
+
+.news-carousel .news-glide {
+  position: relative;
+  color: var(--c-light);
+}
+
+.news-carousel .news-track {
+  margin: 0 -1.625rem;
+  overflow: hidden;
+  touch-action: pan-y;
+}
+
+.news-carousel .news-slides {
+  display: flex;
+  margin: 0 0 26px;
+  padding: 0;
+  list-style: none;
+  white-space: nowrap;
+  transform: translateX(50px);
+}
+
+.news-carousel .news-slide {
+  display: flex;
+  flex: 0 0 260px;
+  margin-right: 5px;
+  white-space: normal;
+}
+
+.news-carousel .news-slide + .news-slide {
+  margin-left: 5px;
+}
+
+.news-carousel .news-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+  background-color: var(--c-card);
+  border: 1px solid rgb(0 0 0 / 12.5%);
+  border-radius: 5px;
+  box-shadow: var(--shadow-card);
+  container-type: inline-size;
+}
+
+.news-carousel .news-card-media {
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+  line-height: 0;
+}
+
+/* the image link adds no box of its own (the source's anchor collapses around the image) */
+.news-carousel .news-card-media a {
+  display: contents;
+}
+
+.news-carousel .news-card-media img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.news-carousel .news-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 16px 16px 6px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.news-carousel .news-card-title :is(h4, h5, h6) {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.news-carousel .news-card-text {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.news-carousel .news-card-text p {
+  flex-grow: 1;
+  margin-bottom: 10px;
+}
+
+.news-carousel .news-card-date p {
+  margin: 0;
+  color: var(--c-grey);
+}
+
+.news-carousel .glide-bullets {
+  height: 50px;
+  padding: 0 0 26px;
+  text-align: center;
+  line-height: 0;
+}
+
+.news-carousel .glide-bullets button {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  padding: 0;
+  background-color: var(--c-grey-mid);
+  border: 0;
+  border-radius: 100%;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.news-carousel .glide-arrow {
+  display: none;
+}
+
+@media (width >= 768px) {
+  .news-carousel .col-title {
+    width: 58.3333%;
+  }
+
+  .news-carousel .col-btn {
+    width: 41.6667%;
+  }
+}
+
+@media (width >= 992px) {
+  .news-carousel .news-track {
+    margin: 0;
+  }
+
+  .news-carousel .news-slides {
+    transform: none;
+  }
+
+  .news-carousel .news-slide {
+    flex: 0 0 calc((100% - 30px) / 4);
+  }
+
+  .news-carousel .news-card-body {
+    padding-bottom: 16px;
+  }
+
+  .news-carousel .glide-bullets button:nth-child(n+6) {
+    display: none;
+  }
+
+  .news-carousel .glide-arrow {
+    position: absolute;
+    top: 45%;
+    z-index: 2;
+    display: block;
+    width: 40px;
+    height: 84px;
+    margin: 0;
+    padding: 26px 10px;
+    color: #fff;
+    background-color: rgb(34 34 34 / 30%);
+    border: 0;
+    border-radius: 2px;
+    box-shadow: 0 8px 16px 0 rgb(0 0 0 / 10%);
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .news-carousel .glide-arrow .icon {
+    width: 20px;
+    height: 32px;
+  }
+
+  .news-carousel .glide-arrow-prev {
+    left: -40px;
+  }
+
+  .news-carousel .glide-arrow-next {
+    right: -40px;
+  }
+}
+
+/* the source's trailing angle-right icon on this CTA (decorative: CSS only) */
+.news-carousel .btn-row a:any-link::after {
+  content: "";
+  display: inline-block;
+  box-sizing: content-box;
+  width: 10px;
+  height: 16px;
+  padding-left: clamp(0rem, -0.446rem + 1.19vw, 0.625rem);
+  vertical-align: -2px;
+  background-color: currentcolor;
+  mask: url("/icons/angle-right.svg") center / contain no-repeat;
+}
+
+/* the card's hidden hit link sits on the image's vertical centre (lifted: 22px at (imgH - 22) / 2) */
+.news-carousel .news-card-hit {
+  position: absolute;
+  top: calc(28.125cqw - 11.6px);
+  left: 0;
+  right: 0;
+  height: 22px;
+}

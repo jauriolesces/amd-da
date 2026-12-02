@@ -1,0 +1,189 @@
+/* resource-cards — resources teaser row on the fixed-parallax ground */
+.resource-cards {
+  position: relative;
+  margin: -1px 0;
+  clip-path: inset(0);
+  color: var(--c-light);
+}
+
+.resource-cards .resource-cards-bg {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(1px);
+}
+
+.resource-cards .resource-cards-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("/img/amd/4997850-aai-fade-background-2026.jpg") center / cover no-repeat;
+}
+
+.resource-cards > .container-lg {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+/* head (.row--center .col-md-8 .text .text--center) */
+.resource-cards .resource-cards-headrow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: calc(var(--gutter) * -1);
+  margin-right: calc(var(--gutter) * -1);
+}
+
+.resource-cards .resource-cards-headcol {
+  width: 100%;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.resource-cards .resource-cards-head {
+  color: var(--c-light);
+  text-align: center;
+}
+
+.resource-cards .resource-cards-label :is(h1, h2, h3, h4, h5, h6) {
+  display: block;
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.resource-cards .resource-cards-heading :is(h2, h3, h4) {
+  margin-bottom: 1rem;
+  font-family: var(--font-expressive);
+  font-size: clamp(30px, 22.2px + 1.36vw, 44px);
+  font-weight: 600;
+  line-height: clamp(36px, 28.2px + 1.36vw, 50px);
+  color: inherit;
+  text-wrap: balance;
+}
+
+.resource-cards .resource-cards-heading em {
+  font-style: normal;
+  color: var(--c-teal);
+}
+
+.resource-cards .resource-cards-heading p {
+  margin-bottom: 1.625rem;
+}
+
+/* cards (row-cols-md-2 row-cols-lg-4, teaser cards) */
+.resource-cards .resource-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: calc(var(--gutter) * -1);
+  margin-right: calc(var(--gutter) * -1);
+}
+
+.resource-cards .resource-cards-col {
+  display: flex;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.resource-cards .resource-cards-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  width: 100%;
+  margin-bottom: 56px;
+  overflow: hidden;
+  color: #fff;
+  background-color: var(--c-card);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(5px);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.resource-cards .resource-cards-card:hover,
+.resource-cards .resource-cards-card:focus-within {
+  border-color: var(--c-teal);
+  box-shadow: 0 4px 10px 0 rgb(0 0 0 / 24%);
+}
+
+.resource-cards .resource-cards-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.resource-cards .resource-cards-title :is(h3, h4, h5, h6) {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: inherit;
+}
+
+.resource-cards .resource-cards-text {
+  flex-grow: 1;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.resource-cards .resource-cards-text p,
+.resource-cards .resource-cards-links p {
+  margin: 0;
+}
+
+.resource-cards .resource-cards-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.resource-cards .resource-cards-links a {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: var(--c-link-blue);
+}
+
+.resource-cards .resource-cards-links .icon {
+  width: 8.75px;
+  height: 14px;
+  margin-left: 4px;
+  vertical-align: -2px;
+}
+
+@media (width >= 768px) {
+  .resource-cards .resource-cards-headcol {
+    width: 66.6667%;
+  }
+
+  .resource-cards .resource-cards-col {
+    width: 50%;
+  }
+}
+
+@media (width >= 992px) {
+  .resource-cards .resource-cards-col {
+    width: 25%;
+  }
+
+  .resource-cards .resource-cards-text {
+    padding-bottom: 0;
+  }
+}

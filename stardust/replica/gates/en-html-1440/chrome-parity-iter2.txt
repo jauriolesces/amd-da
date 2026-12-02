@@ -1,0 +1,11 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.amd.com/en.html (live side from cache stardust/replica/gates/en-html-1440/chrome-live.json, probed 2026-11-16T23:17:12.992Z — delete the file to re-probe)
+  build: http://localhost:8791/en-html-proposed.html
+
+■ header: 1 delta(s) — 5 paired of 5/5 texts, 1/1 icons
+  PAIR         "EN"  Δw -2px (28→26); <a> box 42×42 → 42×17; <a> paddingTop 10px → 0px
+
+■ footer: ✓ parity — 40 paired of 40/40 texts, 0/0 icons
+  OFFSET       the region and its 40 paired text(s) sit Δy -2px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+
+✗ 1 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://www.amd.com/en/solutions/ai.html
+  other    4 capped box(es) outside the section tier (in the JSON) — e.g. 315px #uw-skip-to-main
+  modules  3 sections: capped 1600 ×2 · full-bleed ×1
+  contentMaxWidth 1600px (module) · shellMaxWidth fluid · root div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.container-parsys.content-wrapper
+build  http://localhost:8791/en-solutions-ai-html-proposed.html
+  modules  2 sections: capped 1600 ×1 · full-bleed ×1
+  contentMaxWidth 1600px (module) · shellMaxWidth fluid · root body.noscroll
+rows
+  ✓ content cap: live 1600px = build 1600px (±20, shared module cap)
+  ⚠ sections: live 3 vs build 2 top-level sections — module rows compared by order up to the shorter side, advisory until the structure matches
+  ⚠ module 1/3: live full-bleed (div.cmp-container > div.cmp-container__content > div.aem-Grid.aem-Grid--12 > div.anchorBar.parbase) → build 1600px (div.container-parsys.hero-parsys > section.ai-hero > div.ai-hero__content > div.container-lg)
+  ⚠ module 2/3: live 1600px (#challenge > div.cmp-container__content > div.container-lg) → build full-bleed (body.noscroll > button.chatbot-launcher)
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/en-solutions-ai-html-2560/cap-iter.json)

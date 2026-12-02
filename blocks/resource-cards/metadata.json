@@ -1,0 +1,11 @@
+{
+  "variantName": "resource-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "resource-cards",
+  "visualCharacteristics": "Centred head (small eyebrow heading and impact sub-heading) and a row of teaser cards, two across from 768px and four from 992px, over the fixed-parallax ground.",
+  "contentPattern": "Classified by content: a head (h2 shown as an eyebrow, h3 with teal <em> accent); one card per row (h3 with the link, description paragraph(s), link paragraph). In a single flattened cell a new card starts at each linked heading.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Resources section near the end of the AI Solutions program page.",
+  "reuseGuidance": "Use for text-only resource/link teasers. For cards with images or icons use feature-cards."
+}

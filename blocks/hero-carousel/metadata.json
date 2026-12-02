@@ -1,0 +1,11 @@
+{
+  "variantName": "hero-carousel",
+  "baseBlock": "carousel",
+  "canonicalModel": "hero-carousel",
+  "visualCharacteristics": "Full-bleed hero art with a display headline (teal <em> emphasis), lede and bold CTA, followed by a row of news cards that glide one per step below 1200px with bullets and swipe.",
+  "contentPattern": "Rows classified by content: an art row of pictures only (desktop art, optional mobile art below 576px); a lead row with h1 (SEO title, hidden when an h2 follows), h2 display headline, lede paragraph and bold CTA link; one card row per h3 (picture | h3 title, description, link).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Home page hero showcase at the top of the landing page.",
+  "reuseGuidance": "Use for a landing-page hero that combines a headline/CTA with a strip of teaser cards. For a single static hero use hero; for a video background use video-hero."
+}

@@ -1,0 +1,9 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.amd.com/en.html",
+  "log": [
+    "stitched stardust/replica/gates/all-360/en-html/origin.png: 360x6351 from 8 chunks"
+  ],
+  "fontsFailed": [],
+  "at": "2026-11-17T03:33:32.797Z"
+}

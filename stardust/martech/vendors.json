@@ -1,0 +1,61 @@
+{
+ "pages": 2,
+ "vendors": [
+  {
+   "host": "ga.jspm.io",
+   "pages": 2,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "download.amd.com",
+   "pages": 2,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.amd.com",
+   "pages": 2,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  },
+  {
+   "host": "www.recaptcha.net",
+   "pages": 2,
+   "firstParty": false,
+   "role": "form protection: captcha / antibot",
+   "class": "F",
+   "inCsp": false
+  },
+  {
+   "host": "static.cloud.coveo.com",
+   "pages": 2,
+   "firstParty": false,
+   "role": "search: hosted search service",
+   "class": "S",
+   "inCsp": false
+  },
+  {
+   "host": "js.qualified.com",
+   "pages": 1,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {
+  "Munchkin": 2
+ },
+ "cspHosts": [
+  "amd.pathfactory.com",
+  "*.reachcm.com",
+  "reachcm.com"
+ ]
+}

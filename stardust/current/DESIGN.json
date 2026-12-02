@@ -1,0 +1,753 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-16T22:15:35.342Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/en-html.json",
+      "stardust/current/pages/en-solutions-ai-html.json",
+      "stardust/current/pages/en-html.html",
+      "stardust/current/pages/en-solutions-ai-html.html"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.39.4"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-16T22:15:35.342Z",
+  "title": "Design System: AMD (current state, amd.com)",
+  "tokens": {
+    "colors": {
+      "black": "#000000",
+      "surface-ink": "#111112",
+      "surface-card": "#1a1a1bcc",
+      "border-ink": "#27282b",
+      "white": "#ffffff",
+      "text-soft": "#f8f9fa",
+      "text-muted": "#9d9fa2",
+      "teal": "#00c2de",
+      "teal-deep": "#008094",
+      "link-blue": "#2899ff",
+      "link-blue-light-bg": "#0051c6",
+      "gray-400": "#adb5bd",
+      "gray-600": "#6c757d"
+    },
+    "typography": {
+      "display-hero": {
+        "fontFamily": "Klavika, arial, sans-serif",
+        "fontSize": "54.4px",
+        "fontWeight": 600,
+        "lineHeight": "56px"
+      },
+      "display-h1": {
+        "fontFamily": "Klavika, arial, sans-serif",
+        "fontSize": "41.6px",
+        "fontWeight": 500,
+        "lineHeight": "44.8px"
+      },
+      "heading-section": {
+        "fontFamily": "\"Open Sans\", arial, sans-serif",
+        "fontSize": "27.8px",
+        "fontWeight": 700
+      },
+      "heading-card": {
+        "fontFamily": "\"Open Sans\", arial, sans-serif",
+        "fontSize": "22.15px",
+        "fontWeight": 700
+      },
+      "heading-small": {
+        "fontFamily": "\"Open Sans\", arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 600
+      },
+      "body": {
+        "fontFamily": "\"Open Sans\", arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 400,
+        "lineHeight": "24px"
+      },
+      "button": {
+        "fontFamily": "\"Open Sans\", arial, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": 600
+      }
+    },
+    "rounded": {
+      "xs": "2px",
+      "sm": "4px",
+      "md": "5px",
+      "lg": "12px",
+      "pill": "999px",
+      "circle": "50%"
+    },
+    "spacing": {
+      "button-y": "16px",
+      "button-x": "34px",
+      "nav-y": "26px",
+      "nav-x": "36.24px"
+    }
+  },
+  "extensions": {
+    "colorMeta": {
+      "black": {
+        "role": "background",
+        "displayName": "Page Black"
+      },
+      "teal": {
+        "role": "accent",
+        "displayName": "AMD Teal (eyebrows, CTA borders)"
+      },
+      "text-muted": {
+        "role": "text-secondary",
+        "displayName": "Muted Gray"
+      },
+      "link-blue": {
+        "role": "link",
+        "displayName": "Link Blue"
+      },
+      "surface-card": {
+        "role": "surface",
+        "displayName": "Translucent Card"
+      },
+      "white": {
+        "role": "text",
+        "displayName": "Heading White"
+      }
+    },
+    "shadows": [
+      {
+        "name": "nav",
+        "value": "rgba(0,0,0,0.24) 0px 2px 6px 0px",
+        "purpose": "Top nav bar / cards (78 uses)"
+      },
+      {
+        "name": "carousel-btn",
+        "value": "rgba(0,0,0,0.1) 0px 8px 16px 0px",
+        "purpose": "Carousel prev/next buttons"
+      }
+    ],
+    "gradients": [
+      "linear-gradient(90deg, rgb(17,17,18), rgb(26,26,27), rgb(17,17,18))",
+      "linear-gradient(90deg, rgba(0,0,0,0.9) 2%, rgba(0,0,0,0) 54%, rgba(0,0,0,0))",
+      "linear-gradient(rgba(0,0,0,0.75) 0px, rgba(0,0,0,0))"
+    ],
+    "fonts": [
+      {
+        "family": "Open Sans",
+        "weights": [
+          400,
+          500,
+          600,
+          700
+        ],
+        "files": [
+          "assets/fonts/open-sans-v34-latin-{regular,500,600,700}.woff2",
+          "assets/fonts/open-sans-v34-latin-ext-{regular,500,600,700}.woff2"
+        ],
+        "license": "open (SIL OFL 1.1)",
+        "role": "body + most headings"
+      },
+      {
+        "family": "Klavika",
+        "weights": [
+          500,
+          700,
+          "700 italic"
+        ],
+        "files": [
+          "assets/fonts/Klavika-Medium.woff",
+          "assets/fonts/Klavika-Bold.woff",
+          "assets/fonts/Klavika-BoldItalic.woff"
+        ],
+        "license": "commercial (Process Type Foundry) — webfont licence must be confirmed by AMD before reuse",
+        "role": "hero / H1 display"
+      },
+      {
+        "family": "Font Awesome 6 Sharp",
+        "weights": [
+          900
+        ],
+        "files": [
+          "assets/fonts/fa-sharp-solid-900.woff2"
+        ],
+        "license": "commercial (Font Awesome Pro)",
+        "role": "icon font"
+      },
+      {
+        "family": "Font Awesome 6 Brands",
+        "weights": [
+          400
+        ],
+        "files": [
+          "assets/fonts/fa-brands-400.woff2"
+        ],
+        "license": "free (Font Awesome Free, OFL/CC BY 4.0)",
+        "role": "social icons"
+      }
+    ],
+    "componentStyle": [
+      {
+        "name": "button-outline-teal",
+        "css": "background: transparent; color: #fff; border: 1px solid #00c2de; border-radius: 2px; padding: 16px 34px; font: 600 16px \"Open Sans\"",
+        "source": {
+          "url": "https://www.amd.com/en.html",
+          "label": "Explore AI Solutions"
+        }
+      },
+      {
+        "name": "carousel-arrow",
+        "css": "background: rgba(34,34,34,.3); border-radius: 2px; padding: 26px 10px; hover background rgba(102,102,102,.3)",
+        "source": {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "#carousel-01a2c35eb2 button"
+        }
+      },
+      {
+        "name": "top-nav",
+        "css": "background: #000; height: 86px; padding: 26px 36.24px; box-shadow: rgba(0,0,0,.24) 0 2px 6px",
+        "source": {
+          "url": "https://www.amd.com/en.html",
+          "selector": "header.common-header nav"
+        }
+      },
+      {
+        "name": "card-dark",
+        "css": "background: rgba(26,26,27,.8); border-radius: 12px",
+        "source": {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "selector": "article > div"
+        }
+      }
+    ],
+    "motifs": [
+      "all-black canvas with teal (#00c2de) eyebrow labels above centered section headings",
+      "cyan/teal light-streak wave imagery as section backdrops (fixed-parallax on /solutions/ai)",
+      "translucent dark cards with 12px radius",
+      "teal-outline rectangular CTAs (2px radius)",
+      "dotted carousel pagination"
+    ],
+    "voice": {
+      "heroHeadline": {
+        "https://www.amd.com/en.html": "Your Trusted Partner for Advancing AI",
+        "https://www.amd.com/en/solutions/ai.html": "AI Solutions Start with AMD"
+      },
+      "ctaSamples": [
+        "Explore AI Solutions",
+        "See More Stories",
+        "Explore Developer Central",
+        "Subscribe to the latest news from AMD"
+      ],
+      "register": "brand"
+    },
+    "breakpoints": {
+      "containerMaxWidth": "1600px",
+      "probeWidth": 2560,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 1600,
+          "via": "max-width",
+          "selector": "div.container-parsys.bg-top > div.cmp-container > div.cmp-container__content > div.container-lg",
+          "pages": [
+            "https://www.amd.com/en.html",
+            "https://www.amd.com/en/solutions/ai.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 615,
+          "via": "fixed",
+          "selector": "div.text.text-light > div.cmp-text > h2 > span.expressiveReg",
+          "pages": [
+            "https://www.amd.com/en.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 348,
+          "via": "other",
+          "selector": "div.glide.false > div.glide__track > div.glide__slides > article.glide__slide.glide__slide--clone",
+          "pages": [
+            "https://www.amd.com/en.html",
+            "https://www.amd.com/en/solutions/ai.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 285,
+          "via": "fixed",
+          "selector": "#text-76a11b76ea > h3 > span.expressiveSmall",
+          "pages": [
+            "https://www.amd.com/en.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 248,
+          "via": "fixed",
+          "selector": "div.container-lg > div.aem-Grid.aem-Grid--12 > div.button.btn > a",
+          "pages": [
+            "https://www.amd.com/en.html",
+            "https://www.amd.com/en/solutions/ai.html"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://www.amd.com/en.html",
+          "section": 0,
+          "selector": "#skipToMain",
+          "px": null
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "section": 1,
+          "selector": "#page-editable-d0d58e1a21 > div.amd-bs5.background-black > div.container-parsys.root-flex-wrapper",
+          "px": 1600
+        },
+        {
+          "url": "https://www.amd.com/en.html",
+          "section": 2,
+          "selector": "#page-editable-d0d58e1a21 > div.amd-bs5.background-black > div.chatbot-container",
+          "px": null
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "section": 0,
+          "selector": "#skipToMain",
+          "px": null
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "section": 1,
+          "selector": "#page-editable-f9ab8c93a5 > div.amd-bs5.background-black > div.container-parsys.root-flex-wrapper",
+          "px": 1600
+        },
+        {
+          "url": "https://www.amd.com/en/solutions/ai.html",
+          "section": 2,
+          "selector": "#page-editable-f9ab8c93a5 > div.amd-bs5.background-black > div.chatbot-container",
+          "px": null
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-16T22:15:38.564Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://www.amd.com/en.html",
+          "https://www.amd.com/en/solutions/ai.html"
+        ]
+      }
+    },
+    "metadata": {
+      "siteName": "AMD",
+      "themeColor": "#000000",
+      "defaultLocale": "en",
+      "favicon": "stardust/current/assets/favicon.ico",
+      "logo": "stardust/current/assets/logo.svg"
+    },
+    "modules": [
+      {
+        "id": "candidate-site-header",
+        "name": "site-header",
+        "slots": [
+          {
+            "name": "logo",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "primary-nav",
+            "type": "link-list",
+            "required": true
+          },
+          {
+            "name": "utility-actions",
+            "type": "link-list",
+            "required": false
+          },
+          {
+            "name": "language",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": "header.common-header"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": "header.common-header"
+          }
+        ],
+        "signals": [
+          "ctas: Products/Solutions/Resources & Support/Shop/EN on both pages",
+          "experiencefragment cmp-header"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "system component (AEM experience fragment); behaviour in stardust/chrome/header-contract.json"
+      },
+      {
+        "id": "candidate-site-footer",
+        "name": "site-footer",
+        "slots": [
+          {
+            "name": "newsletter-cta",
+            "type": "link",
+            "required": true
+          },
+          {
+            "name": "social-links",
+            "type": "link-list",
+            "required": false
+          },
+          {
+            "name": "link-columns",
+            "type": "link-list",
+            "required": true
+          },
+          {
+            "name": "legal-links",
+            "type": "link-list",
+            "required": false
+          },
+          {
+            "name": "copyright",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": "footer"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": "footer"
+          }
+        ],
+        "signals": [
+          "headings h6: Company/News & Events/Resources/Partners/Investors on both",
+          "40+ shared footer CTA labels"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "system component (experiencefragment)"
+      },
+      {
+        "id": "candidate-hero",
+        "name": "hero",
+        "slots": [
+          {
+            "name": "eyebrow",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "lede",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "background",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "breadcrumb",
+            "type": "link-list",
+            "required": false
+          },
+          {
+            "name": "feature-tiles",
+            "type": "card-list",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".heroShowcase",
+            "variant": "showcase (headline + 3 news tiles)"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": ".heroExpressive",
+            "variant": "expressive (breadcrumb + h1 + lede + anchor tabs)"
+          }
+        ],
+        "signals": [
+          "first container-parsys before .content-wrapper on both pages",
+          "Klavika display heading on both"
+        ],
+        "confidence": "medium",
+        "status": "candidate",
+        "note": "two AEM hero components; may split into two modules"
+      },
+      {
+        "id": "candidate-section-intro",
+        "name": "section-intro",
+        "slots": [
+          {
+            "name": "eyebrow",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "intro",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".text.eyebrow-color-teal.eyebrow-align-center"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": ".container-parsys.fixed-parallax .cmp-text"
+          }
+        ],
+        "signals": [
+          "teal eyebrow above centered h2 on both pages (Why AMD / Powering AI Everywhere)"
+        ],
+        "confidence": "medium",
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-feature-cards-3up",
+        "name": "feature-cards",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "link",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".columns.amd-flex-align-stretch-bg"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": "#why-amd .columns, #development .columns"
+          }
+        ],
+        "signals": [
+          "3-column dark cards heading+text (Broadest Portfolio… / Run Every AI Workload…)"
+        ],
+        "confidence": "medium",
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-card-carousel",
+        "name": "card-carousel",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cards",
+            "type": "card-list",
+            "required": true
+          },
+          {
+            "name": "card.image",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "card.title",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "card.body",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "card.link",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".carousel (AI portfolio, Latest News)"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": "#container-08d197eeee .carousel (customer stories)"
+          }
+        ],
+        "signals": [
+          ".carousel cmp-teaser on both",
+          "carousel-arrow hover style on both (#carousel-01a2c35eb2)",
+          "dot pagination"
+        ],
+        "confidence": "high",
+        "status": "candidate"
+      },
+      {
+        "id": "candidate-resource-tiles",
+        "name": "resource-tiles",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "tiles",
+            "type": "card-list",
+            "required": true
+          },
+          {
+            "name": "tile.title",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "tile.body",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "tile.link",
+            "type": "link",
+            "required": false
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".container-parsys.slab-middle (Developer Central)"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": "Resources section (Developer Central / AI Developer Program / AMD Silo AI / Latest Blogs)"
+          }
+        ],
+        "signals": [
+          "heading \"Developer Central\" on both pages"
+        ],
+        "confidence": "low",
+        "status": "candidate",
+        "note": "promo slab on home vs 4-tile grid on AI page — confirm in direct --prep"
+      },
+      {
+        "id": "candidate-ask-amd-chat",
+        "name": "ask-amd-chatbot",
+        "slots": [
+          {
+            "name": "launcher",
+            "type": "button",
+            "required": true
+          }
+        ],
+        "instances": [
+          {
+            "slug": "en-html",
+            "selector": ".chatbot-container"
+          },
+          {
+            "slug": "en-solutions-ai-html",
+            "selector": ".chatbot-container"
+          }
+        ],
+        "signals": [
+          "identical .chatbot parbase + .feedback on both pages"
+        ],
+        "confidence": "high",
+        "status": "candidate",
+        "note": "dynamic widget — classify in stardust:dynamics"
+      }
+    ],
+    "layoutBreakpoints": {
+      "source": "media queries in /etc.clientlibs/{amd-site,common-ui}/clientlibs/clientlib-webpack.min.css (Bootstrap 5 grid)",
+      "values": [
+        {
+          "name": "sm",
+          "value": "576px"
+        },
+        {
+          "name": "md",
+          "value": "768px"
+        },
+        {
+          "name": "lg",
+          "value": "992px"
+        },
+        {
+          "name": "xl",
+          "value": "1200px"
+        },
+        {
+          "name": "xxl",
+          "value": "1400px"
+        }
+      ],
+      "mostUsed": [
+        "768px (72 rules)",
+        "1200px (88 rules)",
+        "576px (58 rules)"
+      ],
+      "gateWidths": [
+        1440,
+        360
+      ]
+    },
+    "consent": {
+      "manager": "OneTrust",
+      "acceptSelector": "#onetrust-accept-btn-handler"
+    },
+    "contentRoot": {
+      "selector": ".root-flex-wrapper > .cmp-container > .cmp-container__content > .aem-Grid > .container-parsys.content-wrapper",
+      "heroSelector": ".root-flex-wrapper .aem-Grid > .container-parsys:not(.content-wrapper) (heroShowcase | heroExpressive)",
+      "capProbeRoot": "#page-editable-*",
+      "note": "no <main>; header/footer are experiencefragment siblings; skip link #skipToMain href=#"
+    }
+  }
+}

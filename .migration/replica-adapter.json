@@ -1,0 +1,48 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "0.39.4",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://www.amd.com",
+  "previewBase": "https://main--55a26b6d--aemcoder.aem.page/en",
+  "convertedAt": "2026-12-02T18:11:47.928Z",
+  "counts": {
+    "pages": 2,
+    "templates": 2,
+    "blockVariants": 11
+  },
+  "templateNames": {
+    "en-html": {
+      "name": "home",
+      "description": "Site home page: hero showcase with news cards, value-proposition cards, partner logo wall, portfolio and news carousels."
+    },
+    "en-solutions-ai-html": {
+      "name": "solution-program",
+      "description": "Solution/program page: video hero with breadcrumb, sticky anchor bar, feature-card sections, customer story carousel, resource cards and a timed promo modal."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-02T18:12:09.113Z",
+    "pages": [
+      {
+        "slug": "www_amd_com_en_html--96b02147",
+        "captured": 5,
+        "total": 5,
+        "url": "https://aem-20261202--amd-da--jauriolesces.aem.page/en"
+      },
+      {
+        "slug": "www_amd_com_en_solutions_ai_html--b449da0c",
+        "captured": 6,
+        "total": 6,
+        "url": "https://aem-20261202--amd-da--jauriolesces.aem.page/en/solutions/ai"
+      }
+    ],
+    "variants": {
+      "total": 11,
+      "cropped": 11
+    }
+  }
+}

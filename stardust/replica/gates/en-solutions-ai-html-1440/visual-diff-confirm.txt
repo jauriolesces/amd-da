@@ -1,0 +1,706 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/en-solutions-ai-html-1440/vdiff-confirm/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 51 images, build renders 21. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • HEADING FACE: <h1> "AI Solutions Start with AMD" is 41.6px Encode Sans Semi Condensed in build vs 41.6px Klavika in source. A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 392,
+  "textLen": 252,
+  "images": [
+   {
+    "src": "spin_wh.svg",
+    "natural": "40x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "body_wh.svg",
+    "natural": "60x60",
+    "rendered": "44x44",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "spin_wh.svg",
+    "natural": "40x40",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "amd-header-logo.svg",
+    "natural": "300x72",
+    "rendered": "110x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "empty-cart-icon.svg",
+    "natural": "127x112",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4719371-abstract-dots-lines-transparent-left-fade.png",
+    "natural": "1920x1080",
+    "rendered": "613x345",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-modern-infrastructure-ebook-cover.png",
+    "natural": "1200x675",
+    "rendered": "437x246",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-ai-ready-enterprise-ebook-cover.png",
+    "natural": "1200x675",
+    "rendered": "437x246",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-meta-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-openai-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5066100-atnt-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4641201-cisco-healthcare-thumbnail.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4797102-hitachi-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4775650-amd-tensorwave-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-meta-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-openai-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5066100-atnt-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4641201-cisco-healthcare-thumbnail.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4797102-hitachi-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4775650-amd-tensorwave-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-meta-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-openai-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5066100-atnt-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4641201-cisco-healthcare-thumbnail.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4797102-hitachi-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4775650-amd-tensorwave-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5534244-amd-world-tour-key-art.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "amd-logo-white.png",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=3&event=%7B%7D&event_id=4bacffa6-4207-43d1-88f4-50d8fa9c2bdd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=37&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=3&event=%7B%7D&event_id=4bacffa6-4207-43d1-88f4-50d8fa9c2bdd&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=37&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=3&event=%7B%7D&event_id=05f66b14-1fa1-4a1f-8d99-b121cd91145d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=40&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=3&event=%7B%7D&event_id=05f66b14-1fa1-4a1f-8d99-b121cd91145d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=40&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "AMD-Logo-700x394.png",
+    "natural": "700x394",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "0?ti=97199399&Ver=2&mid=a85db8ff-ddd4-436f-9666-3d1019e550dc&bo=1&sid=684926b0e21411f19d649164f649bf6d&vid=68495580e21411f1b00e376036282348&vids=0&msclkid=N&pi=918639831&lg=en-US&sw=1440&sh=1000&sc=24&tl=AMD%20AI%20Solutions%20%7C%20AI%20Infrastructure&p=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&r=&lt=5573&evt=pageLoad&sv=2&cdb=AQED&rn=411695",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "464526.gif",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=08d6b8d3-aad2-4fe8-bd60-55dd5798435b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=35&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1794874866130-99962785&tw_session_start=1&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=08d6b8d3-aad2-4fe8-bd60-55dd5798435b&events=%5B%5B%22pageview%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=35&tw_iframe_status=0&tw_order_quantity=0&tw_pid_src=2&tw_sale_amount=0&tw_session_count=2&tw_session_id=1794874866130-99962785&tw_session_start=1&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "sp.pl?a=10000&d=Tue%2C%2017%20Nov%202026%2000%3A21%3A09%20GMT&n=0&b=AMD%20AI%20Solutions%20%7C%20AI%20Infrastructure&.yp=10150318&f=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&enc=UTF-8&yv=1.17.1&tagmgr=gtm",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=e1ff93f8-ec41-4a8b-aee9-117e5bc09786&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=e1ff93f8-ec41-4a8b-aee9-117e5bc09786&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10008&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=pjqjc&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=f1d776de-5054-4e00-9cf7-b376722284cc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10021&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=f1d776de-5054-4e00-9cf7-b376722284cc&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10021&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=od71v&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=6fd45f16-4f50-40ad-8ade-25be4aaf63d4&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10034&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "adsct?bci=5&cv=100%261&dv=UTC%26en-US%2Cen%26Google%20Inc.%26Linux%20x86_64%26255%261440%261000%264%2624%261440%261000%260%26na%261&eci=2&event_id=6fd45f16-4f50-40ad-8ade-25be4aaf63d4&events=%5B%5B%22auto_long_site_dwell%22%2C%7B%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3bf13b4e-feb8-4137-9bf0-b8ba024dd867&tw_document_href=https%3A%2F%2Fwww.amd.com%2Fen%2Fsolutions%2Fai.html&tw_engaged_ms=10034&tw_iframe_status=0&tw_pid_src=2&tw_session_count=2&tw_session_id=1794874866130-99962785&twpid=tw.1794871267527.215830757350655787&txn_id=nx8jq&type=javascript&version=2.4.12",
+    "natural": "1x1",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "AI Solutions Start with AMD",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "41.6px",
+    "family": "Klavika",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "EN",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Confidently Build Your A",
+    "color": "rgb(248, 249, 250)"
+   },
+   {
+    "text": "The Challenge Ahead",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Why AMD",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Broadest Portfolio – Age",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "No Vendor Lock-In",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Leadership Performance a",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Deployment Options",
+    "color": "rgb(0, 194, 222)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1204,
+    "left": 163
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 392,
+  "textLen": 252,
+  "images": [
+   {
+    "src": "amd-header-logo.svg",
+    "natural": "300x72",
+    "rendered": "110x34",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "empty-cart-icon.svg",
+    "natural": "127x112",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4719371-abstract-dots-lines-transparent-left-fade.png",
+    "natural": "1920x1080",
+    "rendered": "613x345",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5086250-amd-instinct-mi400-series-og.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-modern-infrastructure-ebook-cover.png",
+    "natural": "1200x675",
+    "rendered": "437x246",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-ai-ready-enterprise-ebook-cover.png",
+    "natural": "1200x675",
+    "rendered": "437x246",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4775650-amd-tensorwave-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-meta-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5100969-AAI-amd-openai-2026.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5066100-atnt-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4641201-cisco-healthcare-thumbnail.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4797102-hitachi-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4775650-amd-tensorwave-case-study.jpg",
+    "natural": "1200x675",
+    "rendered": "302x170",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "4997850-aai-fade-background-2026.jpg",
+    "natural": "1920x1080",
+    "rendered": "1440x1000",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "5534244-amd-world-tour-key-art-sm.jpg",
+    "natural": "1782x545",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "amd-logo-white.png",
+    "natural": "101x24",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "AI Solutions Start with AMD",
+    "color": "rgb(248, 249, 250)",
+    "fontSize": "41.6px",
+    "family": "Encode Sans Semi Condensed",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "EN",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Confidently Build Your A",
+    "color": "rgb(248, 249, 250)"
+   },
+   {
+    "text": "The Challenge Ahead",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Why AMD",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Broadest Portfolio – Age",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "No Vendor Lock-In",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Leadership Performance a",
+    "color": "rgb(0, 194, 222)"
+   },
+   {
+    "text": "Deployment Options",
+    "color": "rgb(0, 194, 222)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "row",
+    "width": 1204,
+    "left": 163
+   }
+  ]
+ }
+}

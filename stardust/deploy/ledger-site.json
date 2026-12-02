@@ -1,0 +1,20 @@
+{
+  "/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-17T04:02:11.957Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/solutions/ai": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-17T04:03:25.614Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

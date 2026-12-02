@@ -1,0 +1,35 @@
+{"ts":"2026-11-16T22:10:06Z","skill":"stardust:replica","phase":"extract","event":"start","detail":"extract --prep --dynamics --pages en.html, en/solutions/ai.html (2 pages, breakpoints 1440,360)"}
+{"ts":"2026-11-16T22:10:43Z","skill":"stardust:extract","phase":"prep","event":"start","detail":"crawl 2 pages (en.html, en/solutions/ai.html) --dynamics"}
+{"ts":"2026-11-16T22:52:56Z","skill":"stardust:extract","phase":"prep","event":"end","detail":"2/2 live (playwright, wait slow after consent recapture); types landing 1 · program 1; 8 module candidates; header contract partial (TRUNCATED at request-budget both widths; 3rd run hit ERR_HTTP2_PROTOCOL_ERROR); uncaptured first-level targets: none (no locale root captured)"}
+{"ts":"2026-11-16T22:53:42Z","skill":"stardust:replica","phase":"extract","event":"end","detail":"2/2 live (slow 5000ms); types en-html=landing, en-solutions-ai-html=program; 8 module candidates; uncaptured first-level targets: none (no locale root captured); header contract partial (request budget, Akamai)"}
+{"ts":"2026-11-16T22:53:53Z","skill":"stardust:replica","phase":"preserve-direction","event":"start","detail":"verbatim promotion, empty register, dynamics triage + martech"}
+{"ts":"2026-11-16T22:56:09Z","skill":"stardust:replica","phase":"preserve-direction","event":"end","detail":"verbatim promotion; register empty (pure replica); dynamics 104 rows dispositioned; martech contract all-off, scripts/martech.js scaffolded"}
+{"ts":"2026-11-16T22:56:19Z","skill":"stardust:replica","phase":"recreate","event":"start","detail":"archetypes: en-html (landing), en-solutions-ai-html (program); gates 1440,360"}
+{"ts":"2026-11-17T00:38:26Z","skill":"stardust:replica","phase":"source-fidelity-gate","event":"end","detail":"en-solutions-ai-html (program): 1440 4.25% Δ0, 360 2.13% Δ0; content-diff 0🔴/0 nothing-lost; clip 0; cap-probe PASS; en-html re-checked 3.59%/4.28% after canon.js split"}
+{"ts":"2026-11-17T00:38:26Z","skill":"stardust:replica","phase":"recreate","event":"end","detail":"2/2 archetypes approved hands-off: en-html 1440 3.56%/Δ2, 360 4.29%/Δ2; en-solutions-ai-html 1440 4.25%/Δ0, 360 2.13%/Δ0; prototype table written; 24 new accepted.json entries for owner review"}
+{"ts":"2026-11-17T00:38:37Z","skill":"stardust:replica","phase":"handoff","event":"start","detail":"2 archetypes → migrate/deploy/rollout; publish decided; martech carried over all-off"}
+{"ts":"2026-11-17T00:39:34Z","skill":"stardust:rollout","phase":"A-inventory","event":"start"}
+{"ts":"2026-11-17T00:41:52Z","skill":"stardust:rollout","phase":"A-inventory","event":"end","detail":"2 pages","artifact":"stardust/rollout/coverage/pages.json"}
+{"ts":"2026-11-17T00:41:54Z","skill":"stardust:rollout","phase":"B-block","event":"start"}
+{"ts":"2026-11-17T00:42:23Z","skill":"stardust:rollout","phase":"B-block","event":"end","detail":"13 blocks (11 module, 2 chrome); 11 convert, 0 reuse","artifact":"stardust/rollout/plan.json"}
+{"ts":"2026-11-17T00:42:27Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"start"}
+{"ts":"2026-11-17T00:44:16Z","skill":"stardust:rollout","phase":"B2-dynamic","event":"end","detail":"105 rows verified (103 fresh findings); 0 new dispositions; martech all disabled; no C blocker","artifact":"stardust/dynamic-features.md"}
+{"ts":"2026-11-17T00:44:41Z","skill":"stardust:rollout","phase":"C-deliver","event":"start","detail":"units: foundation, archetype×2, cluster×2, gate-all, final"}
+{"ts":"2026-11-17T03:57:42Z","skill":"stardust:rollout","phase":"C-deliver","event":"end","detail":"7/7 units done: 2/2 pages live+verified; gate-all 1440 3.58%/4.30%, 360 4.42%/7.42%; clip 0; content missing 0; foundation requests 3/3 applied"}
+{"ts":"2026-11-17T03:58:02Z","skill":"stardust:rollout","phase":"D-site","event":"start","detail":"sitemap/robots, redirects sheet, root answer, chrome noindex, origin verify"}
+{"ts":"2026-11-17T03:59:17Z","skill":"stardust:rollout","phase":"D-site","event":"end","detail":"sitemap served 2 = assembled 2; redirects wired (4 rows, published); / 200 via /en; chrome noindex; da-library ok"}
+{"ts":"2026-11-17T03:59:26Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"start","detail":"dynamics Phases 4-5: self rows, parity.json, dynamics-check on live"}
+{"ts":"2026-11-17T04:01:08Z","skill":"stardust:rollout","phase":"D2-dynamic","event":"end","detail":"parity 9 features; dynamics-check 9/9 PASS on aem.live (video playing, modal, menus, carousels, martech gated); owner rows interim"}
+{"ts":"2026-11-17T04:01:16Z","skill":"stardust:rollout","phase":"E-full-site","event":"start","detail":"verify.mjs on live + gate table"}
+{"ts":"2026-11-17T04:01:53Z","skill":"stardust:rollout","phase":"E-full-site","event":"end","detail":"2/2 verified (verify.mjs aem.live); gate table 2/2 pass both widths; marquee, story autoplay, hero video, timed modal running"}
+{"ts":"2026-11-17T04:02:00Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"start","detail":"localize-links --check + href GET on live"}
+{"ts":"2026-11-17T04:02:49Z","skill":"stardust:rollout","phase":"E2-link-audit","event":"end","detail":"284 hrefs: internal 2/2 200, 0 localizable left (footer /en link fixed + republished), 215 out-of-scope amd.com targets kept on source per direction.md decision"}
+{"ts":"2026-11-17T04:02:57Z","skill":"stardust:rollout","phase":"F-optimize","event":"start","detail":"optimize.mjs on live; P1 gate"}
+{"ts":"2026-11-17T04:03:45Z","skill":"stardust:rollout","phase":"F-optimize","event":"end","detail":"open P1 0 · P2 0 · P3 0 (jsonld P2 fixed: source BreadcrumbList carried via metadata); 1 source-parity informational; GATE pass"}
+{"ts":"2026-11-17T04:03:52Z","skill":"stardust:rollout","phase":"G-aem","event":"start","detail":"autofix-aem dry-run over open findings"}
+{"ts":"2026-11-17T04:03:58Z","skill":"stardust:rollout","phase":"G-aem","event":"end","detail":"autofix candidates 0 (no open findings); no edits"}
+{"ts":"2026-11-17T04:04:07Z","skill":"stardust:rollout","phase":"H-report","event":"start","detail":"summary block + learnings"}
+{"ts":"2026-11-17T04:04:49Z","skill":"stardust:rollout","phase":"H-report","event":"end","detail":"pages 2/2 verified; blocks 13/13; health 100 open 0/0/0; pixel table 2/2 both widths (documented overrides); 5 learnings pending"}
+{"ts":"2026-11-17T04:04:57Z","skill":"stardust:rollout","phase":"I-dashboard","event":"start","detail":"dashboard.mjs + done-check"}
+{"ts":"2026-11-17T04:33:20Z","skill":"stardust:rollout","phase":"I-dashboard","event":"end","detail":"dashboard written (2 deployed); done-check: header_parity:6 awaiting owner decisions (proposed in stardust/chrome/header-decisions.proposed.json), all else clear"}
+{"ts":"2026-11-17T04:33:32Z","skill":"stardust:replica","phase":"handoff","event":"end","detail":"2/2 pages live+verified on aem.live; rollout A–I ended; runner done-check complete; owner follow-ups: martech enable, search/assistant/locales, 6 header residuals proposed for sign-off"}

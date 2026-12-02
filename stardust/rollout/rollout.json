@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-17T04:04:12.776Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.amd.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "55a26b6d",
+      "ref": "main"
+    },
+    "liveHost": "main--55a26b6d--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 2,
+    "discovered": 2,
+    "capped": false,
+    "pageCap": 2
+  },
+  "lastRun": {
+    "at": "2026-11-17T04:04:12.776Z",
+    "pages": {
+      "total": 2,
+      "verified": 2,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 0,
+      "converted": 0,
+      "pending": 0
+    },
+    "verifyFailures": 0
+  }
+}

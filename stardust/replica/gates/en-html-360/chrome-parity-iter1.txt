@@ -1,0 +1,53 @@
+[live-session] waiting to pace live navigations to www.amd.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.amd.com/en.html
+  build: http://localhost:8791/en-html-proposed.html
+
+■ header: 2 delta(s) — 1 paired of 1/1 texts, 1/1 icons
+  REGION STYLE position static → relative (fixed/sticky chrome must stay fixed/sticky — seam symmetry)
+  PAIR         "EN"  fontWeight 500 → 400; lineHeight 18px → 21px; textTransform uppercase → none; paddingTop 1.6px → 0px; paddingBottom 1.6px → 0px; borderRadius 10px → 12px; Δw -2px (28→26); <a> box 42×42 → 17×17; <a> paddingTop 10px → 0px
+
+■ footer: 41 delta(s) — 40 paired of 40/40 texts, 0/0 icons
+  REGION BOX   Δy -161px (5679→5518)
+  PAIR         "Subscribe to the latest news from AMD"  tag <span> → <a>; paddingTop 0px → 16px; paddingRight 0px → 34px; paddingBottom 0px → 16px; paddingLeft 0px → 34px; borderRadius 0px → 2px; Δx -58px (85→27); Δy -178px (5749→5571); Δw +116px (190→306); Δh +34px (40→74)
+  PAIR         "Linkedin"  Δy -161px (5832→5671)
+  PAIR         "Instagram"  Δy -161px (5832→5671)
+  PAIR         "Facebook"  Δy -161px (5832→5671)
+  PAIR         "Subscriptions"  Δy -161px (5859→5698)
+  PAIR         "Company"  Δy -161px (5966→5805)
+  PAIR         "About AMD"  Δy -161px (6008→5847)
+  PAIR         "Management Team"  Δy -161px (6037→5876)
+  PAIR         "Corporate Responsibility"  Δy -161px (6067→5906)
+  PAIR         "Careers"  Δy -161px (6096→5935)
+  PAIR         "Contact Us"  Δy -161px (6126→5965)
+  PAIR         "News & Events"  Δy -161px (6008→5847)
+  PAIR         "Newsroom"  Δy -161px (6050→5889)
+  PAIR         "Events"  Δy -161px (6079→5918)
+  PAIR         "Media Library"  Δy -161px (6109→5948)
+  PAIR         "Resources"  Δy -161px (6050→5889)
+  PAIR         "Developer Central"  Δy -161px (6092→5931)
+  PAIR         "Blogs"  Δy -161px (6121→5960)
+  PAIR         "Case Studies"  Δy -161px (6151→5990)
+  PAIR         "Webinars"  Δy -161px (6180→6019)
+  PAIR         "Explore Resources"  Δy -161px (6210→6049)
+  PAIR         "Partners"  Δy -161px (6092→5931)
+  PAIR         "AMD Partner Hub"  Δy -161px (6134→5973)
+  PAIR         "Authorized Distributors"  Δy -161px (6163→6002)
+  PAIR         "AMD University Program"  Δy -161px (6193→6032)
+  PAIR         "Investors"  Δy -161px (6134→5973)
+  PAIR         "Investor Relations"  Δy -161px (6176→6015)
+  PAIR         "Financial Information"  Δy -161px (6205→6044)
+  PAIR         "Board of Directors"  Δy -161px (6235→6074)
+  PAIR         "Governance Documents"  Δy -161px (6264→6103)
+  PAIR         "SEC Filings"  Δy -161px (6294→6133)
+  PAIR         "Terms and Conditions"  Δy -161px (6231→6070)
+  PAIR         "Privacy"  Δy -161px (6255→6094)
+  PAIR         "Trademarks"  Δy -161px (6279→6118)
+  PAIR         "Supply Chain Transparency"  Δy -161px (6303→6142)
+  PAIR         "Fair & Open Competition"  Δy -161px (6327→6166)
+  PAIR         "UK Tax Strategy"  Δy -161px (6351→6190)
+  PAIR         "Cookies Policy"  Δy -161px (6375→6214)
+  PAIR         "Your Opt-Out Rights"  Δy -161px (6399→6238)
+  PAIR         "© 2026 Advanced Micro Devices, Inc."  Δy -161px (6451→6290)
+
+✗ 43 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

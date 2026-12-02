@@ -1,0 +1,11 @@
+{
+  "variantName": "feature-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "feature-cards",
+  "visualCharacteristics": "Fixed-parallax content section with a centred head (eyebrow, impact heading with teal <em> accent, optional subheadline), an optional figure and a grid of feature cards; with no cards it renders as a two-column text/image split.",
+  "contentPattern": "Rows classified by content: a head row (eyebrow paragraph, h2 heading(s), subheadline/body paragraphs, optional list); a figure row of pictures only (first from 992px, second below); one card row per h4 (or h3/h5) with optional icon paragraph (:cloud:) or picture, eyebrow, heading, body and bold CTA link. An optional second card cell \"stack\" keeps stacked CTA spacing. The layout (icon/image/text grid or split) is derived from the content.",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Main content sections of the AI Solutions program page (used several times per page).",
+  "reuseGuidance": "Use for any section of icon, image or text feature cards, or a heading/text beside an image. Prefer this over new card blocks when the content fits."
+}

@@ -1,0 +1,537 @@
+{
+  "url": "https://www.amd.com/en.html",
+  "width": 360,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3600,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4800,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 4522,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 3022,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 2400,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 1200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 800,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 500,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 300,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 200,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 150,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 120,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 90,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 60,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 30,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    },
+    {
+      "y": 0,
+      "cls": "common-header",
+      "position": "static",
+      "height": "56px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": null,
+      "bodyPadTop": "0px",
+      "headerCount": 1
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#nav-icon",
+      "frames": [
+        {
+          "t": 30440.799999999814,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 30649.39999999944,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 30853.299999999814,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 31057.39999999944,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": "#company-footer-nav",
+      "frames": [
+        {
+          "t": 32096.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 32299.599999999627,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 32503.5,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 32708.099999999627,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "opacity",
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 3030,
+        "dur": "0.5s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "width",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "opacity",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler > span",
+        "y": 0,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "height",
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "width",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "opacity",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "height",
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 5043,
+        "dur": "0.35s"
+      },
+      {
+        "prop": "transform",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "transform-origin",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      },
+      {
+        "prop": "top",
+        "el": "header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed > span",
+        "y": 5043,
+        "dur": "0.25s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "glide--ltr",
+          "glide--carousel",
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 2963
+      },
+      {
+        "added": [
+          "glide--carousel",
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 2963
+      },
+      {
+        "added": [
+          "glide--swipeable"
+        ],
+        "el": "div.cmp-container__content > div.container-lg > div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr",
+        "y": 2963
+      },
+      {
+        "added": [
+          "glide__bullet--active"
+        ],
+        "el": "div.aem-Grid.aem-Grid--12.aem-Grid--default--12 > div.carousel.carousel-align-stretch.carousel-btn-outside > div.glide.false.glide--ltr > div.glide-bullets.cmp-carousel__item > button.carousel-indicator.opacity-75.glide__bullet--active",
+        "y": 2963
+      },
+      {
+        "added": [
+          "noscroll"
+        ],
+        "el": "html > body.page-editable.page.basicpage",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapse",
+          "show"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapse",
+          "show"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 0
+      },
+      {
+        "added": [
+          "collapsing"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapsing",
+        "y": 5013
+      },
+      {
+        "added": [
+          "collapsed"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > button.navbar-toggler.collapsed",
+        "y": 5013
+      },
+      {
+        "added": [
+          "collapse"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 5352
+      },
+      {
+        "added": [
+          "collapse"
+        ],
+        "el": "noindex > header.common-header > nav.navbar.navbar-expand-xl > div.container-fluid.main-nav > div.navbar-nav-container.navbar-collapse.collapse",
+        "y": 5352
+      }
+    ]
+  }
+}

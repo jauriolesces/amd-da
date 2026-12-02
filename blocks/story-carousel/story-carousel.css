@@ -1,0 +1,329 @@
+/* story-carousel — customer stories (glide teaser carousel) on the fixed-parallax ground */
+.story-carousel {
+  position: relative;
+  margin: -1px 0;
+  clip-path: inset(0);
+  color: var(--c-light);
+}
+
+.story-carousel .story-carousel-bg {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(1px);
+}
+
+.story-carousel .story-carousel-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("/img/amd/4997850-aai-fade-background-2026.jpg") center / cover no-repeat;
+}
+
+.story-carousel > .container-lg {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+/* head (.text .text--center .text--eyebrow-lg) */
+.story-carousel .story-carousel-head {
+  color: var(--c-light);
+  text-align: center;
+}
+
+.story-carousel .story-carousel-eyebrow {
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.story-carousel .story-carousel-eyebrow p {
+  margin: 0;
+}
+
+.story-carousel .story-carousel-heading :is(h1, h2) {
+  margin-bottom: 1rem;
+  font-family: var(--font-expressive);
+  font-size: clamp(34px, 22.83px + 1.94vw, 54px);
+  font-weight: 600;
+  line-height: clamp(38px, 28.48px + 1.65vw, 55px);
+  color: inherit;
+  text-wrap: balance;
+}
+
+.story-carousel .story-carousel-heading em {
+  font-style: normal;
+  color: var(--c-teal);
+}
+
+.story-carousel .story-carousel-sub p {
+  margin-bottom: 1.625rem;
+  font-size: var(--fs-sub);
+  font-weight: 500;
+  line-height: var(--lh-sub);
+}
+
+/* carousel */
+.story-carousel .story-carousel-glide {
+  position: relative;
+  margin: 0 -1.625rem;
+  transition: opacity 0.5s ease;
+}
+
+.story-carousel .story-carousel-track {
+  overflow: hidden;
+}
+
+.story-carousel .story-carousel-slides {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  margin: 0;
+  padding: 0 0 6px;
+  transform: translateX(-220px);
+  transition: transform 0.4s ease;
+}
+
+.story-carousel .story-carousel-slide {
+  display: flex;
+  flex: 0 0 260px;
+  padding-right: 4px;
+}
+
+.story-carousel .story-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  color: #fff;
+  background-color: var(--c-card);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(5px);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.story-carousel .story-card:hover,
+.story-carousel .story-card:focus-within {
+  border-color: var(--c-teal);
+  box-shadow: 0 4px 10px 0 rgb(0 0 0 / 24%);
+}
+
+.story-carousel .story-card-media {
+  display: block;
+  overflow: hidden;
+  border-radius: 3px 3px 0 0;
+}
+
+.story-carousel .story-card-media p {
+  margin: 0;
+}
+
+.story-carousel .story-card-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding-bottom: 10px;
+}
+
+.story-carousel .story-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.story-carousel .story-card-title :is(h3, h4) {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: inherit;
+}
+
+.story-carousel .story-card-text {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+/* the source's card text is bare in div.card-text (5 of 6 cards), which grows: the text box fills */
+.story-carousel .story-card-text p {
+  flex-grow: 1;
+  margin: 0;
+}
+
+.story-carousel .story-card-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.story-carousel .story-card-links p {
+  margin: 0;
+}
+
+.story-carousel .story-card-links a {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: var(--c-link-blue);
+}
+
+.story-carousel .story-card-links .icon {
+  width: 8.75px;
+  height: 14px;
+  margin-left: 4px;
+  vertical-align: -2px;
+}
+
+/* bullets + pause toggle */
+.story-carousel .story-carousel-bullets {
+  height: 50px;
+  padding: 8px 0 26px;
+  line-height: 0;
+  text-align: center;
+}
+
+.story-carousel .story-carousel-bullets button:not(.pause-button) {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  padding: 0;
+  background-color: var(--c-grey-mid);
+  border: 0;
+  border-radius: 100%;
+  opacity: 0.75;
+  cursor: pointer;
+}
+
+.story-carousel .story-carousel-bullets .pause-button {
+  display: inline-block;
+  padding: 0 3.5px 2px;
+  line-height: 0;
+  color: #9d9fa2;
+  vertical-align: middle;
+  background-color: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.story-carousel .story-carousel-bullets .pause-button:hover {
+  color: #27282b;
+}
+
+.story-carousel .story-carousel-bullets .pause-button .icon {
+  width: 10px;
+  height: 16px;
+}
+
+.story-carousel .story-carousel-arrow {
+  position: absolute;
+  top: 45%;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* closing CTA (.row--center .col-xl-7 .btn-row--center) */
+.story-carousel .story-carousel-more {
+  margin: 0 auto;
+}
+
+.story-carousel .story-carousel-cta {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.story-carousel .story-carousel-cta p {
+  margin: 0;
+}
+
+/* stylelint-disable-next-line no-descending-specificity */
+.story-carousel .story-carousel-cta .icon {
+  width: 0.625em;
+  height: 1em;
+}
+
+@media (width >= 992px) {
+  .story-carousel .story-carousel-glide {
+    margin: 0;
+  }
+
+  .story-carousel .story-carousel-slides {
+    transform: none;
+  }
+
+  .story-carousel .story-carousel-slide {
+    flex: 0 0 calc((100% - 30px) / 4);
+  }
+
+  .story-carousel .story-carousel-clone {
+    display: none;
+  }
+
+  .story-carousel .story-card-media img,
+  .story-carousel .story-card-text {
+    padding-bottom: 0;
+  }
+
+  .story-carousel .story-carousel-arrow {
+    z-index: 2;
+    display: block;
+    width: 40px;
+    height: 84px;
+    margin: 0;
+    padding: 26px 10px;
+    overflow: visible;
+    clip-path: none;
+    color: #fff;
+    background-color: rgb(34 34 34 / 30%);
+    border: 0;
+    border-radius: 2px;
+    box-shadow: 0 8px 16px 0 rgb(0 0 0 / 10%);
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .story-carousel .story-carousel-arrow .icon {
+    width: 20px;
+    height: 32px;
+  }
+
+  .story-carousel .story-carousel-arrow-prev {
+    left: -40px;
+  }
+
+  .story-carousel .story-carousel-arrow-next {
+    right: -40px;
+  }
+}
+
+@media (width >= 1200px) {
+  .story-carousel .story-carousel-more {
+    width: 58.3333%;
+  }
+}

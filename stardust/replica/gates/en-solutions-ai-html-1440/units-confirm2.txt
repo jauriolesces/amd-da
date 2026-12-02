@@ -1,0 +1,204 @@
+origin: cached en-solutions-ai-html-1440-units (2026-11-17T00:22:43.852Z)
+unit-geometry @ 1440px, tol 4px — https://www.amd.com/en/solutions/ai.html vs http://localhost:8791/en-solutions-ai-html-proposed.html
+unit 1 of ai-why-card (required) #why-amd .amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container=#why-amd .feature-card: origin 90,2023 397×404 vs served 90,2023 397×404 → Δx 0 Δy 0 Δw 0 Δh 0; 10 elements: 10 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "broadest portfolio – agentic ai read" | 34,26 329×20 | 34,26 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "run every ai workload on the right e" | 34,62 329×58 | 34,62 329×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "run ai on the right engine with serv" | 34,136 329×216 | 34,136 329×216 | 0 | 0 | 0 | 0 | ✓ |
+| link "amd epyc" | 268,137 78×22 | 268,137 78×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "amd ryzenai" | 34,161 282×46 | 34,161 282×46 | 0 | 0 | 0 | 0 | ✓ |
+| link "amd instinct" | 132,161 95×22 | 132,161 95×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "adaptive computing" | 187,185 148×22 | 187,185 148×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "networking" | 34,209 84×22 | 34,209 84×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "full-stack" | 34,209 278×46 | 34,209 278×46 | 0 | 0 | 0 | 0 | ✓ |
+| link "rocm software" | 126,209 117×22 | 126,209 117×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of ai-why-card (required) #why-amd .amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container=#why-amd .feature-card: origin 521,2023 397×404 vs served 521,2023 397×404 → Δx 0 Δy 0 Δw 0 Δh 0; 6 elements: 6 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "no vendor lock-in" | 34,26 329×20 | 34,26 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "open by design" | 34,62 329×29 | 34,62 329×29 | 0 | 0 | 0 | 0 | ✓ |
+| text "build with more choice through , , l" | 34,107 329×216 | 34,107 329×216 | 0 | 0 | 0 | 0 | ✓ |
+| link "open software" | 34,108 277×46 | 34,108 277×46 | 0 | 0 | 0 | 0 | ✓ |
+| link "standards-based development" | 107,132 228×22 | 107,132 228×22 | 0 | 0 | 0 | 0 | ✓ |
+| link "isvs" | 34,180 30×22 | 34,180 30×22 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of ai-why-card (required) #why-amd .amd-flex-align-stretch-bg .row > div > .container-parsys > .cmp-container=#why-amd .feature-card: origin 953,2023 397×404 vs served 953,2023 397×404 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "leadership performance and cost" | 34,26 329×20 | 34,26 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "more ai for every watt – and every d" | 34,62 329×58 | 34,62 329×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "amd instinct accelerators deliver in" | 34,136 329×168 | 34,136 329×168 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 90,2834 397×372 vs served 90,2834 397×372 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "cloud ai" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "meet demand, maximize resources" | 34,88 329×58 | 34,88 329×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "choose amd-based virtual machines (v" | 34,162 329×72 | 34,162 329×72 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,260 329×60 | 34,260 329×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "cloud computing" | 35,261 228×58 | 35,261 228×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-cloud#1" | — | 34,26 33×26 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 208,282 20×16 | | | | | 🟡 extra |
+unit 2 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 521,2834 397×372 vs served 521,2834 397×372 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "data center ai" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "solve the biggest challenges" | 34,88 329×29 | 34,88 329×29 | 0 | 0 | 0 | 0 | ✓ |
+| text "solve for existing tech debt, manage" | 34,133 329×96 | 34,133 329×96 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,260 329×60 | 34,260 329×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "data center" | 35,261 187×58 | 35,261 187×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-server#1" | — | 34,26 26×26 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 167,282 20×16 | | | | | 🟡 extra |
+unit 3 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 953,2834 397×372 vs served 953,2834 397×372 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "regulated and sovereign ai" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "build for resilience" | 34,88 329×29 | 34,88 329×29 | 0 | 0 | 0 | 0 | ✓ |
+| text "build governed ai capabilities to su" | 34,133 329×96 | 34,133 329×96 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,260 329×60 | 34,260 329×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "sovereign ai" | 35,261 190×58 | 35,261 190×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-earth-europe#1" | — | 34,26 26×26 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 170,282 20×16 | | | | | 🟡 extra |
+unit 4 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 90,3232 397×406 vs served 90,3232 397×406 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "hybrid ai" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "on-prem+cloud" | 34,88 329×29 | 34,88 329×29 | 0 | 0 | 0 | 0 | ✓ |
+| text "flexible architectures that help org" | 34,133 329×96 | 34,133 329×96 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-cloud-plus#1" | — | 34,26 33×26 | | | | | 🟡 extra |
+unit 5 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 521,3232 397×406 vs served 521,3232 397×406 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "edge and embedded ai" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "deliver performance at the edge" | 34,88 329×58 | 34,88 329×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "adaptive and embedded compute that b" | 34,162 329×72 | 34,162 329×72 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,284 329×60 | 34,284 329×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "ai edge" | 35,285 151×58 | 35,285 151×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-user-robot#1" | — | 34,26 23×26 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 131,306 20×16 | | | | | 🟡 extra |
+unit 6 of ai-deploy-card (required) #development .amd-row-gap .row > div > .container-parsys > .cmp-container=#development .feature-card: origin 953,3232 397×406 vs served 953,3232 397×406 → Δx 0 Δy 0 Δw 0 Δh 0; 5 elements: 5 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "ai pcs and workstations" | 34,52 329×20 | 34,52 329×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "agent computers: delegate, don’t jus" | 34,88 329×58 | 34,88 329×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "local ai experiences with responsive" | 34,162 329×96 | 34,162 329×96 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,284 329×60 | 34,284 329×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "business systems" | 35,285 230×58 | 35,285 230×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-laptop#1" | — | 34,26 33×26 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 210,306 20×16 | | | | | 🟡 extra |
+unit 1 of ai-ebook-card (required) #get-started .amd-row-gap .row > div > .container-parsys > .cmp-container=#get-started .feature-card: origin 198,4026 505×615 vs served 198,4026 505×615 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 34,26 437×246 | 34,26 437×246 | 0 | 0 | 0 | 0 | ✓ |
+| image "a practical guide for it leaders: mo" | 34,26 437×246 | 34,26 437×246 | 0 | 0 | 0 | 0 | ✓ |
+| text "free ebook download" | 34,272 437×20 | 34,272 437×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "a practical guide for it leaders: mo" | 34,308 437×58 | 34,308 437×58 | 0 | 0 | 0 | 0 | ✓ |
+| text "modernize ai infrastructure with amd" | 34,381 437×96 | 34,381 437×96 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,503 437×60 | 34,503 437×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "get guide" | 35,504 171×58 | 35,504 171×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 151,525 20×16 | | | | | 🟡 extra |
+unit 2 of ai-ebook-card (required) #get-started .amd-row-gap .row > div > .container-parsys > .cmp-container=#get-started .feature-card: origin 737,4026 505×615 vs served 737,4026 505×615 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 7 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | 34,26 437×246 | 34,26 437×246 | 0 | 0 | 0 | 0 | ✓ |
+| image "the ai ready enterprise" | 34,26 437×246 | 34,26 437×246 | 0 | 0 | 0 | 0 | ✓ |
+| text "free ebook download" | 34,272 437×20 | 34,272 437×20 | 0 | 0 | 0 | 0 | ✓ |
+| heading "the ai ready enterprise" | 34,308 437×29 | 34,308 437×29 | 0 | 0 | 0 | 0 | ✓ |
+| text "learn how enterprises modernize it i" | 34,353 437×72 | 34,353 437×72 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:div.button.btn#1" | 34,503 437×60 | 34,503 437×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "get guide" | 35,504 171×58 | 35,504 171×58 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 151,525 20×16 | | | | | 🟡 extra |
+unit 1 of ai-story-card (advisory) .carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card: origin -227,4968 304×430 vs served -227,4968 304×430 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 0 within 4px, 3 off, 5 hidden, 2 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.card-image-link#1" | 1,1 302×170 | 1,1 302×170 | 0 | 0 | 0 | 0 | ✗ hidden (clipped) |
+| image "image:picture#1" | 1,73 302×22 | 1,1 302×170 | 0 | -72 | 0 | +148 | ✗ hidden (clipped) |
+| heading "meta and amd advancing ai infrastruc" ≈ "amd and openal: coll" (by position) | 17,187 270×72 | 17,187 270×48 | 0 | 0 | 0 | -24 | ✗ hidden (clipped) |
+| text "amd and meta have built one of the i" ≈ "at advancing al, amd" (by position) | 17,269 270×100 | 17,245 270×80 | 0 | -24 | 0 | -20 | ✗ hidden (clipped) |
+| link "learn more" | 17,379 270×24 | 17,379 270×24 | 0 | 0 | 0 | 0 | ✗ hidden (clipped) |
+| image "amd >< meta" | 1,1 302×170 | — | | | | | ✗ missing |
+| link "meta and amd advancing ai infrastruc" | 17,188 222×70 | — | | | | | ✗ missing |
+| link "amd and openal: collaborating across" | — | 17,188 244×46 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 99,384 9×14 | | | | | 🟡 extra |
+unit 2 of ai-story-card (advisory) .carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card: origin 90,4968 304×430 vs served 90,4968 304×430 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 3 within 4px, 1 off, 0 hidden, 3 missing, 3 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.card-image-link#1" | 1,1 302×170 | 1,1 302×170 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,73 302×22 | 1,1 302×170 | 0 | -72 | 0 | +148 | ✗ |
+| heading "amd and openal: collaborating across" ≈ "at&t achieves outsta" (by position) | 17,187 270×48 | 17,187 270×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "at advancing al, amd and openai demo" ≈ "at&t trains telecom " (by position) | 17,245 270×80 | 17,245 270×80 | 0 | 0 | 0 | 0 | ✓ |
+| image "amd >< openai" | 1,1 302×170 | — | | | | | ✗ missing |
+| link "amd and openal: collaborating across" | 17,188 244×46 | — | | | | | ✗ missing |
+| link "learn more" | 17,379 270×24 | — | | | | | ✗ missing |
+| link "at&t achieves outstanding efficiency" | — | 17,188 266×46 | | | | | 🟡 extra |
+| link "view case study" | — | 17,379 270×24 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 131,384 9×14 | | | | | 🟡 extra |
+unit 3 of ai-story-card (advisory) .carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card: origin 408,4968 304×430 vs served 408,4968 304×430 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 3 within 4px, 2 off, 0 hidden, 2 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.card-image-link#1" | 1,1 302×170 | 1,1 302×170 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,73 302×22 | 1,1 302×170 | 0 | -72 | 0 | +148 | ✗ |
+| heading "at&t achieves outstanding efficiency" ≈ "cisco and amd advanc" (by position) | 17,187 270×48 | 17,187 270×48 | 0 | 0 | 0 | 0 | ✓ |
+| text "at&t trains telecom ai on amd instin" ≈ "healthcare systems m" (by position) | 17,245 270×124 | 17,245 270×80 | 0 | 0 | 0 | -44 | ✗ |
+| link "view case study" | 17,379 270×24 | 17,379 270×24 | 0 | 0 | 0 | 0 | ✓ |
+| image "person using a laptop in a data cent" | 1,1 302×170 | — | | | | | ✗ missing |
+| link "at&t achieves outstanding efficiency" | 17,188 266×46 | — | | | | | ✗ missing |
+| link "cisco and amd advance ai-driven heal" | — | 17,188 261×46 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 131,384 9×14 | | | | | 🟡 extra |
+unit 4 of ai-story-card (advisory) .carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card: origin 725,4968 304×430 vs served 725,4968 304×430 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 2 within 4px, 3 off, 0 hidden, 2 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.card-image-link#1" | 1,1 302×170 | 1,1 302×170 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,73 302×22 | 1,1 302×170 | 0 | -72 | 0 | +148 | ✗ |
+| heading "cisco and amd advance ai-driven heal" ≈ "hitachi modernizes g" (by position) | 17,187 270×48 | 17,187 270×72 | 0 | 0 | 0 | +24 | ✗ |
+| text "healthcare systems modernize it infr" ≈ "hitachi projects sig" (by position) | 17,245 270×124 | 17,269 270×80 | 0 | +24 | 0 | -44 | ✗ |
+| link "view case study" | 17,379 270×24 | 17,379 270×24 | 0 | 0 | 0 | 0 | ✓ |
+| image "healthcare professional shows tablet" | 1,1 302×170 | — | | | | | ✗ missing |
+| link "cisco and amd advance ai-driven heal" | 17,188 261×46 | — | | | | | ✗ missing |
+| link "hitachi modernizes global employee c" | — | 17,188 244×70 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 131,384 9×14 | | | | | 🟡 extra |
+unit 5 of ai-story-card (advisory) .carousel .glide__slide:not(.glide__slide--clone) article.card=.story-carousel .glide__slide:not(.glide__slide--clone) .story-card: origin 1043,4968 304×430 vs served 1043,4968 304×430 → Δx 0 Δy 0 Δw 0 Δh 0; 7 elements: 2 within 4px, 3 off, 0 hidden, 2 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| link "link:a.card-image-link#1" | 1,1 302×170 | 1,1 302×170 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | 1,73 302×22 | 1,1 302×170 | 0 | -72 | 0 | +148 | ✗ |
+| heading "hitachi modernizes global employee c" ≈ "tensorwave: reliable" (by position) | 17,187 270×72 | 17,187 270×48 | 0 | 0 | 0 | -24 | ✗ |
+| text "hitachi projects significant cost sa" ≈ "tensorwave built an " (by position) | 17,269 270×100 | 17,245 270×80 | 0 | -24 | 0 | -20 | ✗ |
+| link "view case study" | 17,379 270×24 | 17,379 270×24 | 0 | 0 | 0 | 0 | ✓ |
+| image "hitachi logo" | 1,1 302×170 | — | | | | | ✗ missing |
+| link "hitachi modernizes global employee c" | 17,188 244×70 | — | | | | | ✗ missing |
+| link "tensorwave: reliable, resilient, cos" | — | 17,188 244×46 | | | | | 🟡 extra |
+| box "box:span.icon.icon-angle-right#1" | — | 131,384 9×14 | | | | | 🟡 extra |
+unit 1 of ai-resource-card (required) .row-cols-lg-4 article.card=.res-row .res-card: origin 90,5890 290×192 vs served 90,5890 290×192 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "developer central" | 17,17 256×24 | 17,17 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| link "developer central" | 17,18 140×22 | 17,18 140×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "access development platforms, sdks, " | 17,51 256×60 | 17,51 256×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 17,141 256×24 | 17,141 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 99,146 9×14 | | | | | 🟡 extra |
+unit 2 of ai-resource-card (required) .row-cols-lg-4 article.card=.res-row .res-card: origin 414,5890 290×192 vs served 414,5890 290×192 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "ai developer program" | 17,17 256×24 | 17,17 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| link "ai developer program" | 17,18 170×22 | 17,18 170×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "access cloud credits, premium traini" | 17,51 256×80 | 17,51 256×80 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 17,141 256×24 | 17,141 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 99,146 9×14 | | | | | 🟡 extra |
+unit 3 of ai-resource-card (required) .row-cols-lg-4 article.card=.res-row .res-card: origin 737,5890 290×192 vs served 737,5890 290×192 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "amd silo ai" | 17,17 256×24 | 17,17 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| link "amd silo ai" | 17,18 88×22 | 17,18 88×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "see how amd helps customers develop " | 17,51 256×80 | 17,51 256×80 | 0 | 0 | 0 | 0 | ✓ |
+| link "learn more" | 17,141 256×24 | 17,141 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 99,146 9×14 | | | | | 🟡 extra |
+unit 4 of ai-resource-card (required) .row-cols-lg-4 article.card=.res-row .res-card: origin 1061,5890 290×192 vs served 1061,5890 290×192 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "latest blogs" | 17,17 256×24 | 17,17 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| link "latest blogs" | 17,18 93×22 | 17,18 93×22 | 0 | 0 | 0 | 0 | ✓ |
+| text "browse the latest in thought leaders" | 17,51 256×60 | 17,51 256×60 | 0 | 0 | 0 | 0 | ✓ |
+| link "view blogs" | 17,141 256×24 | 17,141 256×24 | 0 | 0 | 0 | 0 | ✓ |
+| box "box:span.icon.icon-angle-right#1" | — | 93,146 9×14 | | | | | 🟡 extra |
+Units: 20 compared; elements within 87, off 12, hidden 5, missing 11 → PASS (advisory deltas)
+json → stardust/replica/gates/en-solutions-ai-html-1440/units-confirm2.json

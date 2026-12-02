@@ -1,0 +1,321 @@
+/* feature-cards — fixed-parallax section (container-parsys fixed-parallax + text + columns) */
+.feature-cards {
+  position: relative;
+  margin: -1px 0;
+  clip-path: inset(0);
+  color: var(--c-light);
+}
+
+/* the decorative background is fixed to the viewport and clipped to its section */
+.feature-cards .feature-cards-bg {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(1px);
+}
+
+.feature-cards .feature-cards-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("/img/amd/4997850-aai-fade-background-2026.jpg") center / cover no-repeat;
+}
+
+.feature-cards > .container-lg {
+  position: relative;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.feature-cards.feature-cards-split > .container-lg {
+  padding-top: 6.875rem;
+  padding-bottom: 6.875rem;
+}
+
+.feature-cards.feature-cards-image > .container-lg {
+  padding-top: 5.625rem;
+  padding-bottom: 5.625rem;
+}
+
+/* rows (Bootstrap row: gutter margins, columns padded) */
+.feature-cards .feature-cards-row,
+.feature-cards .feature-cards-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-left: calc(var(--gutter) * -1);
+  margin-right: calc(var(--gutter) * -1);
+}
+
+.feature-cards .feature-cards-head,
+.feature-cards .feature-cards-subcol,
+.feature-cards .feature-cards-figure,
+.feature-cards .feature-cards-col {
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 100%;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+/* head: eyebrow + impact heading (.text .text--center .text--eyebrow-lg) */
+.feature-cards .feature-cards-head {
+  color: var(--c-light);
+  text-align: center;
+}
+
+.feature-cards .feature-cards-eyebrow {
+  margin: 0 0 16px;
+  font-family: var(--font-system);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--c-teal);
+}
+
+.feature-cards:not(.feature-cards-split) .feature-cards-head .feature-cards-eyebrow {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 3px;
+}
+
+.feature-cards .feature-cards-eyebrow p {
+  margin: 0;
+}
+
+.feature-cards .feature-cards-heading :is(h1, h2, h3) {
+  margin-bottom: 1rem;
+  font-family: var(--font-expressive);
+  font-size: clamp(34px, 22.83px + 1.94vw, 54px);
+  font-weight: 600;
+  line-height: clamp(38px, 28.48px + 1.65vw, 55px);
+  letter-spacing: 0;
+  color: inherit;
+  text-wrap: balance;
+}
+
+.feature-cards .feature-cards-heading strong {
+  font-weight: bolder;
+}
+
+.feature-cards .feature-cards-heading em {
+  font-style: normal;
+  color: var(--c-teal);
+}
+
+.feature-cards .feature-cards-sub {
+  color: var(--c-light);
+  text-align: center;
+}
+
+.feature-cards .feature-cards-sub p {
+  margin-bottom: 1.625rem;
+  font-size: var(--fs-sub);
+  font-weight: 500;
+  line-height: var(--lh-sub);
+}
+
+/* figure (animatedHotspots): static image below 992px, right-top anchored sprite above */
+.feature-cards .feature-cards-figure-wide {
+  display: none;
+  justify-content: flex-end;
+  height: 528.28px;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.feature-cards .feature-cards-figure-wide :is(picture, img) {
+  display: block;
+  flex-shrink: 0;
+  width: auto;
+  max-width: none;
+  height: 528.28px;
+}
+
+.feature-cards .feature-cards-figure-narrow {
+  padding: 26px 0;
+}
+
+.feature-cards .feature-cards-figure-narrow img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+}
+
+/* split: text beside its image (.row--middle .row-cols-xl-2) */
+.feature-cards.feature-cards-split .feature-cards-row {
+  align-items: center;
+}
+
+.feature-cards.feature-cards-split .feature-cards-head {
+  width: auto;
+  padding: 0;
+  text-align: left;
+}
+
+.feature-cards .feature-cards-copy p {
+  margin-bottom: 1.625rem;
+}
+
+.feature-cards .feature-cards-copy ul {
+  margin: -1rem 0 1.625rem;
+  padding-left: 2rem;
+}
+
+.feature-cards .feature-cards-copy a,
+.feature-cards .feature-cards-body a {
+  color: var(--c-link-blue);
+}
+
+.feature-cards .feature-cards-copy a:hover,
+.feature-cards .feature-cards-body a:hover {
+  text-decoration: underline;
+}
+
+.feature-cards .feature-cards-media {
+  padding-bottom: 1.625rem;
+  line-height: 0;
+}
+
+.feature-cards .feature-cards-media img {
+  width: 100%;
+  height: auto;
+}
+
+/* cards (columns amd-flex-align-stretch-bg amd-row-gap) */
+.feature-cards .feature-cards-grid {
+  row-gap: 26px;
+}
+
+.feature-cards .feature-cards-grid > .feature-cards-col {
+  display: flex;
+}
+
+.feature-cards .feature-cards-card {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 26px 34px;
+  color: var(--c-light);
+  background-color: #111112;
+}
+
+.feature-cards .feature-cards-text {
+  flex-grow: 1;
+}
+
+.feature-cards .feature-cards-title :is(h3, h4, h5, h6) {
+  margin-bottom: 1rem;
+  font-size: clamp(1.19rem, 1.061rem + 0.359vw, 1.42rem);
+  line-height: 1.8rem;
+  color: inherit;
+  text-wrap: balance;
+}
+
+.feature-cards .feature-cards-body p {
+  margin-bottom: 1.625rem;
+}
+
+.feature-cards .feature-cards-icon {
+  display: flex;
+  height: 26px;
+  font-size: 26px;
+  line-height: 26px;
+  color: var(--c-teal);
+}
+
+.feature-cards .feature-cards-icon p {
+  margin: 0;
+  line-height: 26px;
+}
+
+.feature-cards .feature-cards-icon .icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: top;
+}
+
+.feature-cards .feature-cards-icon :is(.icon-cloud, .icon-cloud-plus, .icon-laptop) {
+  width: 1.25em;
+}
+
+.feature-cards .feature-cards-icon .icon-user-robot {
+  width: 0.875em;
+}
+
+.feature-cards .feature-cards-image {
+  display: flex;
+  line-height: 0;
+}
+
+.feature-cards .feature-cards-image :is(p, picture) {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.feature-cards .feature-cards-image img {
+  width: 100%;
+  height: auto;
+}
+
+.feature-cards .feature-cards-cta {
+  display: flex;
+  margin-bottom: 26px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.feature-cards .feature-cards-card-stack .feature-cards-cta {
+  margin-bottom: 2.265rem;
+}
+
+.feature-cards .feature-cards-cta p {
+  margin: 0;
+}
+
+.feature-cards .feature-cards-cta .icon {
+  width: 0.625em;
+  height: 1em;
+}
+
+@media (width >= 768px) {
+  .feature-cards:is(.feature-cards-icon, .feature-cards-image) .feature-cards-grid > .feature-cards-col {
+    width: 50%;
+  }
+}
+
+@media (width >= 992px) {
+  .feature-cards .feature-cards-figure-wide {
+    display: flex;
+  }
+
+  .feature-cards .feature-cards-figure-narrow {
+    display: none;
+  }
+
+  .feature-cards:is(.feature-cards-text, .feature-cards-icon) .feature-cards-grid > .feature-cards-col {
+    width: 33.3333%;
+  }
+}
+
+@media (width >= 1200px) {
+  .feature-cards .feature-cards-row-head .feature-cards-head,
+  .feature-cards .feature-cards-subcol {
+    width: 58.3333%;
+  }
+
+  .feature-cards .feature-cards-figure {
+    width: 50%;
+  }
+
+  .feature-cards.feature-cards-split .feature-cards-row > .feature-cards-col {
+    width: 50%;
+  }
+
+  .feature-cards.feature-cards-image .feature-cards-grid > .feature-cards-col {
+    width: 41.6667%;
+  }
+}

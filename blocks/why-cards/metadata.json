@@ -1,0 +1,11 @@
+{
+  "variantName": "why-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "why-cards",
+  "visualCharacteristics": "Centred section head (eyebrow, display h2, subheadline), a row of text cards and a teal-border CTA button; the section background art is hoisted behind the whole section.",
+  "contentPattern": "Rows classified by content: an art row with a single picture (section background); a head row with the h2 (paragraph before = eyebrow, after = subheadline); one card row per h3 (title, body paragraphs); a CTA row with a link paragraph (bold link = teal-border button, :angle-right: icon).",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "\"Why AMD\" value-proposition section on the landing page.",
+  "reuseGuidance": "Use for a centred intro plus text-only cards over section background art. For cards with images or icons use feature-cards."
+}

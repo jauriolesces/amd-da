@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.amd.com/en/solutions/ai.html",
+  "width": 360,
+  "vh": 900,
+  "height": 11368,
+  "chunks": 13,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 17,
+    "late": 0
+  },
+  "at": "2026-11-17T03:33:37.531Z"
+}

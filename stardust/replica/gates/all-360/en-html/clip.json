@@ -1,0 +1,157 @@
+{
+ "url": "https://main--55a26b6d--aemcoder.aem.page/en",
+ "at": "2026-11-17T03:37:16.252Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 15,
+  "offPage": 50,
+  "textNodes": 119,
+  "controls": 101,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-links > p > a",
+   "text": "ryzen™ embedded apus",
+   "cutMin": 199,
+   "cutMax": 199
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-links > p > a",
+   "text": "ryzen™ embedded apus",
+   "cutMin": 118,
+   "cutMax": 142
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "article.news-card",
+   "path": "article.news-card > div.news-card-body > div.news-card-text > p",
+   "text": "amd, ook ridge national laboratory and hpe bring ai and high",
+   "cutMin": 105,
+   "cutMax": 190
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card",
+   "path": "div.hero-card > div.hero-card-content > div.hero-card-title > h3#amd-showcases-6th-gen-amd-epyc-processors",
+   "text": "amd showcases 6th gen amd epyc processors",
+   "cutMin": 221,
+   "cutMax": 221
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card",
+   "path": "div.hero-card > div.hero-card-content > div.hero-card-desc > p",
+   "text": "amd announces the general availability of the 6th gen amd ep",
+   "cutMin": 252,
+   "cutMax": 252
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card",
+   "path": "div.hero-card-buttons > div.card-button > p > a",
+   "text": "read news release",
+   "cutMin": 126,
+   "cutMax": 126
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-card",
+   "path": "div.hero-card-buttons > div.card-button > p > a",
+   "text": "read news release",
+   "cutMin": 126,
+   "cutMax": 126
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-copy > div.port-card-title > h3#edge-ai",
+   "text": "edge ai",
+   "cutMin": 34,
+   "cutMax": 34
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.port-card",
+   "path": "div.port-card-body > div.port-card-copy > div.port-card-text > p",
+   "text": "integrate and accelerate a wide range of embedded, ai-driven",
+   "cutMin": 195,
+   "cutMax": 195
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "ul.news-slides > li.news-slide > article.news-card > a.news-card-hit",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 219,
+   "cutMax": 219
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "div.news-card-body > div.news-card-title > h5#lux-supercomputer-opens-to-scientific-users-at-oak-ridge > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 183,
+   "cutMax": 183
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "article.news-card",
+   "path": "div.news-card-body > div.news-card-title > h5#lux-supercomputer-opens-to-scientific-users-at-oak-ridge > a",
+   "text": "lux supercomputer opens to scientific users at oak ridge",
+   "cutMin": 183,
+   "cutMax": 183
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 18,
+   "offPage": 87,
+   "textNodes": 144,
+   "controls": 119,
+   "total": 0
+  }
+ }
+}
